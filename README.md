@@ -83,7 +83,7 @@ Python 3.13 and DuckDB; every threshold and mapping is in `config/settings.yaml`
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m src.download   # the needed months and the zone files into raw/ (about 9 GB)
 .venv/bin/python -m src.prepare    # raw/ -> data/monthly/
-.venv/bin/python -m src.build      # data/monthly/ -> data/sheets/
+.venv/bin/python -m src.build      # data/monthly/ + raw/ zone files -> data/sheets/
 .venv/bin/python -m src.analysis   # raw/ -> data/analysis/ (the README medians)
 .claude/check.sh                   # tests on the small sample in tests/fixtures/
 ```
