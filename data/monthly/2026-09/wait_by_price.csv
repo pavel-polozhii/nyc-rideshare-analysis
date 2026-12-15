@@ -1,0 +1,2255 @@
+company,area,month,hour,day_type,price_band,wait_n,wait_over_10m
+Lyft,Airports,2026-09,0,weekday,low,57,18
+Lyft,Airports,2026-09,0,weekday,normal,650,311
+Lyft,Airports,2026-09,0,weekday,high,115,49
+Lyft,Airports,2026-09,0,weekday,unbanded,8640,3335
+Lyft,Airports,2026-09,0,weekend,unbanded,2595,905
+Lyft,Airports,2026-09,1,weekday,unbanded,3762,575
+Lyft,Airports,2026-09,1,weekend,unbanded,1275,367
+Lyft,Airports,2026-09,2,weekday,unbanded,1043,148
+Lyft,Airports,2026-09,2,weekend,unbanded,412,107
+Lyft,Airports,2026-09,3,weekday,unbanded,442,64
+Lyft,Airports,2026-09,3,weekend,unbanded,164,14
+Lyft,Airports,2026-09,4,weekday,unbanded,461,62
+Lyft,Airports,2026-09,4,weekend,unbanded,118,6
+Lyft,Airports,2026-09,5,weekday,unbanded,1820,308
+Lyft,Airports,2026-09,5,weekend,unbanded,461,63
+Lyft,Airports,2026-09,6,weekday,low,3,0
+Lyft,Airports,2026-09,6,weekday,normal,14,1
+Lyft,Airports,2026-09,6,weekday,high,2,0
+Lyft,Airports,2026-09,6,weekday,unbanded,2306,190
+Lyft,Airports,2026-09,6,weekend,unbanded,747,59
+Lyft,Airports,2026-09,7,weekday,low,5,0
+Lyft,Airports,2026-09,7,weekday,normal,14,1
+Lyft,Airports,2026-09,7,weekday,high,4,2
+Lyft,Airports,2026-09,7,weekday,unbanded,3868,328
+Lyft,Airports,2026-09,7,weekend,unbanded,1226,111
+Lyft,Airports,2026-09,8,weekday,low,12,1
+Lyft,Airports,2026-09,8,weekday,normal,102,4
+Lyft,Airports,2026-09,8,weekday,high,31,3
+Lyft,Airports,2026-09,8,weekday,unbanded,4193,276
+Lyft,Airports,2026-09,8,weekend,unbanded,1330,90
+Lyft,Airports,2026-09,9,weekday,low,93,3
+Lyft,Airports,2026-09,9,weekday,normal,493,21
+Lyft,Airports,2026-09,9,weekday,high,156,17
+Lyft,Airports,2026-09,9,weekday,unbanded,5308,312
+Lyft,Airports,2026-09,9,weekend,unbanded,1708,80
+Lyft,Airports,2026-09,10,weekday,low,134,3
+Lyft,Airports,2026-09,10,weekday,normal,738,28
+Lyft,Airports,2026-09,10,weekday,high,233,27
+Lyft,Airports,2026-09,10,weekday,unbanded,5294,333
+Lyft,Airports,2026-09,10,weekend,normal,19,0
+Lyft,Airports,2026-09,10,weekend,high,3,1
+Lyft,Airports,2026-09,10,weekend,unbanded,1900,97
+Lyft,Airports,2026-09,11,weekday,low,84,1
+Lyft,Airports,2026-09,11,weekday,normal,654,19
+Lyft,Airports,2026-09,11,weekday,high,165,16
+Lyft,Airports,2026-09,11,weekday,unbanded,5526,291
+Lyft,Airports,2026-09,11,weekend,unbanded,2236,108
+Lyft,Airports,2026-09,12,weekday,low,94,3
+Lyft,Airports,2026-09,12,weekday,normal,648,24
+Lyft,Airports,2026-09,12,weekday,high,179,24
+Lyft,Airports,2026-09,12,weekday,unbanded,5837,306
+Lyft,Airports,2026-09,12,weekend,unbanded,2296,110
+Lyft,Airports,2026-09,13,weekday,low,119,2
+Lyft,Airports,2026-09,13,weekday,normal,646,18
+Lyft,Airports,2026-09,13,weekday,high,167,21
+Lyft,Airports,2026-09,13,weekday,unbanded,5797,326
+Lyft,Airports,2026-09,13,weekend,low,6,0
+Lyft,Airports,2026-09,13,weekend,normal,30,0
+Lyft,Airports,2026-09,13,weekend,high,6,1
+Lyft,Airports,2026-09,13,weekend,unbanded,2348,117
+Lyft,Airports,2026-09,14,weekday,low,213,26
+Lyft,Airports,2026-09,14,weekday,normal,1163,121
+Lyft,Airports,2026-09,14,weekday,high,293,41
+Lyft,Airports,2026-09,14,weekday,unbanded,7219,803
+Lyft,Airports,2026-09,14,weekend,low,2,0
+Lyft,Airports,2026-09,14,weekend,normal,16,3
+Lyft,Airports,2026-09,14,weekend,high,9,1
+Lyft,Airports,2026-09,14,weekend,unbanded,3399,357
+Lyft,Airports,2026-09,15,weekday,low,154,24
+Lyft,Airports,2026-09,15,weekday,normal,1081,123
+Lyft,Airports,2026-09,15,weekday,high,299,37
+Lyft,Airports,2026-09,15,weekday,unbanded,7634,864
+Lyft,Airports,2026-09,15,weekend,low,2,0
+Lyft,Airports,2026-09,15,weekend,normal,19,2
+Lyft,Airports,2026-09,15,weekend,high,4,1
+Lyft,Airports,2026-09,15,weekend,unbanded,3787,491
+Lyft,Airports,2026-09,16,weekday,low,167,28
+Lyft,Airports,2026-09,16,weekday,normal,1079,125
+Lyft,Airports,2026-09,16,weekday,high,290,45
+Lyft,Airports,2026-09,16,weekday,unbanded,7929,956
+Lyft,Airports,2026-09,16,weekend,low,2,0
+Lyft,Airports,2026-09,16,weekend,normal,23,5
+Lyft,Airports,2026-09,16,weekend,high,5,2
+Lyft,Airports,2026-09,16,weekend,unbanded,3908,680
+Lyft,Airports,2026-09,17,weekday,low,222,24
+Lyft,Airports,2026-09,17,weekday,normal,941,73
+Lyft,Airports,2026-09,17,weekday,high,297,27
+Lyft,Airports,2026-09,17,weekday,unbanded,7573,785
+Lyft,Airports,2026-09,17,weekend,unbanded,3592,593
+Lyft,Airports,2026-09,18,weekday,low,93,10
+Lyft,Airports,2026-09,18,weekday,normal,738,42
+Lyft,Airports,2026-09,18,weekday,high,191,23
+Lyft,Airports,2026-09,18,weekday,unbanded,7861,902
+Lyft,Airports,2026-09,18,weekend,unbanded,3359,685
+Lyft,Airports,2026-09,19,weekday,low,239,70
+Lyft,Airports,2026-09,19,weekday,normal,1750,338
+Lyft,Airports,2026-09,19,weekday,high,402,82
+Lyft,Airports,2026-09,19,weekday,unbanded,8843,1584
+Lyft,Airports,2026-09,19,weekend,unbanded,4224,850
+Lyft,Airports,2026-09,20,weekday,low,210,62
+Lyft,Airports,2026-09,20,weekday,normal,1714,454
+Lyft,Airports,2026-09,20,weekday,high,397,91
+Lyft,Airports,2026-09,20,weekday,unbanded,9176,1992
+Lyft,Airports,2026-09,20,weekend,unbanded,3844,919
+Lyft,Airports,2026-09,21,weekday,low,251,71
+Lyft,Airports,2026-09,21,weekday,normal,1793,497
+Lyft,Airports,2026-09,21,weekday,high,443,118
+Lyft,Airports,2026-09,21,weekday,unbanded,9575,2378
+Lyft,Airports,2026-09,21,weekend,normal,20,5
+Lyft,Airports,2026-09,21,weekend,high,1,0
+Lyft,Airports,2026-09,21,weekend,unbanded,4135,1139
+Lyft,Airports,2026-09,22,weekday,low,215,85
+Lyft,Airports,2026-09,22,weekday,normal,1651,565
+Lyft,Airports,2026-09,22,weekday,high,421,121
+Lyft,Airports,2026-09,22,weekday,unbanded,9601,2868
+Lyft,Airports,2026-09,22,weekend,normal,15,8
+Lyft,Airports,2026-09,22,weekend,high,5,0
+Lyft,Airports,2026-09,22,weekend,unbanded,4428,1610
+Lyft,Airports,2026-09,23,weekday,low,227,98
+Lyft,Airports,2026-09,23,weekday,normal,1640,633
+Lyft,Airports,2026-09,23,weekday,high,499,145
+Lyft,Airports,2026-09,23,weekday,unbanded,10020,3100
+Lyft,Airports,2026-09,23,weekend,low,2,2
+Lyft,Airports,2026-09,23,weekend,normal,33,14
+Lyft,Airports,2026-09,23,weekend,high,6,0
+Lyft,Airports,2026-09,23,weekend,unbanded,4784,1762
+Lyft,Bronx,2026-09,0,weekday,low,148,4
+Lyft,Bronx,2026-09,0,weekday,normal,866,21
+Lyft,Bronx,2026-09,0,weekday,high,231,10
+Lyft,Bronx,2026-09,0,weekday,unbanded,15326,425
+Lyft,Bronx,2026-09,0,weekend,low,13,3
+Lyft,Bronx,2026-09,0,weekend,normal,55,3
+Lyft,Bronx,2026-09,0,weekend,high,16,4
+Lyft,Bronx,2026-09,0,weekend,unbanded,9689,604
+Lyft,Bronx,2026-09,1,weekday,low,23,0
+Lyft,Bronx,2026-09,1,weekday,normal,213,8
+Lyft,Bronx,2026-09,1,weekday,high,51,0
+Lyft,Bronx,2026-09,1,weekday,unbanded,10507,196
+Lyft,Bronx,2026-09,1,weekend,low,10,1
+Lyft,Bronx,2026-09,1,weekend,normal,42,6
+Lyft,Bronx,2026-09,1,weekend,high,16,2
+Lyft,Bronx,2026-09,1,weekend,unbanded,7655,270
+Lyft,Bronx,2026-09,2,weekday,low,7,0
+Lyft,Bronx,2026-09,2,weekday,normal,69,1
+Lyft,Bronx,2026-09,2,weekday,high,12,0
+Lyft,Bronx,2026-09,2,weekday,unbanded,6959,183
+Lyft,Bronx,2026-09,2,weekend,low,6,0
+Lyft,Bronx,2026-09,2,weekend,normal,18,0
+Lyft,Bronx,2026-09,2,weekend,high,5,0
+Lyft,Bronx,2026-09,2,weekend,unbanded,5664,186
+Lyft,Bronx,2026-09,3,weekday,low,7,0
+Lyft,Bronx,2026-09,3,weekday,normal,38,0
+Lyft,Bronx,2026-09,3,weekday,high,1,0
+Lyft,Bronx,2026-09,3,weekday,unbanded,7108,335
+Lyft,Bronx,2026-09,3,weekend,unbanded,4621,168
+Lyft,Bronx,2026-09,4,weekday,low,47,3
+Lyft,Bronx,2026-09,4,weekday,normal,185,9
+Lyft,Bronx,2026-09,4,weekday,high,72,2
+Lyft,Bronx,2026-09,4,weekday,unbanded,8361,491
+Lyft,Bronx,2026-09,4,weekend,unbanded,4218,260
+Lyft,Bronx,2026-09,5,weekday,low,93,4
+Lyft,Bronx,2026-09,5,weekday,normal,880,40
+Lyft,Bronx,2026-09,5,weekday,high,239,13
+Lyft,Bronx,2026-09,5,weekday,unbanded,12462,491
+Lyft,Bronx,2026-09,5,weekend,unbanded,4539,350
+Lyft,Bronx,2026-09,6,weekday,low,546,20
+Lyft,Bronx,2026-09,6,weekday,normal,2200,93
+Lyft,Bronx,2026-09,6,weekday,high,767,62
+Lyft,Bronx,2026-09,6,weekday,unbanded,21555,882
+Lyft,Bronx,2026-09,6,weekend,normal,16,0
+Lyft,Bronx,2026-09,6,weekend,high,4,0
+Lyft,Bronx,2026-09,6,weekend,unbanded,5816,577
+Lyft,Bronx,2026-09,7,weekday,low,2919,250
+Lyft,Bronx,2026-09,7,weekday,normal,4704,534
+Lyft,Bronx,2026-09,7,weekday,high,3423,463
+Lyft,Bronx,2026-09,7,weekday,unbanded,24567,2439
+Lyft,Bronx,2026-09,7,weekend,low,11,0
+Lyft,Bronx,2026-09,7,weekend,normal,23,0
+Lyft,Bronx,2026-09,7,weekend,high,9,0
+Lyft,Bronx,2026-09,7,weekend,unbanded,7473,314
+Lyft,Bronx,2026-09,8,weekday,low,2079,53
+Lyft,Bronx,2026-09,8,weekday,normal,7383,188
+Lyft,Bronx,2026-09,8,weekday,high,2805,93
+Lyft,Bronx,2026-09,8,weekday,unbanded,29638,947
+Lyft,Bronx,2026-09,8,weekend,low,4,0
+Lyft,Bronx,2026-09,8,weekend,normal,23,0
+Lyft,Bronx,2026-09,8,weekend,high,6,0
+Lyft,Bronx,2026-09,8,weekend,unbanded,8594,107
+Lyft,Bronx,2026-09,9,weekday,low,938,2
+Lyft,Bronx,2026-09,9,weekday,normal,4122,54
+Lyft,Bronx,2026-09,9,weekday,high,1319,10
+Lyft,Bronx,2026-09,9,weekday,unbanded,26386,272
+Lyft,Bronx,2026-09,9,weekend,low,7,0
+Lyft,Bronx,2026-09,9,weekend,normal,62,0
+Lyft,Bronx,2026-09,9,weekend,high,17,0
+Lyft,Bronx,2026-09,9,weekend,unbanded,8992,149
+Lyft,Bronx,2026-09,10,weekday,low,505,4
+Lyft,Bronx,2026-09,10,weekday,normal,1991,18
+Lyft,Bronx,2026-09,10,weekday,high,690,7
+Lyft,Bronx,2026-09,10,weekday,unbanded,22407,220
+Lyft,Bronx,2026-09,10,weekend,low,23,2
+Lyft,Bronx,2026-09,10,weekend,normal,140,3
+Lyft,Bronx,2026-09,10,weekend,high,40,1
+Lyft,Bronx,2026-09,10,weekend,unbanded,8941,185
+Lyft,Bronx,2026-09,11,weekday,low,474,4
+Lyft,Bronx,2026-09,11,weekday,normal,2010,34
+Lyft,Bronx,2026-09,11,weekday,high,636,10
+Lyft,Bronx,2026-09,11,weekday,unbanded,21514,306
+Lyft,Bronx,2026-09,11,weekend,low,29,1
+Lyft,Bronx,2026-09,11,weekend,normal,154,2
+Lyft,Bronx,2026-09,11,weekend,high,56,5
+Lyft,Bronx,2026-09,11,weekend,unbanded,9112,264
+Lyft,Bronx,2026-09,12,weekday,low,512,12
+Lyft,Bronx,2026-09,12,weekday,normal,1906,36
+Lyft,Bronx,2026-09,12,weekday,high,683,26
+Lyft,Bronx,2026-09,12,weekday,unbanded,21630,427
+Lyft,Bronx,2026-09,12,weekend,low,30,1
+Lyft,Bronx,2026-09,12,weekend,normal,145,7
+Lyft,Bronx,2026-09,12,weekend,high,44,5
+Lyft,Bronx,2026-09,12,weekend,unbanded,8879,278
+Lyft,Bronx,2026-09,13,weekday,low,549,19
+Lyft,Bronx,2026-09,13,weekday,normal,2082,82
+Lyft,Bronx,2026-09,13,weekday,high,769,26
+Lyft,Bronx,2026-09,13,weekday,unbanded,22784,690
+Lyft,Bronx,2026-09,13,weekend,low,37,0
+Lyft,Bronx,2026-09,13,weekend,normal,118,5
+Lyft,Bronx,2026-09,13,weekend,high,43,2
+Lyft,Bronx,2026-09,13,weekend,unbanded,9183,432
+Lyft,Bronx,2026-09,14,weekday,low,942,52
+Lyft,Bronx,2026-09,14,weekday,normal,3298,161
+Lyft,Bronx,2026-09,14,weekday,high,1295,97
+Lyft,Bronx,2026-09,14,weekday,unbanded,23898,1273
+Lyft,Bronx,2026-09,14,weekend,low,29,5
+Lyft,Bronx,2026-09,14,weekend,normal,93,5
+Lyft,Bronx,2026-09,14,weekend,high,48,1
+Lyft,Bronx,2026-09,14,weekend,unbanded,9855,412
+Lyft,Bronx,2026-09,15,weekday,low,1016,60
+Lyft,Bronx,2026-09,15,weekday,normal,3278,186
+Lyft,Bronx,2026-09,15,weekday,high,1303,99
+Lyft,Bronx,2026-09,15,weekday,unbanded,24233,1534
+Lyft,Bronx,2026-09,15,weekend,low,23,0
+Lyft,Bronx,2026-09,15,weekend,normal,104,3
+Lyft,Bronx,2026-09,15,weekend,high,29,1
+Lyft,Bronx,2026-09,15,weekend,unbanded,10344,486
+Lyft,Bronx,2026-09,16,weekday,low,1017,51
+Lyft,Bronx,2026-09,16,weekday,normal,3755,195
+Lyft,Bronx,2026-09,16,weekday,high,1347,102
+Lyft,Bronx,2026-09,16,weekday,unbanded,24707,1387
+Lyft,Bronx,2026-09,16,weekend,low,27,0
+Lyft,Bronx,2026-09,16,weekend,normal,135,3
+Lyft,Bronx,2026-09,16,weekend,high,42,3
+Lyft,Bronx,2026-09,16,weekend,unbanded,10279,566
+Lyft,Bronx,2026-09,17,weekday,low,1091,41
+Lyft,Bronx,2026-09,17,weekday,normal,3791,165
+Lyft,Bronx,2026-09,17,weekday,high,1348,81
+Lyft,Bronx,2026-09,17,weekday,unbanded,24672,1156
+Lyft,Bronx,2026-09,17,weekend,low,37,2
+Lyft,Bronx,2026-09,17,weekend,normal,96,4
+Lyft,Bronx,2026-09,17,weekend,high,35,1
+Lyft,Bronx,2026-09,17,weekend,unbanded,10518,433
+Lyft,Bronx,2026-09,18,weekday,low,722,20
+Lyft,Bronx,2026-09,18,weekday,normal,2849,67
+Lyft,Bronx,2026-09,18,weekday,high,1039,41
+Lyft,Bronx,2026-09,18,weekday,unbanded,23548,590
+Lyft,Bronx,2026-09,18,weekend,low,43,3
+Lyft,Bronx,2026-09,18,weekend,normal,109,10
+Lyft,Bronx,2026-09,18,weekend,high,56,2
+Lyft,Bronx,2026-09,18,weekend,unbanded,10692,376
+Lyft,Bronx,2026-09,19,weekday,low,586,13
+Lyft,Bronx,2026-09,19,weekday,normal,2289,76
+Lyft,Bronx,2026-09,19,weekday,high,821,36
+Lyft,Bronx,2026-09,19,weekday,unbanded,23955,671
+Lyft,Bronx,2026-09,19,weekend,low,21,0
+Lyft,Bronx,2026-09,19,weekend,normal,71,3
+Lyft,Bronx,2026-09,19,weekend,high,26,3
+Lyft,Bronx,2026-09,19,weekend,unbanded,10792,619
+Lyft,Bronx,2026-09,20,weekday,low,375,7
+Lyft,Bronx,2026-09,20,weekday,normal,1675,40
+Lyft,Bronx,2026-09,20,weekday,high,594,18
+Lyft,Bronx,2026-09,20,weekday,unbanded,21776,560
+Lyft,Bronx,2026-09,20,weekend,low,27,2
+Lyft,Bronx,2026-09,20,weekend,normal,86,7
+Lyft,Bronx,2026-09,20,weekend,high,33,2
+Lyft,Bronx,2026-09,20,weekend,unbanded,9743,572
+Lyft,Bronx,2026-09,21,weekday,low,306,9
+Lyft,Bronx,2026-09,21,weekday,normal,1215,28
+Lyft,Bronx,2026-09,21,weekday,high,384,17
+Lyft,Bronx,2026-09,21,weekday,unbanded,21051,691
+Lyft,Bronx,2026-09,21,weekend,low,24,3
+Lyft,Bronx,2026-09,21,weekend,normal,112,4
+Lyft,Bronx,2026-09,21,weekend,high,38,3
+Lyft,Bronx,2026-09,21,weekend,unbanded,9831,612
+Lyft,Bronx,2026-09,22,weekday,low,246,12
+Lyft,Bronx,2026-09,22,weekday,normal,1311,58
+Lyft,Bronx,2026-09,22,weekday,high,331,30
+Lyft,Bronx,2026-09,22,weekday,unbanded,22103,1353
+Lyft,Bronx,2026-09,22,weekend,low,3,0
+Lyft,Bronx,2026-09,22,weekend,normal,54,8
+Lyft,Bronx,2026-09,22,weekend,high,16,2
+Lyft,Bronx,2026-09,22,weekend,unbanded,9929,1219
+Lyft,Bronx,2026-09,23,weekday,low,208,7
+Lyft,Bronx,2026-09,23,weekday,normal,1226,64
+Lyft,Bronx,2026-09,23,weekday,high,328,31
+Lyft,Bronx,2026-09,23,weekday,unbanded,19898,1190
+Lyft,Bronx,2026-09,23,weekend,low,2,0
+Lyft,Bronx,2026-09,23,weekend,normal,53,2
+Lyft,Bronx,2026-09,23,weekend,high,9,4
+Lyft,Bronx,2026-09,23,weekend,unbanded,8814,942
+Lyft,Brooklyn,2026-09,0,weekday,low,855,11
+Lyft,Brooklyn,2026-09,0,weekday,normal,4898,67
+Lyft,Brooklyn,2026-09,0,weekday,high,1498,37
+Lyft,Brooklyn,2026-09,0,weekday,unbanded,26327,484
+Lyft,Brooklyn,2026-09,0,weekend,low,933,38
+Lyft,Brooklyn,2026-09,0,weekend,normal,2552,74
+Lyft,Brooklyn,2026-09,0,weekend,high,1281,79
+Lyft,Brooklyn,2026-09,0,weekend,unbanded,24241,913
+Lyft,Brooklyn,2026-09,1,weekday,low,310,2
+Lyft,Brooklyn,2026-09,1,weekday,normal,1929,27
+Lyft,Brooklyn,2026-09,1,weekday,high,566,8
+Lyft,Brooklyn,2026-09,1,weekday,unbanded,18694,314
+Lyft,Brooklyn,2026-09,1,weekend,low,655,29
+Lyft,Brooklyn,2026-09,1,weekend,normal,1972,79
+Lyft,Brooklyn,2026-09,1,weekend,high,968,54
+Lyft,Brooklyn,2026-09,1,weekend,unbanded,21055,748
+Lyft,Brooklyn,2026-09,2,weekday,low,141,2
+Lyft,Brooklyn,2026-09,2,weekday,normal,737,19
+Lyft,Brooklyn,2026-09,2,weekday,high,249,13
+Lyft,Brooklyn,2026-09,2,weekday,unbanded,13846,433
+Lyft,Brooklyn,2026-09,2,weekend,low,499,43
+Lyft,Brooklyn,2026-09,2,weekend,normal,1139,113
+Lyft,Brooklyn,2026-09,2,weekend,high,600,61
+Lyft,Brooklyn,2026-09,2,weekend,unbanded,16504,1069
+Lyft,Brooklyn,2026-09,3,weekday,low,98,4
+Lyft,Brooklyn,2026-09,3,weekday,normal,540,23
+Lyft,Brooklyn,2026-09,3,weekday,high,160,11
+Lyft,Brooklyn,2026-09,3,weekday,unbanded,12048,644
+Lyft,Brooklyn,2026-09,3,weekend,low,269,49
+Lyft,Brooklyn,2026-09,3,weekend,normal,592,89
+Lyft,Brooklyn,2026-09,3,weekend,high,351,61
+Lyft,Brooklyn,2026-09,3,weekend,unbanded,13364,1303
+Lyft,Brooklyn,2026-09,4,weekday,low,243,15
+Lyft,Brooklyn,2026-09,4,weekday,normal,1148,36
+Lyft,Brooklyn,2026-09,4,weekday,high,300,32
+Lyft,Brooklyn,2026-09,4,weekday,unbanded,13502,958
+Lyft,Brooklyn,2026-09,4,weekend,low,143,12
+Lyft,Brooklyn,2026-09,4,weekend,normal,278,35
+Lyft,Brooklyn,2026-09,4,weekend,high,201,41
+Lyft,Brooklyn,2026-09,4,weekend,unbanded,10085,809
+Lyft,Brooklyn,2026-09,5,weekday,low,366,22
+Lyft,Brooklyn,2026-09,5,weekday,normal,2036,118
+Lyft,Brooklyn,2026-09,5,weekday,high,656,64
+Lyft,Brooklyn,2026-09,5,weekday,unbanded,17734,1430
+Lyft,Brooklyn,2026-09,5,weekend,low,29,4
+Lyft,Brooklyn,2026-09,5,weekend,normal,177,6
+Lyft,Brooklyn,2026-09,5,weekend,high,57,2
+Lyft,Brooklyn,2026-09,5,weekend,unbanded,7913,310
+Lyft,Brooklyn,2026-09,6,weekday,low,1246,93
+Lyft,Brooklyn,2026-09,6,weekday,normal,5025,406
+Lyft,Brooklyn,2026-09,6,weekday,high,1999,270
+Lyft,Brooklyn,2026-09,6,weekday,unbanded,28269,1900
+Lyft,Brooklyn,2026-09,6,weekend,low,36,2
+Lyft,Brooklyn,2026-09,6,weekend,normal,157,12
+Lyft,Brooklyn,2026-09,6,weekend,high,62,5
+Lyft,Brooklyn,2026-09,6,weekend,unbanded,9201,521
+Lyft,Brooklyn,2026-09,7,weekday,low,4926,511
+Lyft,Brooklyn,2026-09,7,weekday,normal,8974,1276
+Lyft,Brooklyn,2026-09,7,weekday,high,6017,1129
+Lyft,Brooklyn,2026-09,7,weekday,unbanded,33997,3590
+Lyft,Brooklyn,2026-09,7,weekend,low,29,3
+Lyft,Brooklyn,2026-09,7,weekend,normal,248,17
+Lyft,Brooklyn,2026-09,7,weekend,high,83,3
+Lyft,Brooklyn,2026-09,7,weekend,unbanded,11753,345
+Lyft,Brooklyn,2026-09,8,weekday,low,4492,245
+Lyft,Brooklyn,2026-09,8,weekday,normal,12976,626
+Lyft,Brooklyn,2026-09,8,weekday,high,5670,415
+Lyft,Brooklyn,2026-09,8,weekday,unbanded,38847,2647
+Lyft,Brooklyn,2026-09,8,weekend,low,122,3
+Lyft,Brooklyn,2026-09,8,weekend,normal,603,10
+Lyft,Brooklyn,2026-09,8,weekend,high,213,6
+Lyft,Brooklyn,2026-09,8,weekend,unbanded,14280,254
+Lyft,Brooklyn,2026-09,9,weekday,low,2632,60
+Lyft,Brooklyn,2026-09,9,weekday,normal,10318,204
+Lyft,Brooklyn,2026-09,9,weekday,high,3647,116
+Lyft,Brooklyn,2026-09,9,weekday,unbanded,38595,996
+Lyft,Brooklyn,2026-09,9,weekend,low,260,0
+Lyft,Brooklyn,2026-09,9,weekend,normal,935,24
+Lyft,Brooklyn,2026-09,9,weekend,high,340,11
+Lyft,Brooklyn,2026-09,9,weekend,unbanded,17114,372
+Lyft,Brooklyn,2026-09,10,weekday,low,1768,13
+Lyft,Brooklyn,2026-09,10,weekday,normal,7012,95
+Lyft,Brooklyn,2026-09,10,weekday,high,2562,40
+Lyft,Brooklyn,2026-09,10,weekday,unbanded,35464,453
+Lyft,Brooklyn,2026-09,10,weekend,low,301,4
+Lyft,Brooklyn,2026-09,10,weekend,normal,1198,25
+Lyft,Brooklyn,2026-09,10,weekend,high,465,7
+Lyft,Brooklyn,2026-09,10,weekend,unbanded,19058,331
+Lyft,Brooklyn,2026-09,11,weekday,low,1649,21
+Lyft,Brooklyn,2026-09,11,weekday,normal,6546,81
+Lyft,Brooklyn,2026-09,11,weekday,high,2311,53
+Lyft,Brooklyn,2026-09,11,weekday,unbanded,35083,579
+Lyft,Brooklyn,2026-09,11,weekend,low,420,5
+Lyft,Brooklyn,2026-09,11,weekend,normal,1280,25
+Lyft,Brooklyn,2026-09,11,weekend,high,529,12
+Lyft,Brooklyn,2026-09,11,weekend,unbanded,19982,369
+Lyft,Brooklyn,2026-09,12,weekday,low,1778,46
+Lyft,Brooklyn,2026-09,12,weekday,normal,6834,152
+Lyft,Brooklyn,2026-09,12,weekday,high,2395,95
+Lyft,Brooklyn,2026-09,12,weekday,unbanded,34580,893
+Lyft,Brooklyn,2026-09,12,weekend,low,358,6
+Lyft,Brooklyn,2026-09,12,weekend,normal,1224,28
+Lyft,Brooklyn,2026-09,12,weekend,high,446,15
+Lyft,Brooklyn,2026-09,12,weekend,unbanded,19913,452
+Lyft,Brooklyn,2026-09,13,weekday,low,1934,82
+Lyft,Brooklyn,2026-09,13,weekday,normal,6852,239
+Lyft,Brooklyn,2026-09,13,weekday,high,2646,128
+Lyft,Brooklyn,2026-09,13,weekday,unbanded,34752,1266
+Lyft,Brooklyn,2026-09,13,weekend,low,397,15
+Lyft,Brooklyn,2026-09,13,weekend,normal,1113,27
+Lyft,Brooklyn,2026-09,13,weekend,high,524,22
+Lyft,Brooklyn,2026-09,13,weekend,unbanded,19889,573
+Lyft,Brooklyn,2026-09,14,weekday,low,2629,92
+Lyft,Brooklyn,2026-09,14,weekday,normal,9003,319
+Lyft,Brooklyn,2026-09,14,weekday,high,3546,208
+Lyft,Brooklyn,2026-09,14,weekday,unbanded,35514,1443
+Lyft,Brooklyn,2026-09,14,weekend,low,463,17
+Lyft,Brooklyn,2026-09,14,weekend,normal,1403,32
+Lyft,Brooklyn,2026-09,14,weekend,high,685,25
+Lyft,Brooklyn,2026-09,14,weekend,unbanded,20873,726
+Lyft,Brooklyn,2026-09,15,weekday,low,3069,109
+Lyft,Brooklyn,2026-09,15,weekday,normal,9819,333
+Lyft,Brooklyn,2026-09,15,weekday,high,3825,185
+Lyft,Brooklyn,2026-09,15,weekday,unbanded,36348,1455
+Lyft,Brooklyn,2026-09,15,weekend,low,438,5
+Lyft,Brooklyn,2026-09,15,weekend,normal,1515,37
+Lyft,Brooklyn,2026-09,15,weekend,high,650,26
+Lyft,Brooklyn,2026-09,15,weekend,unbanded,22033,520
+Lyft,Brooklyn,2026-09,16,weekday,low,3074,51
+Lyft,Brooklyn,2026-09,16,weekday,normal,10256,227
+Lyft,Brooklyn,2026-09,16,weekday,high,3978,154
+Lyft,Brooklyn,2026-09,16,weekday,unbanded,36498,999
+Lyft,Brooklyn,2026-09,16,weekend,low,492,16
+Lyft,Brooklyn,2026-09,16,weekend,normal,1545,37
+Lyft,Brooklyn,2026-09,16,weekend,high,669,19
+Lyft,Brooklyn,2026-09,16,weekend,unbanded,23062,564
+Lyft,Brooklyn,2026-09,17,weekday,low,3617,96
+Lyft,Brooklyn,2026-09,17,weekday,normal,12288,336
+Lyft,Brooklyn,2026-09,17,weekday,high,4756,206
+Lyft,Brooklyn,2026-09,17,weekday,unbanded,39877,1367
+Lyft,Brooklyn,2026-09,17,weekend,low,564,6
+Lyft,Brooklyn,2026-09,17,weekend,normal,1610,32
+Lyft,Brooklyn,2026-09,17,weekend,high,776,9
+Lyft,Brooklyn,2026-09,17,weekend,unbanded,24563,612
+Lyft,Brooklyn,2026-09,18,weekday,low,3982,112
+Lyft,Brooklyn,2026-09,18,weekday,normal,13061,332
+Lyft,Brooklyn,2026-09,18,weekday,high,5043,203
+Lyft,Brooklyn,2026-09,18,weekday,unbanded,41157,1191
+Lyft,Brooklyn,2026-09,18,weekend,low,643,11
+Lyft,Brooklyn,2026-09,18,weekend,normal,1724,23
+Lyft,Brooklyn,2026-09,18,weekend,high,873,27
+Lyft,Brooklyn,2026-09,18,weekend,unbanded,25158,791
+Lyft,Brooklyn,2026-09,19,weekday,low,3159,60
+Lyft,Brooklyn,2026-09,19,weekday,normal,12000,199
+Lyft,Brooklyn,2026-09,19,weekday,high,4409,139
+Lyft,Brooklyn,2026-09,19,weekday,unbanded,43667,922
+Lyft,Brooklyn,2026-09,19,weekend,low,602,12
+Lyft,Brooklyn,2026-09,19,weekend,normal,1512,29
+Lyft,Brooklyn,2026-09,19,weekend,high,792,43
+Lyft,Brooklyn,2026-09,19,weekend,unbanded,25402,1101
+Lyft,Brooklyn,2026-09,20,weekday,low,2417,30
+Lyft,Brooklyn,2026-09,20,weekday,normal,9502,140
+Lyft,Brooklyn,2026-09,20,weekday,high,3309,98
+Lyft,Brooklyn,2026-09,20,weekday,unbanded,39231,815
+Lyft,Brooklyn,2026-09,20,weekend,low,531,12
+Lyft,Brooklyn,2026-09,20,weekend,normal,1339,54
+Lyft,Brooklyn,2026-09,20,weekend,high,657,33
+Lyft,Brooklyn,2026-09,20,weekend,unbanded,22528,848
+Lyft,Brooklyn,2026-09,21,weekday,low,1972,24
+Lyft,Brooklyn,2026-09,21,weekday,normal,9622,118
+Lyft,Brooklyn,2026-09,21,weekday,high,2897,72
+Lyft,Brooklyn,2026-09,21,weekday,unbanded,39862,722
+Lyft,Brooklyn,2026-09,21,weekend,low,395,8
+Lyft,Brooklyn,2026-09,21,weekend,normal,1717,49
+Lyft,Brooklyn,2026-09,21,weekend,high,676,16
+Lyft,Brooklyn,2026-09,21,weekend,unbanded,22494,748
+Lyft,Brooklyn,2026-09,22,weekday,low,2218,69
+Lyft,Brooklyn,2026-09,22,weekday,normal,10122,282
+Lyft,Brooklyn,2026-09,22,weekday,high,3475,331
+Lyft,Brooklyn,2026-09,22,weekday,unbanded,42139,1776
+Lyft,Brooklyn,2026-09,22,weekend,low,352,14
+Lyft,Brooklyn,2026-09,22,weekend,normal,1533,82
+Lyft,Brooklyn,2026-09,22,weekend,high,626,39
+Lyft,Brooklyn,2026-09,22,weekend,unbanded,23753,1635
+Lyft,Brooklyn,2026-09,23,weekday,low,1861,29
+Lyft,Brooklyn,2026-09,23,weekday,normal,8687,204
+Lyft,Brooklyn,2026-09,23,weekday,high,3092,319
+Lyft,Brooklyn,2026-09,23,weekday,unbanded,37103,1547
+Lyft,Brooklyn,2026-09,23,weekend,low,515,34
+Lyft,Brooklyn,2026-09,23,weekend,normal,1678,99
+Lyft,Brooklyn,2026-09,23,weekend,high,874,70
+Lyft,Brooklyn,2026-09,23,weekend,unbanded,21968,1810
+Lyft,Manhattan,2026-09,0,weekday,low,422,15
+Lyft,Manhattan,2026-09,0,weekday,normal,1386,42
+Lyft,Manhattan,2026-09,0,weekday,high,532,35
+Lyft,Manhattan,2026-09,0,weekday,unbanded,35090,847
+Lyft,Manhattan,2026-09,0,weekend,low,442,52
+Lyft,Manhattan,2026-09,0,weekend,normal,696,130
+Lyft,Manhattan,2026-09,0,weekend,high,478,91
+Lyft,Manhattan,2026-09,0,weekend,unbanded,27749,2965
+Lyft,Manhattan,2026-09,1,weekday,low,107,1
+Lyft,Manhattan,2026-09,1,weekday,normal,495,4
+Lyft,Manhattan,2026-09,1,weekday,high,189,3
+Lyft,Manhattan,2026-09,1,weekday,unbanded,23530,281
+Lyft,Manhattan,2026-09,1,weekend,low,342,49
+Lyft,Manhattan,2026-09,1,weekend,normal,630,121
+Lyft,Manhattan,2026-09,1,weekend,high,374,71
+Lyft,Manhattan,2026-09,1,weekend,unbanded,24695,2349
+Lyft,Manhattan,2026-09,2,weekday,low,36,1
+Lyft,Manhattan,2026-09,2,weekday,normal,198,3
+Lyft,Manhattan,2026-09,2,weekday,high,74,1
+Lyft,Manhattan,2026-09,2,weekday,unbanded,15755,175
+Lyft,Manhattan,2026-09,2,weekend,low,192,31
+Lyft,Manhattan,2026-09,2,weekend,normal,466,78
+Lyft,Manhattan,2026-09,2,weekend,high,251,36
+Lyft,Manhattan,2026-09,2,weekend,unbanded,20940,1744
+Lyft,Manhattan,2026-09,3,weekday,low,12,0
+Lyft,Manhattan,2026-09,3,weekday,normal,84,1
+Lyft,Manhattan,2026-09,3,weekday,high,21,1
+Lyft,Manhattan,2026-09,3,weekday,unbanded,12220,213
+Lyft,Manhattan,2026-09,3,weekend,low,42,5
+Lyft,Manhattan,2026-09,3,weekend,normal,211,26
+Lyft,Manhattan,2026-09,3,weekend,high,85,13
+Lyft,Manhattan,2026-09,3,weekend,unbanded,16401,1038
+Lyft,Manhattan,2026-09,4,weekday,low,249,7
+Lyft,Manhattan,2026-09,4,weekday,normal,1021,10
+Lyft,Manhattan,2026-09,4,weekday,high,184,10
+Lyft,Manhattan,2026-09,4,weekday,unbanded,14000,407
+Lyft,Manhattan,2026-09,4,weekend,low,14,0
+Lyft,Manhattan,2026-09,4,weekend,normal,40,3
+Lyft,Manhattan,2026-09,4,weekend,high,12,0
+Lyft,Manhattan,2026-09,4,weekend,unbanded,11217,705
+Lyft,Manhattan,2026-09,5,weekday,low,468,19
+Lyft,Manhattan,2026-09,5,weekday,normal,1997,59
+Lyft,Manhattan,2026-09,5,weekday,high,495,37
+Lyft,Manhattan,2026-09,5,weekday,unbanded,17704,902
+Lyft,Manhattan,2026-09,5,weekend,low,17,0
+Lyft,Manhattan,2026-09,5,weekend,normal,53,0
+Lyft,Manhattan,2026-09,5,weekend,high,5,0
+Lyft,Manhattan,2026-09,5,weekend,unbanded,7294,262
+Lyft,Manhattan,2026-09,6,weekday,low,1062,34
+Lyft,Manhattan,2026-09,6,weekday,normal,3863,115
+Lyft,Manhattan,2026-09,6,weekday,high,1331,74
+Lyft,Manhattan,2026-09,6,weekday,unbanded,29170,1166
+Lyft,Manhattan,2026-09,6,weekend,low,20,1
+Lyft,Manhattan,2026-09,6,weekend,normal,125,2
+Lyft,Manhattan,2026-09,6,weekend,high,24,2
+Lyft,Manhattan,2026-09,6,weekend,unbanded,8490,305
+Lyft,Manhattan,2026-09,7,weekday,low,3161,157
+Lyft,Manhattan,2026-09,7,weekday,normal,5726,448
+Lyft,Manhattan,2026-09,7,weekday,high,3846,500
+Lyft,Manhattan,2026-09,7,weekday,unbanded,39588,2969
+Lyft,Manhattan,2026-09,7,weekend,low,27,1
+Lyft,Manhattan,2026-09,7,weekend,normal,144,3
+Lyft,Manhattan,2026-09,7,weekend,high,33,0
+Lyft,Manhattan,2026-09,7,weekend,unbanded,11262,223
+Lyft,Manhattan,2026-09,8,weekday,low,3739,195
+Lyft,Manhattan,2026-09,8,weekday,normal,8641,590
+Lyft,Manhattan,2026-09,8,weekday,high,4382,399
+Lyft,Manhattan,2026-09,8,weekday,unbanded,46148,4028
+Lyft,Manhattan,2026-09,8,weekend,low,31,0
+Lyft,Manhattan,2026-09,8,weekend,normal,147,1
+Lyft,Manhattan,2026-09,8,weekend,high,44,0
+Lyft,Manhattan,2026-09,8,weekend,unbanded,13960,161
+Lyft,Manhattan,2026-09,9,weekday,low,2385,38
+Lyft,Manhattan,2026-09,9,weekday,normal,6467,164
+Lyft,Manhattan,2026-09,9,weekday,high,2882,111
+Lyft,Manhattan,2026-09,9,weekday,unbanded,46064,1451
+Lyft,Manhattan,2026-09,9,weekend,low,124,3
+Lyft,Manhattan,2026-09,9,weekend,normal,350,9
+Lyft,Manhattan,2026-09,9,weekend,high,143,9
+Lyft,Manhattan,2026-09,9,weekend,unbanded,18299,287
+Lyft,Manhattan,2026-09,10,weekday,low,1691,24
+Lyft,Manhattan,2026-09,10,weekday,normal,4641,53
+Lyft,Manhattan,2026-09,10,weekday,high,1963,31
+Lyft,Manhattan,2026-09,10,weekday,unbanded,41402,740
+Lyft,Manhattan,2026-09,10,weekend,low,140,3
+Lyft,Manhattan,2026-09,10,weekend,normal,307,9
+Lyft,Manhattan,2026-09,10,weekend,high,127,6
+Lyft,Manhattan,2026-09,10,weekend,unbanded,21608,416
+Lyft,Manhattan,2026-09,11,weekday,low,1506,29
+Lyft,Manhattan,2026-09,11,weekday,normal,4270,67
+Lyft,Manhattan,2026-09,11,weekday,high,1713,54
+Lyft,Manhattan,2026-09,11,weekday,unbanded,41988,943
+Lyft,Manhattan,2026-09,11,weekend,low,176,5
+Lyft,Manhattan,2026-09,11,weekend,normal,422,15
+Lyft,Manhattan,2026-09,11,weekend,high,202,16
+Lyft,Manhattan,2026-09,11,weekend,unbanded,23931,1096
+Lyft,Manhattan,2026-09,12,weekday,low,1375,27
+Lyft,Manhattan,2026-09,12,weekday,normal,3922,105
+Lyft,Manhattan,2026-09,12,weekday,high,1632,56
+Lyft,Manhattan,2026-09,12,weekday,unbanded,42447,1269
+Lyft,Manhattan,2026-09,12,weekend,low,117,11
+Lyft,Manhattan,2026-09,12,weekend,normal,319,21
+Lyft,Manhattan,2026-09,12,weekend,high,135,11
+Lyft,Manhattan,2026-09,12,weekend,unbanded,24071,1154
+Lyft,Manhattan,2026-09,13,weekday,low,1386,38
+Lyft,Manhattan,2026-09,13,weekday,normal,4057,137
+Lyft,Manhattan,2026-09,13,weekday,high,1656,91
+Lyft,Manhattan,2026-09,13,weekday,unbanded,43824,1694
+Lyft,Manhattan,2026-09,13,weekend,low,124,13
+Lyft,Manhattan,2026-09,13,weekend,normal,358,28
+Lyft,Manhattan,2026-09,13,weekend,high,162,16
+Lyft,Manhattan,2026-09,13,weekend,unbanded,23780,1222
+Lyft,Manhattan,2026-09,14,weekday,low,1679,64
+Lyft,Manhattan,2026-09,14,weekday,normal,4492,198
+Lyft,Manhattan,2026-09,14,weekday,high,1919,133
+Lyft,Manhattan,2026-09,14,weekday,unbanded,45100,2448
+Lyft,Manhattan,2026-09,14,weekend,low,110,8
+Lyft,Manhattan,2026-09,14,weekend,normal,271,9
+Lyft,Manhattan,2026-09,14,weekend,high,139,17
+Lyft,Manhattan,2026-09,14,weekend,unbanded,23982,1261
+Lyft,Manhattan,2026-09,15,weekday,low,1908,102
+Lyft,Manhattan,2026-09,15,weekday,normal,4767,350
+Lyft,Manhattan,2026-09,15,weekday,high,2291,254
+Lyft,Manhattan,2026-09,15,weekday,unbanded,46023,3582
+Lyft,Manhattan,2026-09,15,weekend,low,98,7
+Lyft,Manhattan,2026-09,15,weekend,normal,215,12
+Lyft,Manhattan,2026-09,15,weekend,high,123,6
+Lyft,Manhattan,2026-09,15,weekend,unbanded,24193,1026
+Lyft,Manhattan,2026-09,16,weekday,low,1997,100
+Lyft,Manhattan,2026-09,16,weekday,normal,4845,344
+Lyft,Manhattan,2026-09,16,weekday,high,2440,282
+Lyft,Manhattan,2026-09,16,weekday,unbanded,47379,3855
+Lyft,Manhattan,2026-09,16,weekend,low,106,3
+Lyft,Manhattan,2026-09,16,weekend,normal,268,19
+Lyft,Manhattan,2026-09,16,weekend,high,127,10
+Lyft,Manhattan,2026-09,16,weekend,unbanded,26111,1499
+Lyft,Manhattan,2026-09,17,weekday,low,2590,164
+Lyft,Manhattan,2026-09,17,weekday,normal,5558,463
+Lyft,Manhattan,2026-09,17,weekday,high,3032,415
+Lyft,Manhattan,2026-09,17,weekday,unbanded,53893,6545
+Lyft,Manhattan,2026-09,17,weekend,low,139,5
+Lyft,Manhattan,2026-09,17,weekend,normal,272,15
+Lyft,Manhattan,2026-09,17,weekend,high,147,16
+Lyft,Manhattan,2026-09,17,weekend,unbanded,27353,1406
+Lyft,Manhattan,2026-09,18,weekday,low,3100,185
+Lyft,Manhattan,2026-09,18,weekday,normal,6584,426
+Lyft,Manhattan,2026-09,18,weekday,high,3821,368
+Lyft,Manhattan,2026-09,18,weekday,unbanded,56880,5309
+Lyft,Manhattan,2026-09,18,weekend,low,168,6
+Lyft,Manhattan,2026-09,18,weekend,normal,344,16
+Lyft,Manhattan,2026-09,18,weekend,high,221,15
+Lyft,Manhattan,2026-09,18,weekend,unbanded,28511,1062
+Lyft,Manhattan,2026-09,19,weekday,low,2812,126
+Lyft,Manhattan,2026-09,19,weekday,normal,6313,357
+Lyft,Manhattan,2026-09,19,weekday,high,3455,238
+Lyft,Manhattan,2026-09,19,weekday,unbanded,63455,4146
+Lyft,Manhattan,2026-09,19,weekend,low,166,1
+Lyft,Manhattan,2026-09,19,weekend,normal,329,16
+Lyft,Manhattan,2026-09,19,weekend,high,217,9
+Lyft,Manhattan,2026-09,19,weekend,unbanded,29676,1207
+Lyft,Manhattan,2026-09,20,weekday,low,2123,84
+Lyft,Manhattan,2026-09,20,weekday,normal,5001,304
+Lyft,Manhattan,2026-09,20,weekday,high,2561,144
+Lyft,Manhattan,2026-09,20,weekday,unbanded,61423,3118
+Lyft,Manhattan,2026-09,20,weekend,low,103,3
+Lyft,Manhattan,2026-09,20,weekend,normal,242,18
+Lyft,Manhattan,2026-09,20,weekend,high,135,7
+Lyft,Manhattan,2026-09,20,weekend,unbanded,25106,723
+Lyft,Manhattan,2026-09,21,weekday,low,1950,157
+Lyft,Manhattan,2026-09,21,weekday,normal,4969,459
+Lyft,Manhattan,2026-09,21,weekday,high,2493,289
+Lyft,Manhattan,2026-09,21,weekday,unbanded,63123,5356
+Lyft,Manhattan,2026-09,21,weekend,low,66,1
+Lyft,Manhattan,2026-09,21,weekend,normal,210,7
+Lyft,Manhattan,2026-09,21,weekend,high,106,2
+Lyft,Manhattan,2026-09,21,weekend,unbanded,25083,553
+Lyft,Manhattan,2026-09,22,weekday,low,1826,166
+Lyft,Manhattan,2026-09,22,weekday,normal,4120,455
+Lyft,Manhattan,2026-09,22,weekday,high,2331,369
+Lyft,Manhattan,2026-09,22,weekday,unbanded,61401,5979
+Lyft,Manhattan,2026-09,22,weekend,low,136,12
+Lyft,Manhattan,2026-09,22,weekend,normal,306,24
+Lyft,Manhattan,2026-09,22,weekend,high,179,27
+Lyft,Manhattan,2026-09,22,weekend,unbanded,27641,1593
+Lyft,Manhattan,2026-09,23,weekday,low,1392,79
+Lyft,Manhattan,2026-09,23,weekday,normal,3181,275
+Lyft,Manhattan,2026-09,23,weekday,high,1801,303
+Lyft,Manhattan,2026-09,23,weekday,unbanded,51289,4389
+Lyft,Manhattan,2026-09,23,weekend,low,207,10
+Lyft,Manhattan,2026-09,23,weekend,normal,335,36
+Lyft,Manhattan,2026-09,23,weekend,high,243,47
+Lyft,Manhattan,2026-09,23,weekend,unbanded,25074,2028
+Lyft,Queens (no airports),2026-09,0,weekday,low,320,25
+Lyft,Queens (no airports),2026-09,0,weekday,normal,2092,111
+Lyft,Queens (no airports),2026-09,0,weekday,high,636,30
+Lyft,Queens (no airports),2026-09,0,weekday,unbanded,16313,1536
+Lyft,Queens (no airports),2026-09,0,weekend,low,184,8
+Lyft,Queens (no airports),2026-09,0,weekend,normal,611,41
+Lyft,Queens (no airports),2026-09,0,weekend,high,290,25
+Lyft,Queens (no airports),2026-09,0,weekend,unbanded,12835,1335
+Lyft,Queens (no airports),2026-09,1,weekday,low,174,13
+Lyft,Queens (no airports),2026-09,1,weekday,normal,1001,29
+Lyft,Queens (no airports),2026-09,1,weekday,high,318,12
+Lyft,Queens (no airports),2026-09,1,weekday,unbanded,12296,650
+Lyft,Queens (no airports),2026-09,1,weekend,low,121,9
+Lyft,Queens (no airports),2026-09,1,weekend,normal,389,10
+Lyft,Queens (no airports),2026-09,1,weekend,high,157,4
+Lyft,Queens (no airports),2026-09,1,weekend,unbanded,11115,844
+Lyft,Queens (no airports),2026-09,2,weekday,low,67,1
+Lyft,Queens (no airports),2026-09,2,weekday,normal,426,19
+Lyft,Queens (no airports),2026-09,2,weekday,high,107,4
+Lyft,Queens (no airports),2026-09,2,weekday,unbanded,9615,523
+Lyft,Queens (no airports),2026-09,2,weekend,low,78,7
+Lyft,Queens (no airports),2026-09,2,weekend,normal,272,10
+Lyft,Queens (no airports),2026-09,2,weekend,high,106,4
+Lyft,Queens (no airports),2026-09,2,weekend,unbanded,8912,557
+Lyft,Queens (no airports),2026-09,3,weekday,low,69,3
+Lyft,Queens (no airports),2026-09,3,weekday,normal,358,14
+Lyft,Queens (no airports),2026-09,3,weekday,high,103,4
+Lyft,Queens (no airports),2026-09,3,weekday,unbanded,9575,666
+Lyft,Queens (no airports),2026-09,3,weekend,low,33,1
+Lyft,Queens (no airports),2026-09,3,weekend,normal,191,13
+Lyft,Queens (no airports),2026-09,3,weekend,high,69,3
+Lyft,Queens (no airports),2026-09,3,weekend,unbanded,8073,621
+Lyft,Queens (no airports),2026-09,4,weekday,low,275,8
+Lyft,Queens (no airports),2026-09,4,weekday,normal,1505,70
+Lyft,Queens (no airports),2026-09,4,weekday,high,318,15
+Lyft,Queens (no airports),2026-09,4,weekday,unbanded,13006,902
+Lyft,Queens (no airports),2026-09,4,weekend,low,45,2
+Lyft,Queens (no airports),2026-09,4,weekend,normal,137,8
+Lyft,Queens (no airports),2026-09,4,weekend,high,60,5
+Lyft,Queens (no airports),2026-09,4,weekend,unbanded,8494,784
+Lyft,Queens (no airports),2026-09,5,weekday,low,449,16
+Lyft,Queens (no airports),2026-09,5,weekday,normal,3335,110
+Lyft,Queens (no airports),2026-09,5,weekday,high,655,20
+Lyft,Queens (no airports),2026-09,5,weekday,unbanded,17867,863
+Lyft,Queens (no airports),2026-09,5,weekend,low,6,0
+Lyft,Queens (no airports),2026-09,5,weekend,normal,59,0
+Lyft,Queens (no airports),2026-09,5,weekend,high,18,0
+Lyft,Queens (no airports),2026-09,5,weekend,unbanded,7839,565
+Lyft,Queens (no airports),2026-09,6,weekday,low,915,46
+Lyft,Queens (no airports),2026-09,6,weekday,normal,5344,188
+Lyft,Queens (no airports),2026-09,6,weekday,high,1326,59
+Lyft,Queens (no airports),2026-09,6,weekday,unbanded,27484,1267
+Lyft,Queens (no airports),2026-09,6,weekend,low,18,0
+Lyft,Queens (no airports),2026-09,6,weekend,normal,165,5
+Lyft,Queens (no airports),2026-09,6,weekend,high,30,2
+Lyft,Queens (no airports),2026-09,6,weekend,unbanded,9863,662
+Lyft,Queens (no airports),2026-09,7,weekday,low,2714,166
+Lyft,Queens (no airports),2026-09,7,weekday,normal,8464,634
+Lyft,Queens (no airports),2026-09,7,weekday,high,3790,507
+Lyft,Queens (no airports),2026-09,7,weekday,unbanded,31947,2712
+Lyft,Queens (no airports),2026-09,7,weekend,low,29,3
+Lyft,Queens (no airports),2026-09,7,weekend,normal,207,7
+Lyft,Queens (no airports),2026-09,7,weekend,high,60,2
+Lyft,Queens (no airports),2026-09,7,weekend,unbanded,10706,330
+Lyft,Queens (no airports),2026-09,8,weekday,low,2772,110
+Lyft,Queens (no airports),2026-09,8,weekday,normal,11018,360
+Lyft,Queens (no airports),2026-09,8,weekday,high,3761,156
+Lyft,Queens (no airports),2026-09,8,weekday,unbanded,34262,1090
+Lyft,Queens (no airports),2026-09,8,weekend,low,66,3
+Lyft,Queens (no airports),2026-09,8,weekend,normal,481,7
+Lyft,Queens (no airports),2026-09,8,weekend,high,135,0
+Lyft,Queens (no airports),2026-09,8,weekend,unbanded,11962,248
+Lyft,Queens (no airports),2026-09,9,weekday,low,1729,21
+Lyft,Queens (no airports),2026-09,9,weekday,normal,7936,91
+Lyft,Queens (no airports),2026-09,9,weekday,high,2390,32
+Lyft,Queens (no airports),2026-09,9,weekday,unbanded,31350,402
+Lyft,Queens (no airports),2026-09,9,weekend,low,155,6
+Lyft,Queens (no airports),2026-09,9,weekend,normal,654,8
+Lyft,Queens (no airports),2026-09,9,weekend,high,269,3
+Lyft,Queens (no airports),2026-09,9,weekend,unbanded,12929,221
+Lyft,Queens (no airports),2026-09,10,weekday,low,1111,14
+Lyft,Queens (no airports),2026-09,10,weekday,normal,5330,59
+Lyft,Queens (no airports),2026-09,10,weekday,high,1737,22
+Lyft,Queens (no airports),2026-09,10,weekday,unbanded,26880,324
+Lyft,Queens (no airports),2026-09,10,weekend,low,200,0
+Lyft,Queens (no airports),2026-09,10,weekend,normal,956,16
+Lyft,Queens (no airports),2026-09,10,weekend,high,346,5
+Lyft,Queens (no airports),2026-09,10,weekend,unbanded,13711,272
+Lyft,Queens (no airports),2026-09,11,weekday,low,1056,21
+Lyft,Queens (no airports),2026-09,11,weekday,normal,4773,112
+Lyft,Queens (no airports),2026-09,11,weekday,high,1490,22
+Lyft,Queens (no airports),2026-09,11,weekday,unbanded,26459,424
+Lyft,Queens (no airports),2026-09,11,weekend,low,307,8
+Lyft,Queens (no airports),2026-09,11,weekend,normal,898,20
+Lyft,Queens (no airports),2026-09,11,weekend,high,343,19
+Lyft,Queens (no airports),2026-09,11,weekend,unbanded,13555,306
+Lyft,Queens (no airports),2026-09,12,weekday,low,1014,22
+Lyft,Queens (no airports),2026-09,12,weekday,normal,4284,79
+Lyft,Queens (no airports),2026-09,12,weekday,high,1405,31
+Lyft,Queens (no airports),2026-09,12,weekday,unbanded,26471,551
+Lyft,Queens (no airports),2026-09,12,weekend,low,253,4
+Lyft,Queens (no airports),2026-09,12,weekend,normal,717,5
+Lyft,Queens (no airports),2026-09,12,weekend,high,299,2
+Lyft,Queens (no airports),2026-09,12,weekend,unbanded,13229,285
+Lyft,Queens (no airports),2026-09,13,weekday,low,1152,27
+Lyft,Queens (no airports),2026-09,13,weekday,normal,5044,130
+Lyft,Queens (no airports),2026-09,13,weekday,high,1670,40
+Lyft,Queens (no airports),2026-09,13,weekday,unbanded,27951,779
+Lyft,Queens (no airports),2026-09,13,weekend,low,241,6
+Lyft,Queens (no airports),2026-09,13,weekend,normal,763,13
+Lyft,Queens (no airports),2026-09,13,weekend,high,307,6
+Lyft,Queens (no airports),2026-09,13,weekend,unbanded,13619,371
+Lyft,Queens (no airports),2026-09,14,weekday,low,1392,39
+Lyft,Queens (no airports),2026-09,14,weekday,normal,6063,212
+Lyft,Queens (no airports),2026-09,14,weekday,high,2109,87
+Lyft,Queens (no airports),2026-09,14,weekday,unbanded,29120,1237
+Lyft,Queens (no airports),2026-09,14,weekend,low,271,3
+Lyft,Queens (no airports),2026-09,14,weekend,normal,839,19
+Lyft,Queens (no airports),2026-09,14,weekend,high,362,9
+Lyft,Queens (no airports),2026-09,14,weekend,unbanded,13566,362
+Lyft,Queens (no airports),2026-09,15,weekday,low,1589,38
+Lyft,Queens (no airports),2026-09,15,weekday,normal,6424,187
+Lyft,Queens (no airports),2026-09,15,weekday,high,2182,87
+Lyft,Queens (no airports),2026-09,15,weekday,unbanded,29044,997
+Lyft,Queens (no airports),2026-09,15,weekend,low,205,3
+Lyft,Queens (no airports),2026-09,15,weekend,normal,868,14
+Lyft,Queens (no airports),2026-09,15,weekend,high,342,4
+Lyft,Queens (no airports),2026-09,15,weekend,unbanded,14328,411
+Lyft,Queens (no airports),2026-09,16,weekday,low,1738,42
+Lyft,Queens (no airports),2026-09,16,weekday,normal,6680,162
+Lyft,Queens (no airports),2026-09,16,weekday,high,2372,63
+Lyft,Queens (no airports),2026-09,16,weekday,unbanded,28550,893
+Lyft,Queens (no airports),2026-09,16,weekend,low,237,7
+Lyft,Queens (no airports),2026-09,16,weekend,normal,953,28
+Lyft,Queens (no airports),2026-09,16,weekend,high,357,11
+Lyft,Queens (no airports),2026-09,16,weekend,unbanded,14193,503
+Lyft,Queens (no airports),2026-09,17,weekday,low,1809,59
+Lyft,Queens (no airports),2026-09,17,weekday,normal,7196,189
+Lyft,Queens (no airports),2026-09,17,weekday,high,2612,86
+Lyft,Queens (no airports),2026-09,17,weekday,unbanded,29820,1090
+Lyft,Queens (no airports),2026-09,17,weekend,low,238,4
+Lyft,Queens (no airports),2026-09,17,weekend,normal,780,16
+Lyft,Queens (no airports),2026-09,17,weekend,high,333,13
+Lyft,Queens (no airports),2026-09,17,weekend,unbanded,14925,707
+Lyft,Queens (no airports),2026-09,18,weekday,low,1613,38
+Lyft,Queens (no airports),2026-09,18,weekday,normal,6258,125
+Lyft,Queens (no airports),2026-09,18,weekday,high,2263,59
+Lyft,Queens (no airports),2026-09,18,weekday,unbanded,29361,831
+Lyft,Queens (no airports),2026-09,18,weekend,low,283,9
+Lyft,Queens (no airports),2026-09,18,weekend,normal,852,22
+Lyft,Queens (no airports),2026-09,18,weekend,high,332,13
+Lyft,Queens (no airports),2026-09,18,weekend,unbanded,15091,882
+Lyft,Queens (no airports),2026-09,19,weekday,low,1424,34
+Lyft,Queens (no airports),2026-09,19,weekday,normal,5701,121
+Lyft,Queens (no airports),2026-09,19,weekday,high,1944,52
+Lyft,Queens (no airports),2026-09,19,weekday,unbanded,29161,822
+Lyft,Queens (no airports),2026-09,19,weekend,low,271,16
+Lyft,Queens (no airports),2026-09,19,weekend,normal,754,23
+Lyft,Queens (no airports),2026-09,19,weekend,high,357,22
+Lyft,Queens (no airports),2026-09,19,weekend,unbanded,15452,979
+Lyft,Queens (no airports),2026-09,20,weekday,low,1118,21
+Lyft,Queens (no airports),2026-09,20,weekday,normal,4661,91
+Lyft,Queens (no airports),2026-09,20,weekday,high,1548,48
+Lyft,Queens (no airports),2026-09,20,weekday,unbanded,25218,777
+Lyft,Queens (no airports),2026-09,20,weekend,low,180,5
+Lyft,Queens (no airports),2026-09,20,weekend,normal,579,28
+Lyft,Queens (no airports),2026-09,20,weekend,high,270,8
+Lyft,Queens (no airports),2026-09,20,weekend,unbanded,13478,772
+Lyft,Queens (no airports),2026-09,21,weekday,low,829,22
+Lyft,Queens (no airports),2026-09,21,weekday,normal,4321,85
+Lyft,Queens (no airports),2026-09,21,weekday,high,1341,31
+Lyft,Queens (no airports),2026-09,21,weekday,unbanded,25481,1285
+Lyft,Queens (no airports),2026-09,21,weekend,low,125,2
+Lyft,Queens (no airports),2026-09,21,weekend,normal,553,28
+Lyft,Queens (no airports),2026-09,21,weekend,high,182,2
+Lyft,Queens (no airports),2026-09,21,weekend,unbanded,13084,832
+Lyft,Queens (no airports),2026-09,22,weekday,low,712,37
+Lyft,Queens (no airports),2026-09,22,weekday,normal,3988,189
+Lyft,Queens (no airports),2026-09,22,weekday,high,1235,110
+Lyft,Queens (no airports),2026-09,22,weekday,unbanded,26013,3093
+Lyft,Queens (no airports),2026-09,22,weekend,low,129,13
+Lyft,Queens (no airports),2026-09,22,weekend,normal,639,40
+Lyft,Queens (no airports),2026-09,22,weekend,high,238,24
+Lyft,Queens (no airports),2026-09,22,weekend,unbanded,13719,1853
+Lyft,Queens (no airports),2026-09,23,weekday,low,533,26
+Lyft,Queens (no airports),2026-09,23,weekday,normal,3085,227
+Lyft,Queens (no airports),2026-09,23,weekday,high,989,100
+Lyft,Queens (no airports),2026-09,23,weekday,unbanded,23190,3129
+Lyft,Queens (no airports),2026-09,23,weekend,low,91,6
+Lyft,Queens (no airports),2026-09,23,weekend,normal,531,46
+Lyft,Queens (no airports),2026-09,23,weekend,high,216,15
+Lyft,Queens (no airports),2026-09,23,weekend,unbanded,12224,1857
+Lyft,Staten Island,2026-09,0,weekday,low,1,0
+Lyft,Staten Island,2026-09,0,weekday,normal,61,12
+Lyft,Staten Island,2026-09,0,weekday,high,12,4
+Lyft,Staten Island,2026-09,0,weekday,unbanded,1128,196
+Lyft,Staten Island,2026-09,0,weekend,unbanded,807,167
+Lyft,Staten Island,2026-09,1,weekday,normal,20,7
+Lyft,Staten Island,2026-09,1,weekday,high,5,0
+Lyft,Staten Island,2026-09,1,weekday,unbanded,722,135
+Lyft,Staten Island,2026-09,1,weekend,unbanded,656,137
+Lyft,Staten Island,2026-09,2,weekday,unbanded,510,105
+Lyft,Staten Island,2026-09,2,weekend,unbanded,445,109
+Lyft,Staten Island,2026-09,3,weekday,unbanded,516,113
+Lyft,Staten Island,2026-09,3,weekend,unbanded,329,90
+Lyft,Staten Island,2026-09,4,weekday,low,6,0
+Lyft,Staten Island,2026-09,4,weekday,normal,15,2
+Lyft,Staten Island,2026-09,4,weekday,high,11,1
+Lyft,Staten Island,2026-09,4,weekday,unbanded,801,174
+Lyft,Staten Island,2026-09,4,weekend,unbanded,334,63
+Lyft,Staten Island,2026-09,5,weekday,low,2,1
+Lyft,Staten Island,2026-09,5,weekday,normal,61,9
+Lyft,Staten Island,2026-09,5,weekday,high,8,3
+Lyft,Staten Island,2026-09,5,weekday,unbanded,1380,265
+Lyft,Staten Island,2026-09,5,weekend,unbanded,465,111
+Lyft,Staten Island,2026-09,6,weekday,low,17,1
+Lyft,Staten Island,2026-09,6,weekday,normal,170,13
+Lyft,Staten Island,2026-09,6,weekday,high,52,4
+Lyft,Staten Island,2026-09,6,weekday,unbanded,2321,303
+Lyft,Staten Island,2026-09,6,weekend,unbanded,728,139
+Lyft,Staten Island,2026-09,7,weekday,low,137,18
+Lyft,Staten Island,2026-09,7,weekday,normal,437,87
+Lyft,Staten Island,2026-09,7,weekday,high,220,57
+Lyft,Staten Island,2026-09,7,weekday,unbanded,3386,572
+Lyft,Staten Island,2026-09,7,weekend,unbanded,874,89
+Lyft,Staten Island,2026-09,8,weekday,low,172,8
+Lyft,Staten Island,2026-09,8,weekday,normal,790,39
+Lyft,Staten Island,2026-09,8,weekday,high,263,17
+Lyft,Staten Island,2026-09,8,weekday,unbanded,4259,221
+Lyft,Staten Island,2026-09,8,weekend,unbanded,1041,50
+Lyft,Staten Island,2026-09,9,weekday,low,74,1
+Lyft,Staten Island,2026-09,9,weekday,normal,451,6
+Lyft,Staten Island,2026-09,9,weekday,high,147,3
+Lyft,Staten Island,2026-09,9,weekday,unbanded,3775,51
+Lyft,Staten Island,2026-09,9,weekend,low,7,1
+Lyft,Staten Island,2026-09,9,weekend,normal,51,1
+Lyft,Staten Island,2026-09,9,weekend,high,13,0
+Lyft,Staten Island,2026-09,9,weekend,unbanded,1080,33
+Lyft,Staten Island,2026-09,10,weekday,low,28,1
+Lyft,Staten Island,2026-09,10,weekday,normal,198,0
+Lyft,Staten Island,2026-09,10,weekday,high,61,1
+Lyft,Staten Island,2026-09,10,weekday,unbanded,3244,47
+Lyft,Staten Island,2026-09,10,weekend,unbanded,1194,39
+Lyft,Staten Island,2026-09,11,weekday,low,10,0
+Lyft,Staten Island,2026-09,11,weekday,normal,155,1
+Lyft,Staten Island,2026-09,11,weekday,high,52,0
+Lyft,Staten Island,2026-09,11,weekday,unbanded,3383,66
+Lyft,Staten Island,2026-09,11,weekend,low,1,0
+Lyft,Staten Island,2026-09,11,weekend,normal,13,0
+Lyft,Staten Island,2026-09,11,weekend,high,6,0
+Lyft,Staten Island,2026-09,11,weekend,unbanded,1111,48
+Lyft,Staten Island,2026-09,12,weekday,low,28,1
+Lyft,Staten Island,2026-09,12,weekday,normal,194,6
+Lyft,Staten Island,2026-09,12,weekday,high,76,2
+Lyft,Staten Island,2026-09,12,weekday,unbanded,3265,87
+Lyft,Staten Island,2026-09,12,weekend,unbanded,1110,41
+Lyft,Staten Island,2026-09,13,weekday,low,28,2
+Lyft,Staten Island,2026-09,13,weekday,normal,186,4
+Lyft,Staten Island,2026-09,13,weekday,high,67,6
+Lyft,Staten Island,2026-09,13,weekday,unbanded,3636,123
+Lyft,Staten Island,2026-09,13,weekend,normal,21,1
+Lyft,Staten Island,2026-09,13,weekend,high,3,1
+Lyft,Staten Island,2026-09,13,weekend,unbanded,1244,49
+Lyft,Staten Island,2026-09,14,weekday,low,66,4
+Lyft,Staten Island,2026-09,14,weekday,normal,501,26
+Lyft,Staten Island,2026-09,14,weekday,high,158,14
+Lyft,Staten Island,2026-09,14,weekday,unbanded,4098,329
+Lyft,Staten Island,2026-09,14,weekend,normal,37,1
+Lyft,Staten Island,2026-09,14,weekend,high,9,0
+Lyft,Staten Island,2026-09,14,weekend,unbanded,1255,38
+Lyft,Staten Island,2026-09,15,weekday,low,74,5
+Lyft,Staten Island,2026-09,15,weekday,normal,439,10
+Lyft,Staten Island,2026-09,15,weekday,high,131,8
+Lyft,Staten Island,2026-09,15,weekday,unbanded,3995,229
+Lyft,Staten Island,2026-09,15,weekend,normal,20,0
+Lyft,Staten Island,2026-09,15,weekend,high,5,0
+Lyft,Staten Island,2026-09,15,weekend,unbanded,1319,31
+Lyft,Staten Island,2026-09,16,weekday,low,56,2
+Lyft,Staten Island,2026-09,16,weekday,normal,459,11
+Lyft,Staten Island,2026-09,16,weekday,high,165,6
+Lyft,Staten Island,2026-09,16,weekday,unbanded,3924,159
+Lyft,Staten Island,2026-09,16,weekend,low,3,0
+Lyft,Staten Island,2026-09,16,weekend,normal,31,1
+Lyft,Staten Island,2026-09,16,weekend,high,11,0
+Lyft,Staten Island,2026-09,16,weekend,unbanded,1273,63
+Lyft,Staten Island,2026-09,17,weekday,low,78,6
+Lyft,Staten Island,2026-09,17,weekday,normal,465,11
+Lyft,Staten Island,2026-09,17,weekday,high,128,7
+Lyft,Staten Island,2026-09,17,weekday,unbanded,3744,191
+Lyft,Staten Island,2026-09,17,weekend,low,3,0
+Lyft,Staten Island,2026-09,17,weekend,normal,14,0
+Lyft,Staten Island,2026-09,17,weekend,high,6,0
+Lyft,Staten Island,2026-09,17,weekend,unbanded,1341,66
+Lyft,Staten Island,2026-09,18,weekday,low,50,1
+Lyft,Staten Island,2026-09,18,weekday,normal,350,17
+Lyft,Staten Island,2026-09,18,weekday,high,98,4
+Lyft,Staten Island,2026-09,18,weekday,unbanded,3277,172
+Lyft,Staten Island,2026-09,18,weekend,unbanded,1201,87
+Lyft,Staten Island,2026-09,19,weekday,low,33,3
+Lyft,Staten Island,2026-09,19,weekday,normal,244,8
+Lyft,Staten Island,2026-09,19,weekday,high,80,2
+Lyft,Staten Island,2026-09,19,weekday,unbanded,2817,116
+Lyft,Staten Island,2026-09,19,weekend,unbanded,1177,107
+Lyft,Staten Island,2026-09,20,weekday,low,27,0
+Lyft,Staten Island,2026-09,20,weekday,normal,176,3
+Lyft,Staten Island,2026-09,20,weekday,high,53,3
+Lyft,Staten Island,2026-09,20,weekday,unbanded,2613,162
+Lyft,Staten Island,2026-09,20,weekend,low,4,1
+Lyft,Staten Island,2026-09,20,weekend,normal,11,0
+Lyft,Staten Island,2026-09,20,weekend,high,5,0
+Lyft,Staten Island,2026-09,20,weekend,unbanded,1051,113
+Lyft,Staten Island,2026-09,21,weekday,low,21,0
+Lyft,Staten Island,2026-09,21,weekday,normal,133,5
+Lyft,Staten Island,2026-09,21,weekday,high,32,2
+Lyft,Staten Island,2026-09,21,weekday,unbanded,2320,154
+Lyft,Staten Island,2026-09,21,weekend,low,5,0
+Lyft,Staten Island,2026-09,21,weekend,normal,11,3
+Lyft,Staten Island,2026-09,21,weekend,high,5,0
+Lyft,Staten Island,2026-09,21,weekend,unbanded,996,126
+Lyft,Staten Island,2026-09,22,weekday,low,16,2
+Lyft,Staten Island,2026-09,22,weekday,normal,175,14
+Lyft,Staten Island,2026-09,22,weekday,high,33,5
+Lyft,Staten Island,2026-09,22,weekday,unbanded,2209,203
+Lyft,Staten Island,2026-09,22,weekend,unbanded,963,194
+Lyft,Staten Island,2026-09,23,weekday,low,7,1
+Lyft,Staten Island,2026-09,23,weekday,normal,85,14
+Lyft,Staten Island,2026-09,23,weekday,high,22,4
+Lyft,Staten Island,2026-09,23,weekday,unbanded,1810,216
+Lyft,Staten Island,2026-09,23,weekend,unbanded,879,247
+Lyft,Unknown / outside NYC,2026-09,0,weekday,unbanded,2,1
+Lyft,Unknown / outside NYC,2026-09,0,weekend,unbanded,5,1
+Lyft,Unknown / outside NYC,2026-09,1,weekday,unbanded,1,0
+Lyft,Unknown / outside NYC,2026-09,1,weekend,unbanded,4,0
+Lyft,Unknown / outside NYC,2026-09,2,weekday,unbanded,3,0
+Lyft,Unknown / outside NYC,2026-09,2,weekend,unbanded,2,0
+Lyft,Unknown / outside NYC,2026-09,3,weekday,unbanded,3,0
+Lyft,Unknown / outside NYC,2026-09,3,weekend,unbanded,3,1
+Lyft,Unknown / outside NYC,2026-09,4,weekday,unbanded,5,1
+Lyft,Unknown / outside NYC,2026-09,5,weekday,unbanded,3,1
+Lyft,Unknown / outside NYC,2026-09,6,weekday,unbanded,11,6
+Lyft,Unknown / outside NYC,2026-09,6,weekend,unbanded,3,1
+Lyft,Unknown / outside NYC,2026-09,7,weekday,unbanded,10,3
+Lyft,Unknown / outside NYC,2026-09,7,weekend,unbanded,4,1
+Lyft,Unknown / outside NYC,2026-09,8,weekday,unbanded,3,0
+Lyft,Unknown / outside NYC,2026-09,8,weekend,unbanded,5,0
+Lyft,Unknown / outside NYC,2026-09,9,weekday,unbanded,19,2
+Lyft,Unknown / outside NYC,2026-09,9,weekend,unbanded,2,0
+Lyft,Unknown / outside NYC,2026-09,10,weekday,unbanded,8,0
+Lyft,Unknown / outside NYC,2026-09,10,weekend,unbanded,2,1
+Lyft,Unknown / outside NYC,2026-09,11,weekday,unbanded,10,1
+Lyft,Unknown / outside NYC,2026-09,11,weekend,unbanded,1,0
+Lyft,Unknown / outside NYC,2026-09,12,weekday,unbanded,6,1
+Lyft,Unknown / outside NYC,2026-09,12,weekend,unbanded,5,2
+Lyft,Unknown / outside NYC,2026-09,13,weekday,unbanded,7,2
+Lyft,Unknown / outside NYC,2026-09,13,weekend,unbanded,7,1
+Lyft,Unknown / outside NYC,2026-09,14,weekday,unbanded,9,2
+Lyft,Unknown / outside NYC,2026-09,14,weekend,unbanded,3,1
+Lyft,Unknown / outside NYC,2026-09,15,weekday,unbanded,14,3
+Lyft,Unknown / outside NYC,2026-09,15,weekend,unbanded,2,1
+Lyft,Unknown / outside NYC,2026-09,16,weekday,unbanded,9,1
+Lyft,Unknown / outside NYC,2026-09,16,weekend,unbanded,2,1
+Lyft,Unknown / outside NYC,2026-09,17,weekday,unbanded,13,1
+Lyft,Unknown / outside NYC,2026-09,17,weekend,unbanded,5,1
+Lyft,Unknown / outside NYC,2026-09,18,weekday,unbanded,5,1
+Lyft,Unknown / outside NYC,2026-09,18,weekend,unbanded,2,0
+Lyft,Unknown / outside NYC,2026-09,19,weekday,unbanded,8,1
+Lyft,Unknown / outside NYC,2026-09,19,weekend,unbanded,3,0
+Lyft,Unknown / outside NYC,2026-09,20,weekday,unbanded,4,0
+Lyft,Unknown / outside NYC,2026-09,20,weekend,unbanded,3,1
+Lyft,Unknown / outside NYC,2026-09,21,weekday,unbanded,11,3
+Lyft,Unknown / outside NYC,2026-09,21,weekend,unbanded,5,4
+Lyft,Unknown / outside NYC,2026-09,22,weekday,unbanded,5,1
+Lyft,Unknown / outside NYC,2026-09,23,weekday,unbanded,2,1
+Uber,Airports,2026-09,0,weekday,low,1395,505
+Uber,Airports,2026-09,0,weekday,normal,2903,986
+Uber,Airports,2026-09,0,weekday,high,1653,694
+Uber,Airports,2026-09,0,weekday,unbanded,11920,4423
+Uber,Airports,2026-09,0,weekend,low,49,11
+Uber,Airports,2026-09,0,weekend,normal,114,36
+Uber,Airports,2026-09,0,weekend,high,54,22
+Uber,Airports,2026-09,0,weekend,unbanded,4836,1604
+Uber,Airports,2026-09,1,weekday,low,120,27
+Uber,Airports,2026-09,1,weekday,normal,369,49
+Uber,Airports,2026-09,1,weekday,high,136,23
+Uber,Airports,2026-09,1,weekday,unbanded,6953,1589
+Uber,Airports,2026-09,1,weekend,low,2,0
+Uber,Airports,2026-09,1,weekend,normal,13,1
+Uber,Airports,2026-09,1,weekend,high,5,0
+Uber,Airports,2026-09,1,weekend,unbanded,2616,807
+Uber,Airports,2026-09,2,weekday,low,23,1
+Uber,Airports,2026-09,2,weekday,normal,60,9
+Uber,Airports,2026-09,2,weekday,high,17,4
+Uber,Airports,2026-09,2,weekday,unbanded,2675,587
+Uber,Airports,2026-09,2,weekend,low,7,0
+Uber,Airports,2026-09,2,weekend,normal,13,1
+Uber,Airports,2026-09,2,weekend,high,1,0
+Uber,Airports,2026-09,2,weekend,unbanded,990,297
+Uber,Airports,2026-09,3,weekday,low,37,2
+Uber,Airports,2026-09,3,weekday,normal,246,11
+Uber,Airports,2026-09,3,weekday,high,24,1
+Uber,Airports,2026-09,3,weekday,unbanded,1344,211
+Uber,Airports,2026-09,3,weekend,low,11,1
+Uber,Airports,2026-09,3,weekend,normal,90,5
+Uber,Airports,2026-09,3,weekend,high,11,2
+Uber,Airports,2026-09,3,weekend,unbanded,559,93
+Uber,Airports,2026-09,4,weekday,low,38,0
+Uber,Airports,2026-09,4,weekday,normal,148,1
+Uber,Airports,2026-09,4,weekday,high,6,0
+Uber,Airports,2026-09,4,weekday,unbanded,1222,110
+Uber,Airports,2026-09,4,weekend,low,3,0
+Uber,Airports,2026-09,4,weekend,normal,31,0
+Uber,Airports,2026-09,4,weekend,high,4,0
+Uber,Airports,2026-09,4,weekend,unbanded,456,45
+Uber,Airports,2026-09,5,weekday,low,102,2
+Uber,Airports,2026-09,5,weekday,normal,287,14
+Uber,Airports,2026-09,5,weekday,high,145,7
+Uber,Airports,2026-09,5,weekday,unbanded,4234,316
+Uber,Airports,2026-09,5,weekend,unbanded,1251,90
+Uber,Airports,2026-09,6,weekday,low,169,4
+Uber,Airports,2026-09,6,weekday,normal,514,10
+Uber,Airports,2026-09,6,weekday,high,250,12
+Uber,Airports,2026-09,6,weekday,unbanded,5096,297
+Uber,Airports,2026-09,6,weekend,low,9,0
+Uber,Airports,2026-09,6,weekend,normal,58,0
+Uber,Airports,2026-09,6,weekend,high,15,0
+Uber,Airports,2026-09,6,weekend,unbanded,1787,95
+Uber,Airports,2026-09,7,weekday,low,638,13
+Uber,Airports,2026-09,7,weekday,normal,1674,42
+Uber,Airports,2026-09,7,weekday,high,738,31
+Uber,Airports,2026-09,7,weekday,unbanded,8414,556
+Uber,Airports,2026-09,7,weekend,low,25,0
+Uber,Airports,2026-09,7,weekend,normal,131,6
+Uber,Airports,2026-09,7,weekend,high,36,1
+Uber,Airports,2026-09,7,weekend,unbanded,2728,153
+Uber,Airports,2026-09,8,weekday,low,867,21
+Uber,Airports,2026-09,8,weekday,normal,2201,48
+Uber,Airports,2026-09,8,weekday,high,1015,47
+Uber,Airports,2026-09,8,weekday,unbanded,8831,570
+Uber,Airports,2026-09,8,weekend,low,16,0
+Uber,Airports,2026-09,8,weekend,normal,92,2
+Uber,Airports,2026-09,8,weekend,high,33,2
+Uber,Airports,2026-09,8,weekend,unbanded,3076,170
+Uber,Airports,2026-09,9,weekday,low,1870,66
+Uber,Airports,2026-09,9,weekday,normal,4262,194
+Uber,Airports,2026-09,9,weekday,high,2251,194
+Uber,Airports,2026-09,9,weekday,unbanded,9688,653
+Uber,Airports,2026-09,9,weekend,low,48,1
+Uber,Airports,2026-09,9,weekend,normal,173,4
+Uber,Airports,2026-09,9,weekend,high,65,2
+Uber,Airports,2026-09,9,weekend,unbanded,3879,175
+Uber,Airports,2026-09,10,weekday,low,2103,135
+Uber,Airports,2026-09,10,weekday,normal,4983,389
+Uber,Airports,2026-09,10,weekday,high,2505,283
+Uber,Airports,2026-09,10,weekday,unbanded,9840,882
+Uber,Airports,2026-09,10,weekend,low,75,2
+Uber,Airports,2026-09,10,weekend,normal,252,4
+Uber,Airports,2026-09,10,weekend,high,95,3
+Uber,Airports,2026-09,10,weekend,unbanded,4642,241
+Uber,Airports,2026-09,11,weekday,low,1925,60
+Uber,Airports,2026-09,11,weekday,normal,4983,181
+Uber,Airports,2026-09,11,weekday,high,2402,193
+Uber,Airports,2026-09,11,weekday,unbanded,10417,748
+Uber,Airports,2026-09,11,weekend,low,100,4
+Uber,Airports,2026-09,11,weekend,normal,339,16
+Uber,Airports,2026-09,11,weekend,high,131,1
+Uber,Airports,2026-09,11,weekend,unbanded,5148,256
+Uber,Airports,2026-09,12,weekday,low,1654,45
+Uber,Airports,2026-09,12,weekday,normal,4425,164
+Uber,Airports,2026-09,12,weekday,high,2204,141
+Uber,Airports,2026-09,12,weekday,unbanded,10448,689
+Uber,Airports,2026-09,12,weekend,low,105,0
+Uber,Airports,2026-09,12,weekend,normal,324,10
+Uber,Airports,2026-09,12,weekend,high,127,6
+Uber,Airports,2026-09,12,weekend,unbanded,5181,258
+Uber,Airports,2026-09,13,weekday,low,2005,56
+Uber,Airports,2026-09,13,weekday,normal,5220,154
+Uber,Airports,2026-09,13,weekday,high,2644,158
+Uber,Airports,2026-09,13,weekday,unbanded,10502,688
+Uber,Airports,2026-09,13,weekend,low,129,5
+Uber,Airports,2026-09,13,weekend,normal,384,14
+Uber,Airports,2026-09,13,weekend,high,189,12
+Uber,Airports,2026-09,13,weekend,unbanded,5686,268
+Uber,Airports,2026-09,14,weekday,low,3074,468
+Uber,Airports,2026-09,14,weekday,normal,8636,1235
+Uber,Airports,2026-09,14,weekday,high,4061,677
+Uber,Airports,2026-09,14,weekday,unbanded,12234,1933
+Uber,Airports,2026-09,14,weekend,low,278,30
+Uber,Airports,2026-09,14,weekend,normal,900,107
+Uber,Airports,2026-09,14,weekend,high,352,50
+Uber,Airports,2026-09,14,weekend,unbanded,7383,923
+Uber,Airports,2026-09,15,weekday,low,2963,435
+Uber,Airports,2026-09,15,weekday,normal,8496,992
+Uber,Airports,2026-09,15,weekday,high,4033,509
+Uber,Airports,2026-09,15,weekday,unbanded,12422,2029
+Uber,Airports,2026-09,15,weekend,low,354,37
+Uber,Airports,2026-09,15,weekend,normal,1091,158
+Uber,Airports,2026-09,15,weekend,high,478,95
+Uber,Airports,2026-09,15,weekend,unbanded,7566,1166
+Uber,Airports,2026-09,16,weekday,low,2864,440
+Uber,Airports,2026-09,16,weekday,normal,8218,986
+Uber,Airports,2026-09,16,weekday,high,3646,481
+Uber,Airports,2026-09,16,weekday,unbanded,12679,1921
+Uber,Airports,2026-09,16,weekend,low,339,37
+Uber,Airports,2026-09,16,weekend,normal,1096,189
+Uber,Airports,2026-09,16,weekend,high,477,102
+Uber,Airports,2026-09,16,weekend,unbanded,7870,1516
+Uber,Airports,2026-09,17,weekday,low,2556,287
+Uber,Airports,2026-09,17,weekday,normal,7452,646
+Uber,Airports,2026-09,17,weekday,high,3151,301
+Uber,Airports,2026-09,17,weekday,unbanded,12512,1602
+Uber,Airports,2026-09,17,weekend,low,263,44
+Uber,Airports,2026-09,17,weekend,normal,817,157
+Uber,Airports,2026-09,17,weekend,high,334,58
+Uber,Airports,2026-09,17,weekend,unbanded,7742,1509
+Uber,Airports,2026-09,18,weekday,low,2738,439
+Uber,Airports,2026-09,18,weekday,normal,7255,867
+Uber,Airports,2026-09,18,weekday,high,3373,368
+Uber,Airports,2026-09,18,weekday,unbanded,12054,1873
+Uber,Airports,2026-09,18,weekend,low,173,49
+Uber,Airports,2026-09,18,weekend,normal,563,117
+Uber,Airports,2026-09,18,weekend,high,226,57
+Uber,Airports,2026-09,18,weekend,unbanded,7337,1684
+Uber,Airports,2026-09,19,weekday,low,2845,766
+Uber,Airports,2026-09,19,weekday,normal,8164,1899
+Uber,Airports,2026-09,19,weekday,high,3843,1006
+Uber,Airports,2026-09,19,weekday,unbanded,12138,2733
+Uber,Airports,2026-09,19,weekend,low,209,54
+Uber,Airports,2026-09,19,weekend,normal,771,137
+Uber,Airports,2026-09,19,weekend,high,277,50
+Uber,Airports,2026-09,19,weekend,unbanded,6982,1545
+Uber,Airports,2026-09,20,weekday,low,3120,1174
+Uber,Airports,2026-09,20,weekday,normal,9526,3160
+Uber,Airports,2026-09,20,weekday,high,4278,1326
+Uber,Airports,2026-09,20,weekday,unbanded,12436,4061
+Uber,Airports,2026-09,20,weekend,low,224,83
+Uber,Airports,2026-09,20,weekend,normal,693,204
+Uber,Airports,2026-09,20,weekend,high,267,78
+Uber,Airports,2026-09,20,weekend,unbanded,7644,2530
+Uber,Airports,2026-09,21,weekday,low,3504,1513
+Uber,Airports,2026-09,21,weekday,normal,9172,3606
+Uber,Airports,2026-09,21,weekday,high,4517,1494
+Uber,Airports,2026-09,21,weekday,unbanded,13256,5133
+Uber,Airports,2026-09,21,weekend,low,206,59
+Uber,Airports,2026-09,21,weekend,normal,895,307
+Uber,Airports,2026-09,21,weekend,high,327,108
+Uber,Airports,2026-09,21,weekend,unbanded,8138,2921
+Uber,Airports,2026-09,22,weekday,low,2697,1083
+Uber,Airports,2026-09,22,weekday,normal,6251,2255
+Uber,Airports,2026-09,22,weekday,high,3483,1181
+Uber,Airports,2026-09,22,weekday,unbanded,13463,4683
+Uber,Airports,2026-09,22,weekend,low,146,48
+Uber,Airports,2026-09,22,weekend,normal,502,127
+Uber,Airports,2026-09,22,weekend,high,229,80
+Uber,Airports,2026-09,22,weekend,unbanded,7290,2727
+Uber,Airports,2026-09,23,weekday,low,3237,1374
+Uber,Airports,2026-09,23,weekday,normal,7298,2864
+Uber,Airports,2026-09,23,weekday,high,4061,1568
+Uber,Airports,2026-09,23,weekday,unbanded,14063,5192
+Uber,Airports,2026-09,23,weekend,low,205,62
+Uber,Airports,2026-09,23,weekend,normal,679,221
+Uber,Airports,2026-09,23,weekend,high,297,104
+Uber,Airports,2026-09,23,weekend,unbanded,7922,2922
+Uber,Bronx,2026-09,0,weekday,low,1291,134
+Uber,Bronx,2026-09,0,weekday,normal,2283,122
+Uber,Bronx,2026-09,0,weekday,high,1308,40
+Uber,Bronx,2026-09,0,weekday,unbanded,25306,2829
+Uber,Bronx,2026-09,0,weekend,low,440,62
+Uber,Bronx,2026-09,0,weekend,normal,857,58
+Uber,Bronx,2026-09,0,weekend,high,481,26
+Uber,Bronx,2026-09,0,weekend,unbanded,20124,3002
+Uber,Bronx,2026-09,1,weekday,low,462,44
+Uber,Bronx,2026-09,1,weekday,normal,876,39
+Uber,Bronx,2026-09,1,weekday,high,485,21
+Uber,Bronx,2026-09,1,weekday,unbanded,16712,1863
+Uber,Bronx,2026-09,1,weekend,low,201,19
+Uber,Bronx,2026-09,1,weekend,normal,408,19
+Uber,Bronx,2026-09,1,weekend,high,215,9
+Uber,Bronx,2026-09,1,weekend,unbanded,14701,1616
+Uber,Bronx,2026-09,2,weekday,low,160,19
+Uber,Bronx,2026-09,2,weekday,normal,415,22
+Uber,Bronx,2026-09,2,weekday,high,153,4
+Uber,Bronx,2026-09,2,weekday,unbanded,12103,1620
+Uber,Bronx,2026-09,2,weekend,low,84,7
+Uber,Bronx,2026-09,2,weekend,normal,154,5
+Uber,Bronx,2026-09,2,weekend,high,81,4
+Uber,Bronx,2026-09,2,weekend,unbanded,11459,1219
+Uber,Bronx,2026-09,3,weekday,low,124,19
+Uber,Bronx,2026-09,3,weekday,normal,290,24
+Uber,Bronx,2026-09,3,weekday,high,104,7
+Uber,Bronx,2026-09,3,weekday,unbanded,11751,2053
+Uber,Bronx,2026-09,3,weekend,low,24,3
+Uber,Bronx,2026-09,3,weekend,normal,72,6
+Uber,Bronx,2026-09,3,weekend,high,23,3
+Uber,Bronx,2026-09,3,weekend,unbanded,9357,1152
+Uber,Bronx,2026-09,4,weekday,low,389,83
+Uber,Bronx,2026-09,4,weekday,normal,876,90
+Uber,Bronx,2026-09,4,weekday,high,393,21
+Uber,Bronx,2026-09,4,weekday,unbanded,16507,2972
+Uber,Bronx,2026-09,4,weekend,low,12,0
+Uber,Bronx,2026-09,4,weekend,normal,25,1
+Uber,Bronx,2026-09,4,weekend,high,9,0
+Uber,Bronx,2026-09,4,weekend,unbanded,9219,1521
+Uber,Bronx,2026-09,5,weekday,low,1330,203
+Uber,Bronx,2026-09,5,weekday,normal,3251,211
+Uber,Bronx,2026-09,5,weekday,high,1110,45
+Uber,Bronx,2026-09,5,weekday,unbanded,26868,4216
+Uber,Bronx,2026-09,5,weekend,low,65,9
+Uber,Bronx,2026-09,5,weekend,normal,131,11
+Uber,Bronx,2026-09,5,weekend,high,58,8
+Uber,Bronx,2026-09,5,weekend,unbanded,10241,1982
+Uber,Bronx,2026-09,6,weekday,low,4512,1043
+Uber,Bronx,2026-09,6,weekday,normal,10197,1172
+Uber,Bronx,2026-09,6,weekday,high,4513,487
+Uber,Bronx,2026-09,6,weekday,unbanded,46108,9982
+Uber,Bronx,2026-09,6,weekend,low,86,27
+Uber,Bronx,2026-09,6,weekend,normal,145,27
+Uber,Bronx,2026-09,6,weekend,high,99,19
+Uber,Bronx,2026-09,6,weekend,unbanded,14955,3603
+Uber,Bronx,2026-09,7,weekday,low,12726,3926
+Uber,Bronx,2026-09,7,weekday,normal,21246,4862
+Uber,Bronx,2026-09,7,weekday,high,13998,3602
+Uber,Bronx,2026-09,7,weekday,unbanded,55382,18755
+Uber,Bronx,2026-09,7,weekend,low,204,29
+Uber,Bronx,2026-09,7,weekend,normal,324,19
+Uber,Bronx,2026-09,7,weekend,high,178,12
+Uber,Bronx,2026-09,7,weekend,unbanded,17780,2673
+Uber,Bronx,2026-09,8,weekday,low,12065,1520
+Uber,Bronx,2026-09,8,weekday,normal,23589,1642
+Uber,Bronx,2026-09,8,weekday,high,12009,674
+Uber,Bronx,2026-09,8,weekday,unbanded,52653,7154
+Uber,Bronx,2026-09,8,weekend,low,252,17
+Uber,Bronx,2026-09,8,weekend,normal,471,11
+Uber,Bronx,2026-09,8,weekend,high,239,1
+Uber,Bronx,2026-09,8,weekend,unbanded,18432,1422
+Uber,Bronx,2026-09,9,weekday,low,7143,349
+Uber,Bronx,2026-09,9,weekday,normal,13998,311
+Uber,Bronx,2026-09,9,weekday,high,6895,84
+Uber,Bronx,2026-09,9,weekday,unbanded,46167,2532
+Uber,Bronx,2026-09,9,weekend,low,484,48
+Uber,Bronx,2026-09,9,weekend,normal,1081,36
+Uber,Bronx,2026-09,9,weekend,high,478,8
+Uber,Bronx,2026-09,9,weekend,unbanded,20332,1711
+Uber,Bronx,2026-09,10,weekday,low,5285,263
+Uber,Bronx,2026-09,10,weekday,normal,10570,287
+Uber,Bronx,2026-09,10,weekday,high,5124,76
+Uber,Bronx,2026-09,10,weekday,unbanded,42723,2359
+Uber,Bronx,2026-09,10,weekend,low,616,47
+Uber,Bronx,2026-09,10,weekend,normal,1265,44
+Uber,Bronx,2026-09,10,weekend,high,588,10
+Uber,Bronx,2026-09,10,weekend,unbanded,20569,1902
+Uber,Bronx,2026-09,11,weekday,low,4405,236
+Uber,Bronx,2026-09,11,weekday,normal,8868,272
+Uber,Bronx,2026-09,11,weekday,high,4387,87
+Uber,Bronx,2026-09,11,weekday,unbanded,41696,2579
+Uber,Bronx,2026-09,11,weekend,low,603,49
+Uber,Bronx,2026-09,11,weekend,normal,1310,39
+Uber,Bronx,2026-09,11,weekend,high,582,16
+Uber,Bronx,2026-09,11,weekend,unbanded,20895,2092
+Uber,Bronx,2026-09,12,weekday,low,4731,366
+Uber,Bronx,2026-09,12,weekday,normal,9515,380
+Uber,Bronx,2026-09,12,weekday,high,4376,95
+Uber,Bronx,2026-09,12,weekday,unbanded,41815,3525
+Uber,Bronx,2026-09,12,weekend,low,619,54
+Uber,Bronx,2026-09,12,weekend,normal,1330,61
+Uber,Bronx,2026-09,12,weekend,high,625,17
+Uber,Bronx,2026-09,12,weekend,unbanded,20787,2267
+Uber,Bronx,2026-09,13,weekday,low,5969,611
+Uber,Bronx,2026-09,13,weekday,normal,11978,691
+Uber,Bronx,2026-09,13,weekday,high,5750,245
+Uber,Bronx,2026-09,13,weekday,unbanded,43710,5099
+Uber,Bronx,2026-09,13,weekend,low,699,86
+Uber,Bronx,2026-09,13,weekend,normal,1366,96
+Uber,Bronx,2026-09,13,weekend,high,653,51
+Uber,Bronx,2026-09,13,weekend,unbanded,22396,3394
+Uber,Bronx,2026-09,14,weekday,low,8072,1176
+Uber,Bronx,2026-09,14,weekday,normal,15639,1405
+Uber,Bronx,2026-09,14,weekday,high,7968,627
+Uber,Bronx,2026-09,14,weekday,unbanded,48429,8277
+Uber,Bronx,2026-09,14,weekend,low,821,94
+Uber,Bronx,2026-09,14,weekend,normal,1657,120
+Uber,Bronx,2026-09,14,weekend,high,800,48
+Uber,Bronx,2026-09,14,weekend,unbanded,24311,3750
+Uber,Bronx,2026-09,15,weekday,low,8257,1150
+Uber,Bronx,2026-09,15,weekday,normal,16249,1467
+Uber,Bronx,2026-09,15,weekday,high,7993,621
+Uber,Bronx,2026-09,15,weekday,unbanded,47351,7678
+Uber,Bronx,2026-09,15,weekend,low,849,110
+Uber,Bronx,2026-09,15,weekend,normal,1849,131
+Uber,Bronx,2026-09,15,weekend,high,874,57
+Uber,Bronx,2026-09,15,weekend,unbanded,25250,3634
+Uber,Bronx,2026-09,16,weekday,low,7965,848
+Uber,Bronx,2026-09,16,weekday,normal,15183,1085
+Uber,Bronx,2026-09,16,weekday,high,8011,519
+Uber,Bronx,2026-09,16,weekday,unbanded,46802,6564
+Uber,Bronx,2026-09,16,weekend,low,794,81
+Uber,Bronx,2026-09,16,weekend,normal,1615,83
+Uber,Bronx,2026-09,16,weekend,high,787,50
+Uber,Bronx,2026-09,16,weekend,unbanded,24872,3358
+Uber,Bronx,2026-09,17,weekday,low,8478,842
+Uber,Bronx,2026-09,17,weekday,normal,15860,1018
+Uber,Bronx,2026-09,17,weekday,high,8408,429
+Uber,Bronx,2026-09,17,weekday,unbanded,47180,6064
+Uber,Bronx,2026-09,17,weekend,low,743,71
+Uber,Bronx,2026-09,17,weekend,normal,1554,88
+Uber,Bronx,2026-09,17,weekend,high,791,45
+Uber,Bronx,2026-09,17,weekend,unbanded,23655,2729
+Uber,Bronx,2026-09,18,weekday,low,7069,559
+Uber,Bronx,2026-09,18,weekday,normal,13298,597
+Uber,Bronx,2026-09,18,weekday,high,7140,232
+Uber,Bronx,2026-09,18,weekday,unbanded,46207,4504
+Uber,Bronx,2026-09,18,weekend,low,810,112
+Uber,Bronx,2026-09,18,weekend,normal,1631,94
+Uber,Bronx,2026-09,18,weekend,high,825,40
+Uber,Bronx,2026-09,18,weekend,unbanded,24697,3190
+Uber,Bronx,2026-09,19,weekday,low,6119,586
+Uber,Bronx,2026-09,19,weekday,normal,11506,636
+Uber,Bronx,2026-09,19,weekday,high,6087,275
+Uber,Bronx,2026-09,19,weekday,unbanded,45179,5411
+Uber,Bronx,2026-09,19,weekend,low,702,116
+Uber,Bronx,2026-09,19,weekend,normal,1402,161
+Uber,Bronx,2026-09,19,weekend,high,717,77
+Uber,Bronx,2026-09,19,weekend,unbanded,25784,4888
+Uber,Bronx,2026-09,20,weekday,low,4880,451
+Uber,Bronx,2026-09,20,weekday,normal,8844,435
+Uber,Bronx,2026-09,20,weekday,high,4836,188
+Uber,Bronx,2026-09,20,weekday,unbanded,43879,4654
+Uber,Bronx,2026-09,20,weekend,low,627,83
+Uber,Bronx,2026-09,20,weekend,normal,1223,107
+Uber,Bronx,2026-09,20,weekend,high,656,61
+Uber,Bronx,2026-09,20,weekend,unbanded,25231,4368
+Uber,Bronx,2026-09,21,weekday,low,3873,358
+Uber,Bronx,2026-09,21,weekday,normal,6694,310
+Uber,Bronx,2026-09,21,weekday,high,3866,150
+Uber,Bronx,2026-09,21,weekday,unbanded,43039,5207
+Uber,Bronx,2026-09,21,weekend,low,604,63
+Uber,Bronx,2026-09,21,weekend,normal,1085,68
+Uber,Bronx,2026-09,21,weekend,high,616,38
+Uber,Bronx,2026-09,21,weekend,unbanded,23655,3782
+Uber,Bronx,2026-09,22,weekday,low,3505,551
+Uber,Bronx,2026-09,22,weekday,normal,6336,542
+Uber,Bronx,2026-09,22,weekday,high,3488,289
+Uber,Bronx,2026-09,22,weekday,unbanded,43403,7875
+Uber,Bronx,2026-09,22,weekend,low,562,91
+Uber,Bronx,2026-09,22,weekend,normal,924,93
+Uber,Bronx,2026-09,22,weekend,high,572,73
+Uber,Bronx,2026-09,22,weekend,unbanded,24304,5578
+Uber,Bronx,2026-09,23,weekday,low,3033,425
+Uber,Bronx,2026-09,23,weekday,normal,5660,464
+Uber,Bronx,2026-09,23,weekday,high,2997,228
+Uber,Bronx,2026-09,23,weekday,unbanded,38264,6855
+Uber,Bronx,2026-09,23,weekend,low,508,106
+Uber,Bronx,2026-09,23,weekend,normal,887,98
+Uber,Bronx,2026-09,23,weekend,high,506,55
+Uber,Bronx,2026-09,23,weekend,unbanded,22430,5758
+Uber,Brooklyn,2026-09,0,weekday,low,5511,482
+Uber,Brooklyn,2026-09,0,weekday,normal,10158,499
+Uber,Brooklyn,2026-09,0,weekday,high,5123,194
+Uber,Brooklyn,2026-09,0,weekday,unbanded,47570,5594
+Uber,Brooklyn,2026-09,0,weekend,low,4693,495
+Uber,Brooklyn,2026-09,0,weekend,normal,8453,474
+Uber,Brooklyn,2026-09,0,weekend,high,4967,317
+Uber,Brooklyn,2026-09,0,weekend,unbanded,46226,6525
+Uber,Brooklyn,2026-09,1,weekday,low,2516,221
+Uber,Brooklyn,2026-09,1,weekday,normal,4637,167
+Uber,Brooklyn,2026-09,1,weekday,high,2434,61
+Uber,Brooklyn,2026-09,1,weekday,unbanded,33191,3445
+Uber,Brooklyn,2026-09,1,weekend,low,3221,324
+Uber,Brooklyn,2026-09,1,weekend,normal,5646,266
+Uber,Brooklyn,2026-09,1,weekend,high,3385,190
+Uber,Brooklyn,2026-09,1,weekend,unbanded,39760,4877
+Uber,Brooklyn,2026-09,2,weekday,low,1358,129
+Uber,Brooklyn,2026-09,2,weekday,normal,2211,131
+Uber,Brooklyn,2026-09,2,weekday,high,1282,70
+Uber,Brooklyn,2026-09,2,weekday,unbanded,25620,3486
+Uber,Brooklyn,2026-09,2,weekend,low,2133,279
+Uber,Brooklyn,2026-09,2,weekend,normal,3586,275
+Uber,Brooklyn,2026-09,2,weekend,high,2356,176
+Uber,Brooklyn,2026-09,2,weekend,unbanded,32868,5238
+Uber,Brooklyn,2026-09,3,weekday,low,922,154
+Uber,Brooklyn,2026-09,3,weekday,normal,1835,145
+Uber,Brooklyn,2026-09,3,weekday,high,885,69
+Uber,Brooklyn,2026-09,3,weekday,unbanded,24104,4626
+Uber,Brooklyn,2026-09,3,weekend,low,1387,208
+Uber,Brooklyn,2026-09,3,weekend,normal,2029,182
+Uber,Brooklyn,2026-09,3,weekend,high,1477,145
+Uber,Brooklyn,2026-09,3,weekend,unbanded,26931,4825
+Uber,Brooklyn,2026-09,4,weekday,low,2084,541
+Uber,Brooklyn,2026-09,4,weekday,normal,4090,383
+Uber,Brooklyn,2026-09,4,weekday,high,1423,159
+Uber,Brooklyn,2026-09,4,weekday,unbanded,26713,5949
+Uber,Brooklyn,2026-09,4,weekend,low,714,108
+Uber,Brooklyn,2026-09,4,weekend,normal,1036,99
+Uber,Brooklyn,2026-09,4,weekend,high,768,101
+Uber,Brooklyn,2026-09,4,weekend,unbanded,20580,3741
+Uber,Brooklyn,2026-09,5,weekday,low,3813,1076
+Uber,Brooklyn,2026-09,5,weekday,normal,8259,884
+Uber,Brooklyn,2026-09,5,weekday,high,3218,429
+Uber,Brooklyn,2026-09,5,weekday,unbanded,37748,8876
+Uber,Brooklyn,2026-09,5,weekend,low,479,79
+Uber,Brooklyn,2026-09,5,weekend,normal,847,60
+Uber,Brooklyn,2026-09,5,weekend,high,419,18
+Uber,Brooklyn,2026-09,5,weekend,unbanded,16748,2658
+Uber,Brooklyn,2026-09,6,weekday,low,7934,2192
+Uber,Brooklyn,2026-09,6,weekday,normal,16499,2309
+Uber,Brooklyn,2026-09,6,weekday,high,7783,1328
+Uber,Brooklyn,2026-09,6,weekday,unbanded,59785,14335
+Uber,Brooklyn,2026-09,6,weekend,low,528,108
+Uber,Brooklyn,2026-09,6,weekend,normal,1046,73
+Uber,Brooklyn,2026-09,6,weekend,high,489,36
+Uber,Brooklyn,2026-09,6,weekend,unbanded,21239,3851
+Uber,Brooklyn,2026-09,7,weekday,low,18588,4805
+Uber,Brooklyn,2026-09,7,weekday,normal,29768,5867
+Uber,Brooklyn,2026-09,7,weekday,high,20127,5165
+Uber,Brooklyn,2026-09,7,weekday,unbanded,74270,22019
+Uber,Brooklyn,2026-09,7,weekend,low,810,112
+Uber,Brooklyn,2026-09,7,weekend,normal,1652,97
+Uber,Brooklyn,2026-09,7,weekend,high,727,56
+Uber,Brooklyn,2026-09,7,weekend,unbanded,26719,3627
+Uber,Brooklyn,2026-09,8,weekday,low,21264,3243
+Uber,Brooklyn,2026-09,8,weekday,normal,37004,3330
+Uber,Brooklyn,2026-09,8,weekday,high,22061,2191
+Uber,Brooklyn,2026-09,8,weekday,unbanded,74543,12948
+Uber,Brooklyn,2026-09,8,weekend,low,1446,141
+Uber,Brooklyn,2026-09,8,weekend,normal,2983,145
+Uber,Brooklyn,2026-09,8,weekend,high,1337,52
+Uber,Brooklyn,2026-09,8,weekend,unbanded,31009,3178
+Uber,Brooklyn,2026-09,9,weekday,low,16878,1508
+Uber,Brooklyn,2026-09,9,weekday,normal,32161,1496
+Uber,Brooklyn,2026-09,9,weekday,high,17011,623
+Uber,Brooklyn,2026-09,9,weekday,unbanded,70265,6253
+Uber,Brooklyn,2026-09,9,weekend,low,2406,218
+Uber,Brooklyn,2026-09,9,weekend,normal,5157,204
+Uber,Brooklyn,2026-09,9,weekend,high,2236,77
+Uber,Brooklyn,2026-09,9,weekend,unbanded,35146,3403
+Uber,Brooklyn,2026-09,10,weekday,low,13367,848
+Uber,Brooklyn,2026-09,10,weekday,normal,26517,789
+Uber,Brooklyn,2026-09,10,weekday,high,13127,276
+Uber,Brooklyn,2026-09,10,weekday,unbanded,66723,4037
+Uber,Brooklyn,2026-09,10,weekend,low,3204,313
+Uber,Brooklyn,2026-09,10,weekend,normal,7186,307
+Uber,Brooklyn,2026-09,10,weekend,high,3115,114
+Uber,Brooklyn,2026-09,10,weekend,unbanded,37826,3497
+Uber,Brooklyn,2026-09,11,weekday,low,12734,942
+Uber,Brooklyn,2026-09,11,weekday,normal,25228,907
+Uber,Brooklyn,2026-09,11,weekday,high,12559,308
+Uber,Brooklyn,2026-09,11,weekday,unbanded,64972,4841
+Uber,Brooklyn,2026-09,11,weekend,low,3424,295
+Uber,Brooklyn,2026-09,11,weekend,normal,7334,282
+Uber,Brooklyn,2026-09,11,weekend,high,3347,98
+Uber,Brooklyn,2026-09,11,weekend,unbanded,39483,3788
+Uber,Brooklyn,2026-09,12,weekday,low,13105,1351
+Uber,Brooklyn,2026-09,12,weekday,normal,26636,1331
+Uber,Brooklyn,2026-09,12,weekday,high,13012,499
+Uber,Brooklyn,2026-09,12,weekday,unbanded,64626,6528
+Uber,Brooklyn,2026-09,12,weekend,low,3208,285
+Uber,Brooklyn,2026-09,12,weekend,normal,7027,321
+Uber,Brooklyn,2026-09,12,weekend,high,3223,116
+Uber,Brooklyn,2026-09,12,weekend,unbanded,40786,4063
+Uber,Brooklyn,2026-09,13,weekday,low,14515,1821
+Uber,Brooklyn,2026-09,13,weekday,normal,28772,1951
+Uber,Brooklyn,2026-09,13,weekday,high,14200,832
+Uber,Brooklyn,2026-09,13,weekday,unbanded,66273,8588
+Uber,Brooklyn,2026-09,13,weekend,low,3447,376
+Uber,Brooklyn,2026-09,13,weekend,normal,7204,410
+Uber,Brooklyn,2026-09,13,weekend,high,3474,168
+Uber,Brooklyn,2026-09,13,weekend,unbanded,41369,4836
+Uber,Brooklyn,2026-09,14,weekday,low,17906,2506
+Uber,Brooklyn,2026-09,14,weekday,normal,34901,2764
+Uber,Brooklyn,2026-09,14,weekday,high,17689,1126
+Uber,Brooklyn,2026-09,14,weekday,unbanded,67723,9450
+Uber,Brooklyn,2026-09,14,weekend,low,3924,387
+Uber,Brooklyn,2026-09,14,weekend,normal,7981,468
+Uber,Brooklyn,2026-09,14,weekend,high,4157,282
+Uber,Brooklyn,2026-09,14,weekend,unbanded,42858,4974
+Uber,Brooklyn,2026-09,15,weekday,low,18224,2077
+Uber,Brooklyn,2026-09,15,weekday,normal,35558,2298
+Uber,Brooklyn,2026-09,15,weekday,high,18177,925
+Uber,Brooklyn,2026-09,15,weekday,unbanded,66672,7838
+Uber,Brooklyn,2026-09,15,weekend,low,4196,312
+Uber,Brooklyn,2026-09,15,weekend,normal,8499,357
+Uber,Brooklyn,2026-09,15,weekend,high,4363,147
+Uber,Brooklyn,2026-09,15,weekend,unbanded,44594,4203
+Uber,Brooklyn,2026-09,16,weekday,low,17984,1565
+Uber,Brooklyn,2026-09,16,weekday,normal,33469,1556
+Uber,Brooklyn,2026-09,16,weekday,high,17955,618
+Uber,Brooklyn,2026-09,16,weekday,unbanded,69257,6843
+Uber,Brooklyn,2026-09,16,weekend,low,4408,346
+Uber,Brooklyn,2026-09,16,weekend,normal,8761,317
+Uber,Brooklyn,2026-09,16,weekend,high,4359,130
+Uber,Brooklyn,2026-09,16,weekend,unbanded,46192,4239
+Uber,Brooklyn,2026-09,17,weekday,low,21644,2069
+Uber,Brooklyn,2026-09,17,weekday,normal,39238,1759
+Uber,Brooklyn,2026-09,17,weekday,high,21542,760
+Uber,Brooklyn,2026-09,17,weekday,unbanded,75195,7936
+Uber,Brooklyn,2026-09,17,weekend,low,4335,335
+Uber,Brooklyn,2026-09,17,weekend,normal,8389,306
+Uber,Brooklyn,2026-09,17,weekend,high,4328,110
+Uber,Brooklyn,2026-09,17,weekend,unbanded,47599,4318
+Uber,Brooklyn,2026-09,18,weekday,low,22952,1896
+Uber,Brooklyn,2026-09,18,weekday,normal,42521,1765
+Uber,Brooklyn,2026-09,18,weekday,high,22539,838
+Uber,Brooklyn,2026-09,18,weekday,unbanded,76714,7467
+Uber,Brooklyn,2026-09,18,weekend,low,5112,459
+Uber,Brooklyn,2026-09,18,weekend,normal,9703,432
+Uber,Brooklyn,2026-09,18,weekend,high,5160,204
+Uber,Brooklyn,2026-09,18,weekend,unbanded,48790,5223
+Uber,Brooklyn,2026-09,19,weekday,low,20653,1688
+Uber,Brooklyn,2026-09,19,weekday,normal,40480,1444
+Uber,Brooklyn,2026-09,19,weekday,high,20155,663
+Uber,Brooklyn,2026-09,19,weekday,unbanded,74511,7052
+Uber,Brooklyn,2026-09,19,weekend,low,5114,621
+Uber,Brooklyn,2026-09,19,weekend,normal,10088,659
+Uber,Brooklyn,2026-09,19,weekend,high,5119,354
+Uber,Brooklyn,2026-09,19,weekend,unbanded,47564,7314
+Uber,Brooklyn,2026-09,20,weekday,low,17466,1220
+Uber,Brooklyn,2026-09,20,weekday,normal,33475,1060
+Uber,Brooklyn,2026-09,20,weekday,high,17289,602
+Uber,Brooklyn,2026-09,20,weekday,unbanded,75247,6700
+Uber,Brooklyn,2026-09,20,weekend,low,4552,451
+Uber,Brooklyn,2026-09,20,weekend,normal,8806,490
+Uber,Brooklyn,2026-09,20,weekend,high,4605,234
+Uber,Brooklyn,2026-09,20,weekend,unbanded,47280,6695
+Uber,Brooklyn,2026-09,21,weekday,low,15367,1103
+Uber,Brooklyn,2026-09,21,weekday,normal,28763,960
+Uber,Brooklyn,2026-09,21,weekday,high,15493,581
+Uber,Brooklyn,2026-09,21,weekday,unbanded,76447,7648
+Uber,Brooklyn,2026-09,21,weekend,low,4239,347
+Uber,Brooklyn,2026-09,21,weekend,normal,8016,346
+Uber,Brooklyn,2026-09,21,weekend,high,4304,149
+Uber,Brooklyn,2026-09,21,weekend,unbanded,46810,6029
+Uber,Brooklyn,2026-09,22,weekday,low,15725,1821
+Uber,Brooklyn,2026-09,22,weekday,normal,30111,1747
+Uber,Brooklyn,2026-09,22,weekday,high,15889,928
+Uber,Brooklyn,2026-09,22,weekday,unbanded,80814,11862
+Uber,Brooklyn,2026-09,22,weekend,low,4208,546
+Uber,Brooklyn,2026-09,22,weekend,normal,7980,560
+Uber,Brooklyn,2026-09,22,weekend,high,4405,327
+Uber,Brooklyn,2026-09,22,weekend,unbanded,49371,9709
+Uber,Brooklyn,2026-09,23,weekday,low,12571,1377
+Uber,Brooklyn,2026-09,23,weekday,normal,23694,1368
+Uber,Brooklyn,2026-09,23,weekday,high,12620,855
+Uber,Brooklyn,2026-09,23,weekday,unbanded,70964,10321
+Uber,Brooklyn,2026-09,23,weekend,low,4138,605
+Uber,Brooklyn,2026-09,23,weekend,normal,6591,649
+Uber,Brooklyn,2026-09,23,weekend,high,4470,565
+Uber,Brooklyn,2026-09,23,weekend,unbanded,45786,10781
+Uber,Manhattan,2026-09,0,weekday,low,6734,364
+Uber,Manhattan,2026-09,0,weekday,normal,12726,353
+Uber,Manhattan,2026-09,0,weekday,high,7546,167
+Uber,Manhattan,2026-09,0,weekday,unbanded,88270,5943
+Uber,Manhattan,2026-09,0,weekend,low,6826,468
+Uber,Manhattan,2026-09,0,weekend,normal,8130,665
+Uber,Manhattan,2026-09,0,weekend,high,7384,580
+Uber,Manhattan,2026-09,0,weekend,unbanded,70598,8898
+Uber,Manhattan,2026-09,1,weekday,low,2700,93
+Uber,Manhattan,2026-09,1,weekday,normal,5616,83
+Uber,Manhattan,2026-09,1,weekday,high,2935,24
+Uber,Manhattan,2026-09,1,weekday,unbanded,60862,2692
+Uber,Manhattan,2026-09,1,weekend,low,5860,361
+Uber,Manhattan,2026-09,1,weekend,normal,7491,403
+Uber,Manhattan,2026-09,1,weekend,high,6429,359
+Uber,Manhattan,2026-09,1,weekend,unbanded,62033,6056
+Uber,Manhattan,2026-09,2,weekday,low,846,29
+Uber,Manhattan,2026-09,2,weekday,normal,1889,30
+Uber,Manhattan,2026-09,2,weekday,high,855,12
+Uber,Manhattan,2026-09,2,weekday,unbanded,43083,2042
+Uber,Manhattan,2026-09,2,weekend,low,3432,196
+Uber,Manhattan,2026-09,2,weekend,normal,4606,211
+Uber,Manhattan,2026-09,2,weekend,high,3791,167
+Uber,Manhattan,2026-09,2,weekend,unbanded,51621,4428
+Uber,Manhattan,2026-09,3,weekday,low,511,57
+Uber,Manhattan,2026-09,3,weekday,normal,1032,37
+Uber,Manhattan,2026-09,3,weekday,high,442,9
+Uber,Manhattan,2026-09,3,weekday,unbanded,32524,2140
+Uber,Manhattan,2026-09,3,weekend,low,1436,122
+Uber,Manhattan,2026-09,3,weekend,normal,2062,117
+Uber,Manhattan,2026-09,3,weekend,high,1510,70
+Uber,Manhattan,2026-09,3,weekend,unbanded,40736,4193
+Uber,Manhattan,2026-09,4,weekday,low,3334,460
+Uber,Manhattan,2026-09,4,weekday,normal,4676,273
+Uber,Manhattan,2026-09,4,weekday,high,1817,62
+Uber,Manhattan,2026-09,4,weekday,unbanded,28598,3259
+Uber,Manhattan,2026-09,4,weekend,low,494,72
+Uber,Manhattan,2026-09,4,weekend,normal,614,46
+Uber,Manhattan,2026-09,4,weekend,high,378,20
+Uber,Manhattan,2026-09,4,weekend,unbanded,27360,3666
+Uber,Manhattan,2026-09,5,weekday,low,5717,889
+Uber,Manhattan,2026-09,5,weekday,normal,9576,648
+Uber,Manhattan,2026-09,5,weekday,high,4365,304
+Uber,Manhattan,2026-09,5,weekday,unbanded,35554,4819
+Uber,Manhattan,2026-09,5,weekend,low,540,86
+Uber,Manhattan,2026-09,5,weekend,normal,742,35
+Uber,Manhattan,2026-09,5,weekend,high,286,10
+Uber,Manhattan,2026-09,5,weekend,unbanded,17424,1884
+Uber,Manhattan,2026-09,6,weekday,low,9845,1018
+Uber,Manhattan,2026-09,6,weekday,normal,19972,866
+Uber,Manhattan,2026-09,6,weekday,high,10100,556
+Uber,Manhattan,2026-09,6,weekday,unbanded,59077,6727
+Uber,Manhattan,2026-09,6,weekend,low,640,64
+Uber,Manhattan,2026-09,6,weekend,normal,1037,29
+Uber,Manhattan,2026-09,6,weekend,high,438,13
+Uber,Manhattan,2026-09,6,weekend,unbanded,21323,1886
+Uber,Manhattan,2026-09,7,weekday,low,23769,2249
+Uber,Manhattan,2026-09,7,weekday,normal,33187,1953
+Uber,Manhattan,2026-09,7,weekday,high,26541,2454
+Uber,Manhattan,2026-09,7,weekday,unbanded,80043,10916
+Uber,Manhattan,2026-09,7,weekend,low,795,45
+Uber,Manhattan,2026-09,7,weekend,normal,1500,29
+Uber,Manhattan,2026-09,7,weekend,high,670,11
+Uber,Manhattan,2026-09,7,weekend,unbanded,28888,1621
+Uber,Manhattan,2026-09,8,weekday,low,32936,2229
+Uber,Manhattan,2026-09,8,weekday,normal,44360,1899
+Uber,Manhattan,2026-09,8,weekday,high,35657,1678
+Uber,Manhattan,2026-09,8,weekday,unbanded,87520,7800
+Uber,Manhattan,2026-09,8,weekend,low,1297,49
+Uber,Manhattan,2026-09,8,weekend,normal,2599,23
+Uber,Manhattan,2026-09,8,weekend,high,1314,15
+Uber,Manhattan,2026-09,8,weekend,unbanded,37380,1409
+Uber,Manhattan,2026-09,9,weekday,low,27314,1233
+Uber,Manhattan,2026-09,9,weekday,normal,44698,941
+Uber,Manhattan,2026-09,9,weekday,high,29202,690
+Uber,Manhattan,2026-09,9,weekday,unbanded,89715,4371
+Uber,Manhattan,2026-09,9,weekend,low,2676,139
+Uber,Manhattan,2026-09,9,weekend,normal,5318,110
+Uber,Manhattan,2026-09,9,weekend,high,2927,39
+Uber,Manhattan,2026-09,9,weekend,unbanded,48502,1873
+Uber,Manhattan,2026-09,10,weekday,low,22155,632
+Uber,Manhattan,2026-09,10,weekday,normal,36548,522
+Uber,Manhattan,2026-09,10,weekday,high,24718,361
+Uber,Manhattan,2026-09,10,weekday,unbanded,92293,2929
+Uber,Manhattan,2026-09,10,weekend,low,4116,176
+Uber,Manhattan,2026-09,10,weekend,normal,8227,143
+Uber,Manhattan,2026-09,10,weekend,high,4942,96
+Uber,Manhattan,2026-09,10,weekend,unbanded,56554,2525
+Uber,Manhattan,2026-09,11,weekday,low,22882,785
+Uber,Manhattan,2026-09,11,weekday,normal,35799,670
+Uber,Manhattan,2026-09,11,weekday,high,25198,492
+Uber,Manhattan,2026-09,11,weekday,unbanded,93872,3658
+Uber,Manhattan,2026-09,11,weekend,low,5715,319
+Uber,Manhattan,2026-09,11,weekend,normal,9357,304
+Uber,Manhattan,2026-09,11,weekend,high,6663,283
+Uber,Manhattan,2026-09,11,weekend,unbanded,61486,4155
+Uber,Manhattan,2026-09,12,weekday,low,22170,1060
+Uber,Manhattan,2026-09,12,weekday,normal,35536,835
+Uber,Manhattan,2026-09,12,weekday,high,24505,612
+Uber,Manhattan,2026-09,12,weekday,unbanded,93366,4861
+Uber,Manhattan,2026-09,12,weekend,low,5232,292
+Uber,Manhattan,2026-09,12,weekend,normal,8460,287
+Uber,Manhattan,2026-09,12,weekend,high,5974,217
+Uber,Manhattan,2026-09,12,weekend,unbanded,62644,4675
+Uber,Manhattan,2026-09,13,weekday,low,23130,1256
+Uber,Manhattan,2026-09,13,weekday,normal,36791,1097
+Uber,Manhattan,2026-09,13,weekday,high,25508,877
+Uber,Manhattan,2026-09,13,weekday,unbanded,95549,6121
+Uber,Manhattan,2026-09,13,weekend,low,5164,322
+Uber,Manhattan,2026-09,13,weekend,normal,7913,308
+Uber,Manhattan,2026-09,13,weekend,high,5880,293
+Uber,Manhattan,2026-09,13,weekend,unbanded,62262,5119
+Uber,Manhattan,2026-09,14,weekday,low,24867,1757
+Uber,Manhattan,2026-09,14,weekday,normal,37933,1577
+Uber,Manhattan,2026-09,14,weekday,high,27258,1322
+Uber,Manhattan,2026-09,14,weekday,unbanded,99675,8689
+Uber,Manhattan,2026-09,14,weekend,low,5198,306
+Uber,Manhattan,2026-09,14,weekend,normal,7556,336
+Uber,Manhattan,2026-09,14,weekend,high,5868,310
+Uber,Manhattan,2026-09,14,weekend,unbanded,63750,5241
+Uber,Manhattan,2026-09,15,weekday,low,26768,2184
+Uber,Manhattan,2026-09,15,weekday,normal,39034,1917
+Uber,Manhattan,2026-09,15,weekday,high,29473,1919
+Uber,Manhattan,2026-09,15,weekday,unbanded,101206,10712
+Uber,Manhattan,2026-09,15,weekend,low,4930,292
+Uber,Manhattan,2026-09,15,weekend,normal,7634,285
+Uber,Manhattan,2026-09,15,weekend,high,5507,184
+Uber,Manhattan,2026-09,15,weekend,unbanded,65005,4994
+Uber,Manhattan,2026-09,16,weekday,low,27808,2254
+Uber,Manhattan,2026-09,16,weekday,normal,39554,2151
+Uber,Manhattan,2026-09,16,weekday,high,30221,2321
+Uber,Manhattan,2026-09,16,weekday,unbanded,104223,12104
+Uber,Manhattan,2026-09,16,weekend,low,5684,357
+Uber,Manhattan,2026-09,16,weekend,normal,8184,353
+Uber,Manhattan,2026-09,16,weekend,high,6495,285
+Uber,Manhattan,2026-09,16,weekend,unbanded,67885,5982
+Uber,Manhattan,2026-09,17,weekday,low,35533,2725
+Uber,Manhattan,2026-09,17,weekday,normal,44719,2795
+Uber,Manhattan,2026-09,17,weekday,high,38563,3349
+Uber,Manhattan,2026-09,17,weekday,unbanded,113096,14289
+Uber,Manhattan,2026-09,17,weekend,low,6235,316
+Uber,Manhattan,2026-09,17,weekend,normal,8799,297
+Uber,Manhattan,2026-09,17,weekend,high,6879,251
+Uber,Manhattan,2026-09,17,weekend,unbanded,67941,5632
+Uber,Manhattan,2026-09,18,weekday,low,39305,2497
+Uber,Manhattan,2026-09,18,weekday,normal,50529,2205
+Uber,Manhattan,2026-09,18,weekday,high,42209,2118
+Uber,Manhattan,2026-09,18,weekday,unbanded,119849,11933
+Uber,Manhattan,2026-09,18,weekend,low,7502,354
+Uber,Manhattan,2026-09,18,weekend,normal,10432,296
+Uber,Manhattan,2026-09,18,weekend,high,8295,246
+Uber,Manhattan,2026-09,18,weekend,unbanded,68833,5298
+Uber,Manhattan,2026-09,19,weekday,low,35062,2005
+Uber,Manhattan,2026-09,19,weekday,normal,50419,1830
+Uber,Manhattan,2026-09,19,weekday,high,39325,1374
+Uber,Manhattan,2026-09,19,weekday,unbanded,130080,11173
+Uber,Manhattan,2026-09,19,weekend,low,7323,347
+Uber,Manhattan,2026-09,19,weekend,normal,10134,324
+Uber,Manhattan,2026-09,19,weekend,high,8147,256
+Uber,Manhattan,2026-09,19,weekend,unbanded,66964,5497
+Uber,Manhattan,2026-09,20,weekday,low,34382,2319
+Uber,Manhattan,2026-09,20,weekday,normal,50043,2239
+Uber,Manhattan,2026-09,20,weekday,high,38200,1870
+Uber,Manhattan,2026-09,20,weekday,unbanded,141056,12102
+Uber,Manhattan,2026-09,20,weekend,low,6125,250
+Uber,Manhattan,2026-09,20,weekend,normal,8354,238
+Uber,Manhattan,2026-09,20,weekend,high,6602,154
+Uber,Manhattan,2026-09,20,weekend,unbanded,65990,4487
+Uber,Manhattan,2026-09,21,weekday,low,37040,2756
+Uber,Manhattan,2026-09,21,weekday,normal,43068,2434
+Uber,Manhattan,2026-09,21,weekday,high,40192,3184
+Uber,Manhattan,2026-09,21,weekday,unbanded,145723,14714
+Uber,Manhattan,2026-09,21,weekend,low,5392,173
+Uber,Manhattan,2026-09,21,weekend,normal,7332,161
+Uber,Manhattan,2026-09,21,weekend,high,5956,128
+Uber,Manhattan,2026-09,21,weekend,unbanded,67900,3916
+Uber,Manhattan,2026-09,22,weekday,low,31231,2199
+Uber,Manhattan,2026-09,22,weekday,normal,34702,2186
+Uber,Manhattan,2026-09,22,weekday,high,33779,2897
+Uber,Manhattan,2026-09,22,weekday,unbanded,144153,16996
+Uber,Manhattan,2026-09,22,weekend,low,5326,277
+Uber,Manhattan,2026-09,22,weekend,normal,6692,326
+Uber,Manhattan,2026-09,22,weekend,high,5862,305
+Uber,Manhattan,2026-09,22,weekend,unbanded,70165,6215
+Uber,Manhattan,2026-09,23,weekday,low,21367,1341
+Uber,Manhattan,2026-09,23,weekday,normal,25268,1360
+Uber,Manhattan,2026-09,23,weekday,high,23708,1842
+Uber,Manhattan,2026-09,23,weekday,unbanded,126381,14253
+Uber,Manhattan,2026-09,23,weekend,low,4687,300
+Uber,Manhattan,2026-09,23,weekend,normal,4613,373
+Uber,Manhattan,2026-09,23,weekend,high,4975,459
+Uber,Manhattan,2026-09,23,weekend,unbanded,65549,8484
+Uber,Queens (no airports),2026-09,0,weekday,low,3123,368
+Uber,Queens (no airports),2026-09,0,weekday,normal,5491,396
+Uber,Queens (no airports),2026-09,0,weekday,high,3016,170
+Uber,Queens (no airports),2026-09,0,weekday,unbanded,32434,6116
+Uber,Queens (no airports),2026-09,0,weekend,low,1871,224
+Uber,Queens (no airports),2026-09,0,weekend,normal,3326,217
+Uber,Queens (no airports),2026-09,0,weekend,high,1981,149
+Uber,Queens (no airports),2026-09,0,weekend,unbanded,27933,5078
+Uber,Queens (no airports),2026-09,1,weekday,low,1684,150
+Uber,Queens (no airports),2026-09,1,weekday,normal,2958,149
+Uber,Queens (no airports),2026-09,1,weekday,high,1625,59
+Uber,Queens (no airports),2026-09,1,weekday,unbanded,22931,3227
+Uber,Queens (no airports),2026-09,1,weekend,low,1276,97
+Uber,Queens (no airports),2026-09,1,weekend,normal,2287,119
+Uber,Queens (no airports),2026-09,1,weekend,high,1307,43
+Uber,Queens (no airports),2026-09,1,weekend,unbanded,22414,3048
+Uber,Queens (no airports),2026-09,2,weekday,low,856,83
+Uber,Queens (no airports),2026-09,2,weekday,normal,1592,72
+Uber,Queens (no airports),2026-09,2,weekday,high,843,33
+Uber,Queens (no airports),2026-09,2,weekday,unbanded,18476,2713
+Uber,Queens (no airports),2026-09,2,weekend,low,865,101
+Uber,Queens (no airports),2026-09,2,weekend,normal,1701,73
+Uber,Queens (no airports),2026-09,2,weekend,high,836,32
+Uber,Queens (no airports),2026-09,2,weekend,unbanded,18461,2382
+Uber,Queens (no airports),2026-09,3,weekday,low,1005,167
+Uber,Queens (no airports),2026-09,3,weekday,normal,2004,142
+Uber,Queens (no airports),2026-09,3,weekday,high,816,65
+Uber,Queens (no airports),2026-09,3,weekday,unbanded,18782,3447
+Uber,Queens (no airports),2026-09,3,weekend,low,565,72
+Uber,Queens (no airports),2026-09,3,weekend,normal,1070,80
+Uber,Queens (no airports),2026-09,3,weekend,high,557,45
+Uber,Queens (no airports),2026-09,3,weekend,unbanded,17783,2958
+Uber,Queens (no airports),2026-09,4,weekday,low,2324,384
+Uber,Queens (no airports),2026-09,4,weekday,normal,4928,319
+Uber,Queens (no airports),2026-09,4,weekday,high,1687,119
+Uber,Queens (no airports),2026-09,4,weekday,unbanded,23791,4389
+Uber,Queens (no airports),2026-09,4,weekend,low,624,113
+Uber,Queens (no airports),2026-09,4,weekend,normal,1138,123
+Uber,Queens (no airports),2026-09,4,weekend,high,588,84
+Uber,Queens (no airports),2026-09,4,weekend,unbanded,17317,3647
+Uber,Queens (no airports),2026-09,5,weekday,low,4086,531
+Uber,Queens (no airports),2026-09,5,weekday,normal,9215,436
+Uber,Queens (no airports),2026-09,5,weekday,high,3107,116
+Uber,Queens (no airports),2026-09,5,weekday,unbanded,33798,5113
+Uber,Queens (no airports),2026-09,5,weekend,low,455,52
+Uber,Queens (no airports),2026-09,5,weekend,normal,998,52
+Uber,Queens (no airports),2026-09,5,weekend,high,392,14
+Uber,Queens (no airports),2026-09,5,weekend,unbanded,16078,2352
+Uber,Queens (no airports),2026-09,6,weekday,low,7353,990
+Uber,Queens (no airports),2026-09,6,weekday,normal,15417,901
+Uber,Queens (no airports),2026-09,6,weekday,high,6544,354
+Uber,Queens (no airports),2026-09,6,weekday,unbanded,53817,8216
+Uber,Queens (no airports),2026-09,6,weekend,low,618,100
+Uber,Queens (no airports),2026-09,6,weekend,normal,1254,67
+Uber,Queens (no airports),2026-09,6,weekend,high,572,32
+Uber,Queens (no airports),2026-09,6,weekend,unbanded,20078,3174
+Uber,Queens (no airports),2026-09,7,weekday,low,16259,3280
+Uber,Queens (no airports),2026-09,7,weekday,normal,29143,3730
+Uber,Queens (no airports),2026-09,7,weekday,high,16404,2594
+Uber,Queens (no airports),2026-09,7,weekday,unbanded,66239,14985
+Uber,Queens (no airports),2026-09,7,weekend,low,802,68
+Uber,Queens (no airports),2026-09,7,weekend,normal,1545,44
+Uber,Queens (no airports),2026-09,7,weekend,high,705,22
+Uber,Queens (no airports),2026-09,7,weekend,unbanded,23070,2467
+Uber,Queens (no airports),2026-09,8,weekday,low,16306,1452
+Uber,Queens (no airports),2026-09,8,weekday,normal,30608,1390
+Uber,Queens (no airports),2026-09,8,weekday,high,15699,561
+Uber,Queens (no airports),2026-09,8,weekday,unbanded,64169,6425
+Uber,Queens (no airports),2026-09,8,weekend,low,1317,89
+Uber,Queens (no airports),2026-09,8,weekend,normal,2673,65
+Uber,Queens (no airports),2026-09,8,weekend,high,1180,30
+Uber,Queens (no airports),2026-09,8,weekend,unbanded,25143,2192
+Uber,Queens (no airports),2026-09,9,weekday,low,11838,612
+Uber,Queens (no airports),2026-09,9,weekday,normal,22696,526
+Uber,Queens (no airports),2026-09,9,weekday,high,11083,163
+Uber,Queens (no airports),2026-09,9,weekday,unbanded,58224,3348
+Uber,Queens (no airports),2026-09,9,weekend,low,1944,118
+Uber,Queens (no airports),2026-09,9,weekend,normal,3782,84
+Uber,Queens (no airports),2026-09,9,weekend,high,1697,42
+Uber,Queens (no airports),2026-09,9,weekend,unbanded,27409,2097
+Uber,Queens (no airports),2026-09,10,weekday,low,9214,428
+Uber,Queens (no airports),2026-09,10,weekday,normal,17914,357
+Uber,Queens (no airports),2026-09,10,weekday,high,8696,125
+Uber,Queens (no airports),2026-09,10,weekday,unbanded,54253,3058
+Uber,Queens (no airports),2026-09,10,weekend,low,2034,108
+Uber,Queens (no airports),2026-09,10,weekend,normal,4363,126
+Uber,Queens (no airports),2026-09,10,weekend,high,1890,38
+Uber,Queens (no airports),2026-09,10,weekend,unbanded,28667,2076
+Uber,Queens (no airports),2026-09,11,weekday,low,8124,406
+Uber,Queens (no airports),2026-09,11,weekday,normal,15832,382
+Uber,Queens (no airports),2026-09,11,weekday,high,7770,139
+Uber,Queens (no airports),2026-09,11,weekday,unbanded,52597,3475
+Uber,Queens (no airports),2026-09,11,weekend,low,2216,122
+Uber,Queens (no airports),2026-09,11,weekend,normal,4466,125
+Uber,Queens (no airports),2026-09,11,weekend,high,2015,36
+Uber,Queens (no airports),2026-09,11,weekend,unbanded,28465,2153
+Uber,Queens (no airports),2026-09,12,weekday,low,8383,511
+Uber,Queens (no airports),2026-09,12,weekday,normal,15984,465
+Uber,Queens (no airports),2026-09,12,weekday,high,7883,193
+Uber,Queens (no airports),2026-09,12,weekday,unbanded,51862,3952
+Uber,Queens (no airports),2026-09,12,weekend,low,2088,100
+Uber,Queens (no airports),2026-09,12,weekend,normal,4364,126
+Uber,Queens (no airports),2026-09,12,weekend,high,1983,49
+Uber,Queens (no airports),2026-09,12,weekend,unbanded,28333,2170
+Uber,Queens (no airports),2026-09,13,weekday,low,10009,821
+Uber,Queens (no airports),2026-09,13,weekday,normal,18842,777
+Uber,Queens (no airports),2026-09,13,weekday,high,9227,268
+Uber,Queens (no airports),2026-09,13,weekday,unbanded,54864,5177
+Uber,Queens (no airports),2026-09,13,weekend,low,2308,143
+Uber,Queens (no airports),2026-09,13,weekend,normal,4357,119
+Uber,Queens (no airports),2026-09,13,weekend,high,2177,55
+Uber,Queens (no airports),2026-09,13,weekend,unbanded,29496,2547
+Uber,Queens (no airports),2026-09,14,weekday,low,12450,1149
+Uber,Queens (no airports),2026-09,14,weekday,normal,23461,1251
+Uber,Queens (no airports),2026-09,14,weekday,high,11996,520
+Uber,Queens (no airports),2026-09,14,weekday,unbanded,57827,6586
+Uber,Queens (no airports),2026-09,14,weekend,low,2437,165
+Uber,Queens (no airports),2026-09,14,weekend,normal,4871,152
+Uber,Queens (no airports),2026-09,14,weekend,high,2410,67
+Uber,Queens (no airports),2026-09,14,weekend,unbanded,30910,2495
+Uber,Queens (no airports),2026-09,15,weekday,low,11808,902
+Uber,Queens (no airports),2026-09,15,weekday,normal,22517,926
+Uber,Queens (no airports),2026-09,15,weekday,high,11558,353
+Uber,Queens (no airports),2026-09,15,weekday,unbanded,56350,5528
+Uber,Queens (no airports),2026-09,15,weekend,low,2482,168
+Uber,Queens (no airports),2026-09,15,weekend,normal,5024,120
+Uber,Queens (no airports),2026-09,15,weekend,high,2399,62
+Uber,Queens (no airports),2026-09,15,weekend,unbanded,32077,2669
+Uber,Queens (no airports),2026-09,16,weekday,low,11854,766
+Uber,Queens (no airports),2026-09,16,weekday,normal,21348,724
+Uber,Queens (no airports),2026-09,16,weekday,high,11658,293
+Uber,Queens (no airports),2026-09,16,weekday,unbanded,57268,5197
+Uber,Queens (no airports),2026-09,16,weekend,low,2530,173
+Uber,Queens (no airports),2026-09,16,weekend,normal,4779,180
+Uber,Queens (no airports),2026-09,16,weekend,high,2448,70
+Uber,Queens (no airports),2026-09,16,weekend,unbanded,32409,2972
+Uber,Queens (no airports),2026-09,17,weekday,low,13289,868
+Uber,Queens (no airports),2026-09,17,weekday,normal,23660,861
+Uber,Queens (no airports),2026-09,17,weekday,high,13108,347
+Uber,Queens (no airports),2026-09,17,weekday,unbanded,59549,5869
+Uber,Queens (no airports),2026-09,17,weekend,low,2488,171
+Uber,Queens (no airports),2026-09,17,weekend,normal,4611,179
+Uber,Queens (no airports),2026-09,17,weekend,high,2395,87
+Uber,Queens (no airports),2026-09,17,weekend,unbanded,32435,3425
+Uber,Queens (no airports),2026-09,18,weekday,low,12845,862
+Uber,Queens (no airports),2026-09,18,weekday,normal,23018,758
+Uber,Queens (no airports),2026-09,18,weekday,high,12825,344
+Uber,Queens (no airports),2026-09,18,weekday,unbanded,60552,5477
+Uber,Queens (no airports),2026-09,18,weekend,low,2630,229
+Uber,Queens (no airports),2026-09,18,weekend,normal,4939,263
+Uber,Queens (no airports),2026-09,18,weekend,high,2597,97
+Uber,Queens (no airports),2026-09,18,weekend,unbanded,33574,4099
+Uber,Queens (no airports),2026-09,19,weekday,low,11027,830
+Uber,Queens (no airports),2026-09,19,weekday,normal,20371,757
+Uber,Queens (no airports),2026-09,19,weekday,high,10857,303
+Uber,Queens (no airports),2026-09,19,weekday,unbanded,57520,6089
+Uber,Queens (no airports),2026-09,19,weekend,low,2606,255
+Uber,Queens (no airports),2026-09,19,weekend,normal,4796,262
+Uber,Queens (no airports),2026-09,19,weekend,high,2451,146
+Uber,Queens (no airports),2026-09,19,weekend,unbanded,32874,4859
+Uber,Queens (no airports),2026-09,20,weekday,low,8953,618
+Uber,Queens (no airports),2026-09,20,weekday,normal,15886,570
+Uber,Queens (no airports),2026-09,20,weekday,high,8732,247
+Uber,Queens (no airports),2026-09,20,weekday,unbanded,54087,5737
+Uber,Queens (no airports),2026-09,20,weekend,low,2328,238
+Uber,Queens (no airports),2026-09,20,weekend,normal,4300,273
+Uber,Queens (no airports),2026-09,20,weekend,high,2253,127
+Uber,Queens (no airports),2026-09,20,weekend,unbanded,31449,4868
+Uber,Queens (no airports),2026-09,21,weekday,low,7680,668
+Uber,Queens (no airports),2026-09,21,weekday,normal,13224,569
+Uber,Queens (no airports),2026-09,21,weekday,high,7407,248
+Uber,Queens (no airports),2026-09,21,weekday,unbanded,55248,7701
+Uber,Queens (no airports),2026-09,21,weekend,low,2002,212
+Uber,Queens (no airports),2026-09,21,weekend,normal,3651,202
+Uber,Queens (no airports),2026-09,21,weekend,high,1970,111
+Uber,Queens (no airports),2026-09,21,weekend,unbanded,30815,5182
+Uber,Queens (no airports),2026-09,22,weekday,low,7125,1080
+Uber,Queens (no airports),2026-09,22,weekday,normal,12845,1046
+Uber,Queens (no airports),2026-09,22,weekday,high,7033,586
+Uber,Queens (no airports),2026-09,22,weekday,unbanded,57443,12398
+Uber,Queens (no airports),2026-09,22,weekend,low,1980,277
+Uber,Queens (no airports),2026-09,22,weekend,normal,3455,297
+Uber,Queens (no airports),2026-09,22,weekend,high,2044,219
+Uber,Queens (no airports),2026-09,22,weekend,unbanded,31174,7659
+Uber,Queens (no airports),2026-09,23,weekday,low,5667,842
+Uber,Queens (no airports),2026-09,23,weekday,normal,9976,836
+Uber,Queens (no airports),2026-09,23,weekday,high,5572,491
+Uber,Queens (no airports),2026-09,23,weekday,unbanded,50840,10987
+Uber,Queens (no airports),2026-09,23,weekend,low,1725,281
+Uber,Queens (no airports),2026-09,23,weekend,normal,2911,299
+Uber,Queens (no airports),2026-09,23,weekend,high,1778,201
+Uber,Queens (no airports),2026-09,23,weekend,unbanded,29030,7913
+Uber,Staten Island,2026-09,0,weekday,low,53,16
+Uber,Staten Island,2026-09,0,weekday,normal,81,10
+Uber,Staten Island,2026-09,0,weekday,high,50,5
+Uber,Staten Island,2026-09,0,weekday,unbanded,2481,687
+Uber,Staten Island,2026-09,0,weekend,low,9,0
+Uber,Staten Island,2026-09,0,weekend,normal,7,2
+Uber,Staten Island,2026-09,0,weekend,high,13,1
+Uber,Staten Island,2026-09,0,weekend,unbanded,2152,638
+Uber,Staten Island,2026-09,1,weekday,low,12,5
+Uber,Staten Island,2026-09,1,weekday,normal,17,2
+Uber,Staten Island,2026-09,1,weekday,high,8,0
+Uber,Staten Island,2026-09,1,weekday,unbanded,1558,435
+Uber,Staten Island,2026-09,1,weekend,low,12,7
+Uber,Staten Island,2026-09,1,weekend,normal,29,17
+Uber,Staten Island,2026-09,1,weekend,high,16,2
+Uber,Staten Island,2026-09,1,weekend,unbanded,1541,416
+Uber,Staten Island,2026-09,2,weekday,low,8,3
+Uber,Staten Island,2026-09,2,weekday,normal,21,4
+Uber,Staten Island,2026-09,2,weekday,high,11,4
+Uber,Staten Island,2026-09,2,weekday,unbanded,1003,325
+Uber,Staten Island,2026-09,2,weekend,low,4,1
+Uber,Staten Island,2026-09,2,weekend,normal,12,5
+Uber,Staten Island,2026-09,2,weekend,high,9,4
+Uber,Staten Island,2026-09,2,weekend,unbanded,1197,314
+Uber,Staten Island,2026-09,3,weekday,low,24,10
+Uber,Staten Island,2026-09,3,weekday,normal,34,12
+Uber,Staten Island,2026-09,3,weekday,high,18,5
+Uber,Staten Island,2026-09,3,weekday,unbanded,1040,372
+Uber,Staten Island,2026-09,3,weekend,low,4,1
+Uber,Staten Island,2026-09,3,weekend,normal,9,2
+Uber,Staten Island,2026-09,3,weekend,high,8,2
+Uber,Staten Island,2026-09,3,weekend,unbanded,894,261
+Uber,Staten Island,2026-09,4,weekday,low,36,17
+Uber,Staten Island,2026-09,4,weekday,normal,72,19
+Uber,Staten Island,2026-09,4,weekday,high,38,4
+Uber,Staten Island,2026-09,4,weekday,unbanded,1744,558
+Uber,Staten Island,2026-09,4,weekend,unbanded,857,236
+Uber,Staten Island,2026-09,5,weekday,low,111,23
+Uber,Staten Island,2026-09,5,weekday,normal,213,37
+Uber,Staten Island,2026-09,5,weekday,high,87,18
+Uber,Staten Island,2026-09,5,weekday,unbanded,3077,1027
+Uber,Staten Island,2026-09,5,weekend,unbanded,1010,302
+Uber,Staten Island,2026-09,6,weekday,low,492,126
+Uber,Staten Island,2026-09,6,weekday,normal,1018,154
+Uber,Staten Island,2026-09,6,weekday,high,437,78
+Uber,Staten Island,2026-09,6,weekday,unbanded,5111,1387
+Uber,Staten Island,2026-09,6,weekend,low,7,3
+Uber,Staten Island,2026-09,6,weekend,normal,10,1
+Uber,Staten Island,2026-09,6,weekend,high,4,0
+Uber,Staten Island,2026-09,6,weekend,unbanded,1605,405
+Uber,Staten Island,2026-09,7,weekday,low,952,240
+Uber,Staten Island,2026-09,7,weekday,normal,1704,388
+Uber,Staten Island,2026-09,7,weekday,high,1032,290
+Uber,Staten Island,2026-09,7,weekday,unbanded,7270,2388
+Uber,Staten Island,2026-09,7,weekend,low,6,2
+Uber,Staten Island,2026-09,7,weekend,normal,11,0
+Uber,Staten Island,2026-09,7,weekend,high,4,0
+Uber,Staten Island,2026-09,7,weekend,unbanded,2094,356
+Uber,Staten Island,2026-09,8,weekday,low,1149,167
+Uber,Staten Island,2026-09,8,weekday,normal,1950,147
+Uber,Staten Island,2026-09,8,weekday,high,1117,87
+Uber,Staten Island,2026-09,8,weekday,unbanded,7458,1066
+Uber,Staten Island,2026-09,8,weekend,low,28,2
+Uber,Staten Island,2026-09,8,weekend,normal,47,0
+Uber,Staten Island,2026-09,8,weekend,high,19,2
+Uber,Staten Island,2026-09,8,weekend,unbanded,2234,292
+Uber,Staten Island,2026-09,9,weekday,low,735,45
+Uber,Staten Island,2026-09,9,weekday,normal,1316,45
+Uber,Staten Island,2026-09,9,weekday,high,684,16
+Uber,Staten Island,2026-09,9,weekday,unbanded,6970,692
+Uber,Staten Island,2026-09,9,weekend,low,29,3
+Uber,Staten Island,2026-09,9,weekend,normal,51,4
+Uber,Staten Island,2026-09,9,weekend,high,36,0
+Uber,Staten Island,2026-09,9,weekend,unbanded,2439,323
+Uber,Staten Island,2026-09,10,weekday,low,480,46
+Uber,Staten Island,2026-09,10,weekday,normal,952,43
+Uber,Staten Island,2026-09,10,weekday,high,418,9
+Uber,Staten Island,2026-09,10,weekday,unbanded,6434,651
+Uber,Staten Island,2026-09,10,weekend,low,42,5
+Uber,Staten Island,2026-09,10,weekend,normal,82,3
+Uber,Staten Island,2026-09,10,weekend,high,43,1
+Uber,Staten Island,2026-09,10,weekend,unbanded,2463,328
+Uber,Staten Island,2026-09,11,weekday,low,532,45
+Uber,Staten Island,2026-09,11,weekday,normal,912,36
+Uber,Staten Island,2026-09,11,weekday,high,469,13
+Uber,Staten Island,2026-09,11,weekday,unbanded,6732,783
+Uber,Staten Island,2026-09,11,weekend,low,51,5
+Uber,Staten Island,2026-09,11,weekend,normal,87,2
+Uber,Staten Island,2026-09,11,weekend,high,37,1
+Uber,Staten Island,2026-09,11,weekend,unbanded,2628,378
+Uber,Staten Island,2026-09,12,weekday,low,539,43
+Uber,Staten Island,2026-09,12,weekday,normal,962,37
+Uber,Staten Island,2026-09,12,weekday,high,469,14
+Uber,Staten Island,2026-09,12,weekday,unbanded,6631,815
+Uber,Staten Island,2026-09,12,weekend,low,46,5
+Uber,Staten Island,2026-09,12,weekend,normal,75,1
+Uber,Staten Island,2026-09,12,weekend,high,48,1
+Uber,Staten Island,2026-09,12,weekend,unbanded,2680,331
+Uber,Staten Island,2026-09,13,weekday,low,651,78
+Uber,Staten Island,2026-09,13,weekday,normal,1226,76
+Uber,Staten Island,2026-09,13,weekday,high,676,30
+Uber,Staten Island,2026-09,13,weekday,unbanded,6848,968
+Uber,Staten Island,2026-09,13,weekend,low,48,2
+Uber,Staten Island,2026-09,13,weekend,normal,94,4
+Uber,Staten Island,2026-09,13,weekend,high,47,0
+Uber,Staten Island,2026-09,13,weekend,unbanded,2814,360
+Uber,Staten Island,2026-09,14,weekday,low,952,159
+Uber,Staten Island,2026-09,14,weekday,normal,1703,184
+Uber,Staten Island,2026-09,14,weekday,high,913,93
+Uber,Staten Island,2026-09,14,weekday,unbanded,7845,1437
+Uber,Staten Island,2026-09,14,weekend,low,58,8
+Uber,Staten Island,2026-09,14,weekend,normal,120,4
+Uber,Staten Island,2026-09,14,weekend,high,63,4
+Uber,Staten Island,2026-09,14,weekend,unbanded,2964,400
+Uber,Staten Island,2026-09,15,weekday,low,803,103
+Uber,Staten Island,2026-09,15,weekday,normal,1432,128
+Uber,Staten Island,2026-09,15,weekday,high,848,49
+Uber,Staten Island,2026-09,15,weekday,unbanded,7728,1261
+Uber,Staten Island,2026-09,15,weekend,low,62,8
+Uber,Staten Island,2026-09,15,weekend,normal,140,5
+Uber,Staten Island,2026-09,15,weekend,high,74,5
+Uber,Staten Island,2026-09,15,weekend,unbanded,2975,386
+Uber,Staten Island,2026-09,16,weekday,low,770,79
+Uber,Staten Island,2026-09,16,weekday,normal,1376,68
+Uber,Staten Island,2026-09,16,weekday,high,784,39
+Uber,Staten Island,2026-09,16,weekday,unbanded,7683,1108
+Uber,Staten Island,2026-09,16,weekend,low,50,7
+Uber,Staten Island,2026-09,16,weekend,normal,91,3
+Uber,Staten Island,2026-09,16,weekend,high,55,3
+Uber,Staten Island,2026-09,16,weekend,unbanded,3118,471
+Uber,Staten Island,2026-09,17,weekday,low,876,105
+Uber,Staten Island,2026-09,17,weekday,normal,1383,88
+Uber,Staten Island,2026-09,17,weekday,high,887,60
+Uber,Staten Island,2026-09,17,weekday,unbanded,7361,1143
+Uber,Staten Island,2026-09,17,weekend,low,40,3
+Uber,Staten Island,2026-09,17,weekend,normal,87,4
+Uber,Staten Island,2026-09,17,weekend,high,45,3
+Uber,Staten Island,2026-09,17,weekend,unbanded,3101,505
+Uber,Staten Island,2026-09,18,weekday,low,728,79
+Uber,Staten Island,2026-09,18,weekday,normal,1222,80
+Uber,Staten Island,2026-09,18,weekday,high,678,27
+Uber,Staten Island,2026-09,18,weekday,unbanded,6812,948
+Uber,Staten Island,2026-09,18,weekend,low,51,8
+Uber,Staten Island,2026-09,18,weekend,normal,102,4
+Uber,Staten Island,2026-09,18,weekend,high,52,6
+Uber,Staten Island,2026-09,18,weekend,unbanded,2939,547
+Uber,Staten Island,2026-09,19,weekday,low,485,57
+Uber,Staten Island,2026-09,19,weekday,normal,852,54
+Uber,Staten Island,2026-09,19,weekday,high,497,23
+Uber,Staten Island,2026-09,19,weekday,unbanded,6111,911
+Uber,Staten Island,2026-09,19,weekend,low,56,12
+Uber,Staten Island,2026-09,19,weekend,normal,93,4
+Uber,Staten Island,2026-09,19,weekend,high,53,4
+Uber,Staten Island,2026-09,19,weekend,unbanded,2964,742
+Uber,Staten Island,2026-09,20,weekday,low,328,39
+Uber,Staten Island,2026-09,20,weekday,normal,553,41
+Uber,Staten Island,2026-09,20,weekday,high,340,23
+Uber,Staten Island,2026-09,20,weekday,unbanded,5924,1171
+Uber,Staten Island,2026-09,20,weekend,low,39,7
+Uber,Staten Island,2026-09,20,weekend,normal,58,12
+Uber,Staten Island,2026-09,20,weekend,high,36,3
+Uber,Staten Island,2026-09,20,weekend,unbanded,2761,713
+Uber,Staten Island,2026-09,21,weekday,low,292,29
+Uber,Staten Island,2026-09,21,weekday,normal,456,28
+Uber,Staten Island,2026-09,21,weekday,high,295,8
+Uber,Staten Island,2026-09,21,weekday,unbanded,5186,1018
+Uber,Staten Island,2026-09,21,weekend,low,19,3
+Uber,Staten Island,2026-09,21,weekend,normal,37,3
+Uber,Staten Island,2026-09,21,weekend,high,25,2
+Uber,Staten Island,2026-09,21,weekend,unbanded,2579,760
+Uber,Staten Island,2026-09,22,weekday,low,172,38
+Uber,Staten Island,2026-09,22,weekday,normal,343,47
+Uber,Staten Island,2026-09,22,weekday,high,169,14
+Uber,Staten Island,2026-09,22,weekday,unbanded,5072,1191
+Uber,Staten Island,2026-09,22,weekend,low,12,4
+Uber,Staten Island,2026-09,22,weekend,normal,20,2
+Uber,Staten Island,2026-09,22,weekend,high,14,1
+Uber,Staten Island,2026-09,22,weekend,unbanded,2380,918
+Uber,Staten Island,2026-09,23,weekday,low,121,23
+Uber,Staten Island,2026-09,23,weekday,normal,260,33
+Uber,Staten Island,2026-09,23,weekday,high,155,23
+Uber,Staten Island,2026-09,23,weekday,unbanded,3930,1033
+Uber,Staten Island,2026-09,23,weekend,low,5,1
+Uber,Staten Island,2026-09,23,weekend,normal,7,1
+Uber,Staten Island,2026-09,23,weekend,high,9,5
+Uber,Staten Island,2026-09,23,weekend,unbanded,2052,775
+Uber,Unknown / outside NYC,2026-09,0,weekday,unbanded,10,3
+Uber,Unknown / outside NYC,2026-09,0,weekend,unbanded,6,1
+Uber,Unknown / outside NYC,2026-09,1,weekday,unbanded,2,0
+Uber,Unknown / outside NYC,2026-09,1,weekend,unbanded,7,1
+Uber,Unknown / outside NYC,2026-09,2,weekday,unbanded,4,2
+Uber,Unknown / outside NYC,2026-09,2,weekend,unbanded,2,0
+Uber,Unknown / outside NYC,2026-09,3,weekday,unbanded,3,0
+Uber,Unknown / outside NYC,2026-09,3,weekend,unbanded,2,0
+Uber,Unknown / outside NYC,2026-09,5,weekday,unbanded,6,3
+Uber,Unknown / outside NYC,2026-09,5,weekend,unbanded,3,1
+Uber,Unknown / outside NYC,2026-09,6,weekday,unbanded,23,5
+Uber,Unknown / outside NYC,2026-09,6,weekend,unbanded,7,3
+Uber,Unknown / outside NYC,2026-09,7,weekday,unbanded,22,18
+Uber,Unknown / outside NYC,2026-09,7,weekend,unbanded,7,1
+Uber,Unknown / outside NYC,2026-09,8,weekday,unbanded,19,7
+Uber,Unknown / outside NYC,2026-09,8,weekend,unbanded,1,0
+Uber,Unknown / outside NYC,2026-09,9,weekday,unbanded,25,8
+Uber,Unknown / outside NYC,2026-09,9,weekend,unbanded,3,0
+Uber,Unknown / outside NYC,2026-09,10,weekday,unbanded,14,2
+Uber,Unknown / outside NYC,2026-09,10,weekend,unbanded,10,4
+Uber,Unknown / outside NYC,2026-09,11,weekday,unbanded,30,12
+Uber,Unknown / outside NYC,2026-09,11,weekend,unbanded,15,7
+Uber,Unknown / outside NYC,2026-09,12,weekday,unbanded,34,8
+Uber,Unknown / outside NYC,2026-09,12,weekend,unbanded,6,0
+Uber,Unknown / outside NYC,2026-09,13,weekday,unbanded,42,15
+Uber,Unknown / outside NYC,2026-09,13,weekend,unbanded,14,6
+Uber,Unknown / outside NYC,2026-09,14,weekday,unbanded,33,10
+Uber,Unknown / outside NYC,2026-09,14,weekend,unbanded,13,4
+Uber,Unknown / outside NYC,2026-09,15,weekday,unbanded,43,9
+Uber,Unknown / outside NYC,2026-09,15,weekend,unbanded,6,1
+Uber,Unknown / outside NYC,2026-09,16,weekday,unbanded,45,11
+Uber,Unknown / outside NYC,2026-09,16,weekend,unbanded,11,1
+Uber,Unknown / outside NYC,2026-09,17,weekday,unbanded,54,18
+Uber,Unknown / outside NYC,2026-09,17,weekend,unbanded,19,6
+Uber,Unknown / outside NYC,2026-09,18,weekday,unbanded,67,15
+Uber,Unknown / outside NYC,2026-09,18,weekend,unbanded,25,4
+Uber,Unknown / outside NYC,2026-09,19,weekday,unbanded,30,6
+Uber,Unknown / outside NYC,2026-09,19,weekend,unbanded,22,6
+Uber,Unknown / outside NYC,2026-09,20,weekday,unbanded,25,6
+Uber,Unknown / outside NYC,2026-09,20,weekend,unbanded,8,4
+Uber,Unknown / outside NYC,2026-09,21,weekday,unbanded,9,1
+Uber,Unknown / outside NYC,2026-09,21,weekend,unbanded,6,1
+Uber,Unknown / outside NYC,2026-09,22,weekday,unbanded,16,6
+Uber,Unknown / outside NYC,2026-09,22,weekend,unbanded,8,4
+Uber,Unknown / outside NYC,2026-09,23,weekday,unbanded,12,3
+Uber,Unknown / outside NYC,2026-09,23,weekend,unbanded,4,1

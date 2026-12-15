@@ -1,0 +1,749 @@
+measure,company,month,slice_kind,slice,n,median_s
+pickup,Lyft,2019-09,all,All,4576371,259
+pickup,Lyft,2019-09,area,Airports,211383,372
+pickup,Lyft,2019-09,area,Bronx,348150,281
+pickup,Lyft,2019-09,area,Brooklyn,1371958,252
+pickup,Lyft,2019-09,area,Manhattan,1924028,253
+pickup,Lyft,2019-09,area,Queens (no airports),681157,252
+pickup,Lyft,2019-09,area,Staten Island,39393,365
+pickup,Lyft,2019-09,area,Unknown / outside NYC,302,360
+pickup,Lyft,2019-09,time_band,Weekday 5-6am,146601,256
+pickup,Lyft,2019-09,time_band,Weekday 7-9am,412327,279
+pickup,Lyft,2019-09,time_band,Weekend 6-11pm,562291,267
+pickup,Lyft,2020-09,all,All,3103525,245
+pickup,Lyft,2020-09,area,Airports,40821,401
+pickup,Lyft,2020-09,area,Bronx,419052,300
+pickup,Lyft,2020-09,area,Brooklyn,1022718,245
+pickup,Lyft,2020-09,area,Manhattan,1048089,216
+pickup,Lyft,2020-09,area,Queens (no airports),532800,249
+pickup,Lyft,2020-09,area,Staten Island,39708,417
+pickup,Lyft,2020-09,area,Unknown / outside NYC,337,391
+pickup,Lyft,2020-09,time_band,Weekday 5-6am,104864,288
+pickup,Lyft,2020-09,time_band,Weekday 7-9am,307085,257
+pickup,Lyft,2020-09,time_band,Weekend 6-11pm,332903,267
+pickup,Lyft,2021-09,all,All,4215940,338
+pickup,Lyft,2021-09,area,Airports,133982,443
+pickup,Lyft,2021-09,area,Bronx,447899,365
+pickup,Lyft,2021-09,area,Brooklyn,1213708,341
+pickup,Lyft,2021-09,area,Manhattan,1631820,320
+pickup,Lyft,2021-09,area,Queens (no airports),729566,333
+pickup,Lyft,2021-09,area,Staten Island,58663,437
+pickup,Lyft,2021-09,area,Unknown / outside NYC,302,479
+pickup,Lyft,2021-09,time_band,Weekday 5-6am,149359,385
+pickup,Lyft,2021-09,time_band,Weekday 7-9am,410050,363
+pickup,Lyft,2021-09,time_band,Weekend 6-11pm,435072,336
+pickup,Lyft,2022-09,all,All,4856962,316
+pickup,Lyft,2022-09,area,Airports,185550,406
+pickup,Lyft,2022-09,area,Bronx,549568,313
+pickup,Lyft,2022-09,area,Brooklyn,1363033,314
+pickup,Lyft,2022-09,area,Manhattan,1782037,324
+pickup,Lyft,2022-09,area,Queens (no airports),912932,292
+pickup,Lyft,2022-09,area,Staten Island,63520,352
+pickup,Lyft,2022-09,area,Unknown / outside NYC,322,402
+pickup,Lyft,2022-09,time_band,Weekday 5-6am,179109,329
+pickup,Lyft,2022-09,time_band,Weekday 7-9am,510957,326
+pickup,Lyft,2022-09,time_band,Weekend 6-11pm,464013,355
+pickup,Lyft,2023-09,all,All,5447844,276
+pickup,Lyft,2023-09,area,Airports,212566,384
+pickup,Lyft,2023-09,area,Bronx,567618,280
+pickup,Lyft,2023-09,area,Brooklyn,1486056,274
+pickup,Lyft,2023-09,area,Manhattan,2110006,274
+pickup,Lyft,2023-09,area,Queens (no airports),982795,266
+pickup,Lyft,2023-09,area,Staten Island,88456,315
+pickup,Lyft,2023-09,area,Unknown / outside NYC,347,375
+pickup,Lyft,2023-09,time_band,Weekday 5-6am,209734,298
+pickup,Lyft,2023-09,time_band,Weekday 7-9am,566703,304
+pickup,Lyft,2023-09,time_band,Weekend 6-11pm,608192,300
+pickup,Lyft,2024-09,all,All,4507322,310
+pickup,Lyft,2024-09,area,Airports,189901,388
+pickup,Lyft,2024-09,area,Bronx,459428,322
+pickup,Lyft,2024-09,area,Brooklyn,1249421,305
+pickup,Lyft,2024-09,area,Manhattan,1751428,307
+pickup,Lyft,2024-09,area,Queens (no airports),788862,304
+pickup,Lyft,2024-09,area,Staten Island,68047,362
+pickup,Lyft,2024-09,area,Unknown / outside NYC,235,389
+pickup,Lyft,2024-09,time_band,Weekday 5-6am,169038,334
+pickup,Lyft,2024-09,time_band,Weekday 7-9am,496914,312
+pickup,Lyft,2024-09,time_band,Weekend 6-11pm,465614,335
+pickup,Lyft,2025-09,all,All,5280912,250
+pickup,Lyft,2025-09,area,Airports,220691,249
+pickup,Lyft,2025-09,area,Bronx,617231,256
+pickup,Lyft,2025-09,area,Brooklyn,1466107,252
+pickup,Lyft,2025-09,area,Manhattan,1937080,245
+pickup,Lyft,2025-09,area,Queens (no airports),973779,249
+pickup,Lyft,2025-09,area,Staten Island,65758,290
+pickup,Lyft,2025-09,area,Unknown / outside NYC,266,370
+pickup,Lyft,2025-09,time_band,Weekday 5-6am,206651,277
+pickup,Lyft,2025-09,time_band,Weekday 7-9am,599637,265
+pickup,Lyft,2025-09,time_band,Weekend 6-11pm,493973,274
+pickup,Lyft,2025-10,all,All,5724308,244
+pickup,Lyft,2025-10,area,Airports,232631,255
+pickup,Lyft,2025-10,area,Bronx,658828,259
+pickup,Lyft,2025-10,area,Brooklyn,1569228,244
+pickup,Lyft,2025-10,area,Manhattan,2182790,236
+pickup,Lyft,2025-10,area,Queens (no airports),1006983,245
+pickup,Lyft,2025-10,area,Staten Island,73608,292
+pickup,Lyft,2025-10,area,Unknown / outside NYC,240,391
+pickup,Lyft,2025-10,time_band,Weekday 5-6am,227798,292
+pickup,Lyft,2025-10,time_band,Weekday 7-9am,658606,264
+pickup,Lyft,2025-10,time_band,Weekend 6-11pm,540185,258
+pickup,Lyft,2025-11,all,All,5801750,237
+pickup,Lyft,2025-11,area,Airports,188895,240
+pickup,Lyft,2025-11,area,Bronx,681837,255
+pickup,Lyft,2025-11,area,Brooklyn,1643109,239
+pickup,Lyft,2025-11,area,Manhattan,2176844,227
+pickup,Lyft,2025-11,area,Queens (no airports),1031822,238
+pickup,Lyft,2025-11,area,Staten Island,78995,290
+pickup,Lyft,2025-11,area,Unknown / outside NYC,248,367
+pickup,Lyft,2025-11,time_band,Weekday 5-6am,205633,258
+pickup,Lyft,2025-11,time_band,Weekday 7-9am,576941,247
+pickup,Lyft,2025-11,time_band,Weekend 6-11pm,664766,240
+pickup,Lyft,2025-12,all,All,6030249,260
+pickup,Lyft,2025-12,area,Airports,185564,266
+pickup,Lyft,2025-12,area,Bronx,739944,278
+pickup,Lyft,2025-12,area,Brooklyn,1723006,257
+pickup,Lyft,2025-12,area,Manhattan,2156889,257
+pickup,Lyft,2025-12,area,Queens (no airports),1135035,257
+pickup,Lyft,2025-12,area,Staten Island,89537,314
+pickup,Lyft,2025-12,area,Unknown / outside NYC,274,400
+pickup,Lyft,2025-12,time_band,Weekday 5-6am,225100,294
+pickup,Lyft,2025-12,time_band,Weekday 7-9am,646615,268
+pickup,Lyft,2025-12,time_band,Weekend 6-11pm,549343,266
+pickup,Lyft,2026-01,all,All,5595220,246
+pickup,Lyft,2026-01,area,Airports,171901,283
+pickup,Lyft,2026-01,area,Bronx,680333,274
+pickup,Lyft,2026-01,area,Brooklyn,1629348,250
+pickup,Lyft,2026-01,area,Manhattan,2008441,225
+pickup,Lyft,2026-01,area,Queens (no airports),1018081,255
+pickup,Lyft,2026-01,area,Staten Island,86804,310
+pickup,Lyft,2026-01,area,Unknown / outside NYC,312,414
+pickup,Lyft,2026-01,time_band,Weekday 5-6am,205034,301
+pickup,Lyft,2026-01,time_band,Weekday 7-9am,612191,280
+pickup,Lyft,2026-01,time_band,Weekend 6-11pm,544809,250
+pickup,Lyft,2026-02,all,All,5613580,272
+pickup,Lyft,2026-02,area,Airports,160144,283
+pickup,Lyft,2026-02,area,Bronx,712364,298
+pickup,Lyft,2026-02,area,Brooklyn,1690555,273
+pickup,Lyft,2026-02,area,Manhattan,1920018,258
+pickup,Lyft,2026-02,area,Queens (no airports),1041184,274
+pickup,Lyft,2026-02,area,Staten Island,88995,332
+pickup,Lyft,2026-02,area,Unknown / outside NYC,320,438
+pickup,Lyft,2026-02,time_band,Weekday 5-6am,204994,322
+pickup,Lyft,2026-02,time_band,Weekday 7-9am,613164,298
+pickup,Lyft,2026-02,time_band,Weekend 6-11pm,588496,299
+pickup,Lyft,2026-03,all,All,5997756,255
+pickup,Lyft,2026-03,area,Airports,202562,293
+pickup,Lyft,2026-03,area,Bronx,794915,283
+pickup,Lyft,2026-03,area,Brooklyn,1720440,252
+pickup,Lyft,2026-03,area,Manhattan,2081076,243
+pickup,Lyft,2026-03,area,Queens (no airports),1100501,255
+pickup,Lyft,2026-03,area,Staten Island,97950,293
+pickup,Lyft,2026-03,area,Unknown / outside NYC,312,418
+pickup,Lyft,2026-03,time_band,Weekday 5-6am,221815,303
+pickup,Lyft,2026-03,time_band,Weekday 7-9am,721243,282
+pickup,Lyft,2026-03,time_band,Weekend 6-11pm,597718,284
+pickup,Lyft,2026-04,all,All,5513348,232
+pickup,Lyft,2026-04,area,Airports,163064,259
+pickup,Lyft,2026-04,area,Bronx,772467,252
+pickup,Lyft,2026-04,area,Brooklyn,1538483,231
+pickup,Lyft,2026-04,area,Manhattan,1927118,221
+pickup,Lyft,2026-04,area,Queens (no airports),1024988,235
+pickup,Lyft,2026-04,area,Staten Island,86981,276
+pickup,Lyft,2026-04,area,Unknown / outside NYC,247,398
+pickup,Lyft,2026-04,time_band,Weekday 5-6am,209869,261
+pickup,Lyft,2026-04,time_band,Weekday 7-9am,634184,246
+pickup,Lyft,2026-04,time_band,Weekend 6-11pm,538966,258
+pickup,Lyft,2026-05,all,All,6676255,279
+pickup,Lyft,2026-05,area,Airports,258608,343
+pickup,Lyft,2026-05,area,Bronx,923491,302
+pickup,Lyft,2026-05,area,Brooklyn,1878466,275
+pickup,Lyft,2026-05,area,Manhattan,2227300,270
+pickup,Lyft,2026-05,area,Queens (no airports),1279523,274
+pickup,Lyft,2026-05,area,Staten Island,108505,317
+pickup,Lyft,2026-05,area,Unknown / outside NYC,362,426
+pickup,Lyft,2026-05,time_band,Weekday 5-6am,242837,306
+pickup,Lyft,2026-05,time_band,Weekday 7-9am,677268,299
+pickup,Lyft,2026-05,time_band,Weekend 6-11pm,751131,283
+pickup,Lyft,2026-06,all,All,5436659,289
+pickup,Lyft,2026-06,area,Airports,211289,354
+pickup,Lyft,2026-06,area,Bronx,713710,310
+pickup,Lyft,2026-06,area,Brooklyn,1547697,284
+pickup,Lyft,2026-06,area,Manhattan,1789743,281
+pickup,Lyft,2026-06,area,Queens (no airports),1082181,282
+pickup,Lyft,2026-06,area,Staten Island,91734,322
+pickup,Lyft,2026-06,area,Unknown / outside NYC,305,488
+pickup,Lyft,2026-06,time_band,Weekday 5-6am,211142,300
+pickup,Lyft,2026-06,time_band,Weekday 7-9am,583536,299
+pickup,Lyft,2026-06,time_band,Weekend 6-11pm,490342,310
+pickup,Lyft,2026-07,all,All,5625540,275
+pickup,Lyft,2026-07,area,Airports,210020,326
+pickup,Lyft,2026-07,area,Bronx,789081,302
+pickup,Lyft,2026-07,area,Brooklyn,1586306,271
+pickup,Lyft,2026-07,area,Manhattan,1819607,261
+pickup,Lyft,2026-07,area,Queens (no airports),1124379,273
+pickup,Lyft,2026-07,area,Staten Island,95777,321
+pickup,Lyft,2026-07,area,Unknown / outside NYC,370,480
+pickup,Lyft,2026-07,time_band,Weekday 5-6am,218141,296
+pickup,Lyft,2026-07,time_band,Weekday 7-9am,641152,289
+pickup,Lyft,2026-07,time_band,Weekend 6-11pm,468891,302
+pickup,Lyft,2026-08,all,All,5618533,270
+pickup,Lyft,2026-08,area,Airports,215545,344
+pickup,Lyft,2026-08,area,Bronx,828805,295
+pickup,Lyft,2026-08,area,Brooklyn,1604699,268
+pickup,Lyft,2026-08,area,Manhattan,1736568,250
+pickup,Lyft,2026-08,area,Queens (no airports),1138544,269
+pickup,Lyft,2026-08,area,Staten Island,94027,322
+pickup,Lyft,2026-08,area,Unknown / outside NYC,345,444
+pickup,Lyft,2026-08,time_band,Weekday 5-6am,199174,302
+pickup,Lyft,2026-08,time_band,Weekday 7-9am,576691,274
+pickup,Lyft,2026-08,time_band,Weekend 6-11pm,619775,291
+pickup,Lyft,2026-09,all,All,5495545,287
+pickup,Lyft,2026-09,area,Airports,223061,360
+pickup,Lyft,2026-09,area,Bronx,778421,300
+pickup,Lyft,2026-09,area,Brooklyn,1587009,279
+pickup,Lyft,2026-09,area,Manhattan,1722271,285
+pickup,Lyft,2026-09,area,Queens (no airports),1089361,279
+pickup,Lyft,2026-09,area,Staten Island,95183,323
+pickup,Lyft,2026-09,area,Unknown / outside NYC,239,478
+pickup,Lyft,2026-09,time_band,Weekday 5-6am,222146,322
+pickup,Lyft,2026-09,time_band,Weekday 7-9am,628569,300
+pickup,Lyft,2026-09,time_band,Weekend 6-11pm,505041,307
+pickup,Uber,2019-09,all,All,13957323,222
+pickup,Uber,2019-09,area,Airports,484542,306
+pickup,Uber,2019-09,area,Bronx,1715621,231
+pickup,Uber,2019-09,area,Brooklyn,3538078,225
+pickup,Uber,2019-09,area,Manhattan,5922213,210
+pickup,Uber,2019-09,area,Queens (no airports),2114318,223
+pickup,Uber,2019-09,area,Staten Island,182081,306
+pickup,Uber,2019-09,area,Unknown / outside NYC,470,321
+pickup,Uber,2019-09,time_band,Weekday 5-6am,459791,226
+pickup,Uber,2019-09,time_band,Weekday 7-9am,1489536,242
+pickup,Uber,2019-09,time_band,Weekend 6-11pm,1493198,228
+pickup,Uber,2020-09,all,All,8845584,237
+pickup,Uber,2020-09,area,Airports,86041,401
+pickup,Uber,2020-09,area,Bronx,1577014,260
+pickup,Uber,2020-09,area,Brooklyn,2614791,239
+pickup,Uber,2020-09,area,Manhattan,2934710,221
+pickup,Uber,2020-09,area,Queens (no airports),1508492,231
+pickup,Uber,2020-09,area,Staten Island,124104,293
+pickup,Uber,2020-09,area,Unknown / outside NYC,432,356
+pickup,Uber,2020-09,time_band,Weekday 5-6am,267729,253
+pickup,Uber,2020-09,time_band,Weekday 7-9am,927345,229
+pickup,Uber,2020-09,time_band,Weekend 6-11pm,885063,274
+pickup,Uber,2021-09,all,All,10347201,303
+pickup,Uber,2021-09,area,Airports,279561,351
+pickup,Uber,2021-09,area,Bronx,1356443,291
+pickup,Uber,2021-09,area,Brooklyn,2627914,304
+pickup,Uber,2021-09,area,Manhattan,4193407,315
+pickup,Uber,2021-09,area,Queens (no airports),1745203,275
+pickup,Uber,2021-09,area,Staten Island,144189,352
+pickup,Uber,2021-09,area,Unknown / outside NYC,484,421
+pickup,Uber,2021-09,time_band,Weekday 5-6am,325515,339
+pickup,Uber,2021-09,time_band,Weekday 7-9am,1073015,306
+pickup,Uber,2021-09,time_band,Weekend 6-11pm,1005086,346
+pickup,Uber,2022-09,all,All,12690373,285
+pickup,Uber,2022-09,area,Airports,529800,374
+pickup,Uber,2022-09,area,Bronx,1405410,263
+pickup,Uber,2022-09,area,Brooklyn,3073571,280
+pickup,Uber,2022-09,area,Manhattan,5551302,303
+pickup,Uber,2022-09,area,Queens (no airports),1971031,247
+pickup,Uber,2022-09,area,Staten Island,158772,312
+pickup,Uber,2022-09,area,Unknown / outside NYC,487,382
+pickup,Uber,2022-09,time_band,Weekday 5-6am,416895,308
+pickup,Uber,2022-09,time_band,Weekday 7-9am,1309632,289
+pickup,Uber,2022-09,time_band,Weekend 6-11pm,1239357,314
+pickup,Uber,2023-09,all,All,14215768,259
+pickup,Uber,2023-09,area,Airports,562480,334
+pickup,Uber,2023-09,area,Bronx,1673330,260
+pickup,Uber,2023-09,area,Brooklyn,3561634,263
+pickup,Uber,2023-09,area,Manhattan,5914124,257
+pickup,Uber,2023-09,area,Queens (no airports),2321199,242
+pickup,Uber,2023-09,area,Staten Island,182463,296
+pickup,Uber,2023-09,area,Unknown / outside NYC,538,401
+pickup,Uber,2023-09,time_band,Weekday 5-6am,458637,282
+pickup,Uber,2023-09,time_band,Weekday 7-9am,1507830,273
+pickup,Uber,2023-09,time_band,Weekend 6-11pm,1500661,276
+pickup,Uber,2024-09,all,All,14497351,230
+pickup,Uber,2024-09,area,Airports,580332,299
+pickup,Uber,2024-09,area,Bronx,1827148,234
+pickup,Uber,2024-09,area,Brooklyn,3765592,231
+pickup,Uber,2024-09,area,Manhattan,5631993,225
+pickup,Uber,2024-09,area,Queens (no airports),2482317,224
+pickup,Uber,2024-09,area,Staten Island,209474,275
+pickup,Uber,2024-09,area,Unknown / outside NYC,495,376
+pickup,Uber,2024-09,time_band,Weekday 5-6am,505580,251
+pickup,Uber,2024-09,time_band,Weekday 7-9am,1551011,232
+pickup,Uber,2024-09,time_band,Weekend 6-11pm,1524731,259
+pickup,Uber,2025-09,all,All,13884871,239
+pickup,Uber,2025-09,area,Airports,540404,305
+pickup,Uber,2025-09,area,Bronx,1740977,247
+pickup,Uber,2025-09,area,Brooklyn,3566382,243
+pickup,Uber,2025-09,area,Manhattan,5362116,227
+pickup,Uber,2025-09,area,Queens (no airports),2451125,236
+pickup,Uber,2025-09,area,Staten Island,223333,305
+pickup,Uber,2025-09,area,Unknown / outside NYC,534,391
+pickup,Uber,2025-09,time_band,Weekday 5-6am,515050,267
+pickup,Uber,2025-09,time_band,Weekday 7-9am,1575543,251
+pickup,Uber,2025-09,time_band,Weekend 6-11pm,1312649,268
+pickup,Uber,2025-10,all,All,15299410,240
+pickup,Uber,2025-10,area,Airports,557431,316
+pickup,Uber,2025-10,area,Bronx,1984643,257
+pickup,Uber,2025-10,area,Brooklyn,3990761,244
+pickup,Uber,2025-10,area,Manhattan,5814262,222
+pickup,Uber,2025-10,area,Queens (no airports),2704939,242
+pickup,Uber,2025-10,area,Staten Island,246804,316
+pickup,Uber,2025-10,area,Unknown / outside NYC,570,423
+pickup,Uber,2025-10,time_band,Weekday 5-6am,560929,283
+pickup,Uber,2025-10,time_band,Weekday 7-9am,1805500,255
+pickup,Uber,2025-10,time_band,Weekend 6-11pm,1348840,261
+pickup,Uber,2025-11,all,All,14739623,231
+pickup,Uber,2025-11,area,Airports,500713,311
+pickup,Uber,2025-11,area,Bronx,1951902,251
+pickup,Uber,2025-11,area,Brooklyn,3938005,237
+pickup,Uber,2025-11,area,Manhattan,5469087,209
+pickup,Uber,2025-11,area,Queens (no airports),2641204,238
+pickup,Uber,2025-11,area,Staten Island,238013,318
+pickup,Uber,2025-11,area,Unknown / outside NYC,699,414
+pickup,Uber,2025-11,time_band,Weekday 5-6am,490963,252
+pickup,Uber,2025-11,time_band,Weekday 7-9am,1469661,237
+pickup,Uber,2025-11,time_band,Weekend 6-11pm,1626703,237
+pickup,Uber,2025-12,all,All,15768117,259
+pickup,Uber,2025-12,area,Airports,516872,331
+pickup,Uber,2025-12,area,Bronx,2162079,283
+pickup,Uber,2025-12,area,Brooklyn,4261205,264
+pickup,Uber,2025-12,area,Manhattan,5572070,234
+pickup,Uber,2025-12,area,Queens (no airports),2986993,266
+pickup,Uber,2025-12,area,Staten Island,268127,341
+pickup,Uber,2025-12,area,Unknown / outside NYC,771,483
+pickup,Uber,2025-12,time_band,Weekday 5-6am,546429,290
+pickup,Uber,2025-12,time_band,Weekday 7-9am,1783876,267
+pickup,Uber,2025-12,time_band,Weekend 6-11pm,1358703,270
+pickup,Uber,2026-01,all,All,15058470,252
+pickup,Uber,2026-01,area,Airports,517679,374
+pickup,Uber,2026-01,area,Bronx,2068733,286
+pickup,Uber,2026-01,area,Brooklyn,4210911,264
+pickup,Uber,2026-01,area,Manhattan,5192320,211
+pickup,Uber,2026-01,area,Queens (no airports),2824238,275
+pickup,Uber,2026-01,area,Staten Island,243893,342
+pickup,Uber,2026-01,area,Unknown / outside NYC,696,478
+pickup,Uber,2026-01,time_band,Weekday 5-6am,540884,302
+pickup,Uber,2026-01,time_band,Weekday 7-9am,1692461,277
+pickup,Uber,2026-01,time_band,Weekend 6-11pm,1490908,261
+pickup,Uber,2026-02,all,All,13963153,275
+pickup,Uber,2026-02,area,Airports,450199,369
+pickup,Uber,2026-02,area,Bronx,1907387,307
+pickup,Uber,2026-02,area,Brooklyn,3843714,290
+pickup,Uber,2026-02,area,Manhattan,4893517,239
+pickup,Uber,2026-02,area,Queens (no airports),2632854,291
+pickup,Uber,2026-02,area,Staten Island,234825,369
+pickup,Uber,2026-02,area,Unknown / outside NYC,657,480
+pickup,Uber,2026-02,time_band,Weekday 5-6am,489569,309
+pickup,Uber,2026-02,time_band,Weekday 7-9am,1565471,284
+pickup,Uber,2026-02,time_band,Weekend 6-11pm,1375893,320
+pickup,Uber,2026-03,all,All,15744646,270
+pickup,Uber,2026-03,area,Airports,529067,370
+pickup,Uber,2026-03,area,Bronx,2258571,312
+pickup,Uber,2026-03,area,Brooklyn,4239262,280
+pickup,Uber,2026-03,area,Manhattan,5526322,230
+pickup,Uber,2026-03,area,Queens (no airports),2922149,290
+pickup,Uber,2026-03,area,Staten Island,268513,344
+pickup,Uber,2026-03,area,Unknown / outside NYC,762,539
+pickup,Uber,2026-03,time_band,Weekday 5-6am,568633,307
+pickup,Uber,2026-03,time_band,Weekday 7-9am,1830012,278
+pickup,Uber,2026-03,time_band,Weekend 6-11pm,1516122,309
+pickup,Uber,2026-04,all,All,15193073,247
+pickup,Uber,2026-04,area,Airports,564203,396
+pickup,Uber,2026-04,area,Bronx,2048637,276
+pickup,Uber,2026-04,area,Brooklyn,3996527,254
+pickup,Uber,2026-04,area,Manhattan,5597060,216
+pickup,Uber,2026-04,area,Queens (no airports),2741071,259
+pickup,Uber,2026-04,area,Staten Island,244834,309
+pickup,Uber,2026-04,area,Unknown / outside NYC,741,462
+pickup,Uber,2026-04,time_band,Weekday 5-6am,572230,277
+pickup,Uber,2026-04,time_band,Weekday 7-9am,1736463,251
+pickup,Uber,2026-04,time_band,Weekend 6-11pm,1417119,280
+pickup,Uber,2026-05,all,All,15152917,264
+pickup,Uber,2026-05,area,Airports,554771,375
+pickup,Uber,2026-05,area,Bronx,1972735,290
+pickup,Uber,2026-05,area,Brooklyn,4055574,270
+pickup,Uber,2026-05,area,Manhattan,5559917,239
+pickup,Uber,2026-05,area,Queens (no airports),2765725,267
+pickup,Uber,2026-05,area,Staten Island,243405,322
+pickup,Uber,2026-05,area,Unknown / outside NYC,790,471
+pickup,Uber,2026-05,time_band,Weekday 5-6am,528230,284
+pickup,Uber,2026-05,time_band,Weekday 7-9am,1593043,271
+pickup,Uber,2026-05,time_band,Weekend 6-11pm,1639280,280
+pickup,Uber,2026-06,all,All,15058299,284
+pickup,Uber,2026-06,area,Airports,562852,375
+pickup,Uber,2026-06,area,Bronx,2043366,309
+pickup,Uber,2026-06,area,Brooklyn,4100105,294
+pickup,Uber,2026-06,area,Manhattan,5251080,262
+pickup,Uber,2026-06,area,Queens (no airports),2853364,280
+pickup,Uber,2026-06,area,Staten Island,246624,331
+pickup,Uber,2026-06,area,Unknown / outside NYC,908,528
+pickup,Uber,2026-06,time_band,Weekday 5-6am,550243,292
+pickup,Uber,2026-06,time_band,Weekday 7-9am,1711152,290
+pickup,Uber,2026-06,time_band,Weekend 6-11pm,1347955,329
+pickup,Uber,2026-07,all,All,15029752,264
+pickup,Uber,2026-07,area,Airports,573650,378
+pickup,Uber,2026-07,area,Bronx,1989753,297
+pickup,Uber,2026-07,area,Brooklyn,3936679,274
+pickup,Uber,2026-07,area,Manhattan,5483503,233
+pickup,Uber,2026-07,area,Queens (no airports),2805941,273
+pickup,Uber,2026-07,area,Staten Island,239376,327
+pickup,Uber,2026-07,area,Unknown / outside NYC,850,502
+pickup,Uber,2026-07,time_band,Weekday 5-6am,539311,278
+pickup,Uber,2026-07,time_band,Weekday 7-9am,1720546,270
+pickup,Uber,2026-07,time_band,Weekend 6-11pm,1295211,307
+pickup,Uber,2026-08,all,All,14621460,261
+pickup,Uber,2026-08,area,Airports,577278,387
+pickup,Uber,2026-08,area,Bronx,1938462,295
+pickup,Uber,2026-08,area,Brooklyn,3935523,276
+pickup,Uber,2026-08,area,Manhattan,5150376,223
+pickup,Uber,2026-08,area,Queens (no airports),2787290,273
+pickup,Uber,2026-08,area,Staten Island,231772,334
+pickup,Uber,2026-08,area,Unknown / outside NYC,759,452
+pickup,Uber,2026-08,time_band,Weekday 5-6am,497152,289
+pickup,Uber,2026-08,time_band,Weekday 7-9am,1515569,255
+pickup,Uber,2026-08,time_band,Weekend 6-11pm,1593729,292
+pickup,Uber,2026-09,all,All,15222916,274
+pickup,Uber,2026-09,area,Airports,594597,392
+pickup,Uber,2026-09,area,Bronx,1931587,301
+pickup,Uber,2026-09,area,Brooklyn,3937035,283
+pickup,Uber,2026-09,area,Manhattan,5758226,250
+pickup,Uber,2026-09,area,Queens (no airports),2771765,276
+pickup,Uber,2026-09,area,Staten Island,228928,330
+pickup,Uber,2026-09,area,Unknown / outside NYC,778,463
+pickup,Uber,2026-09,time_band,Weekday 5-6am,570360,321
+pickup,Uber,2026-09,time_band,Weekday 7-9am,1718532,288
+pickup,Uber,2026-09,time_band,Weekend 6-11pm,1394868,301
+wait,Lyft,2025-09,all,All,5275784,213
+wait,Lyft,2025-09,area,Airports,220683,209
+wait,Lyft,2025-09,area,Bronx,617100,217
+wait,Lyft,2025-09,area,Brooklyn,1465017,214
+wait,Lyft,2025-09,area,Manhattan,1933724,209
+wait,Lyft,2025-09,area,Queens (no airports),973276,212
+wait,Lyft,2025-09,area,Staten Island,65718,255
+wait,Lyft,2025-09,area,Unknown / outside NYC,266,337
+wait,Lyft,2025-09,time_band,Weekday 5-6am,205570,240
+wait,Lyft,2025-09,time_band,Weekday 7-9am,598714,228
+wait,Lyft,2025-09,time_band,Weekend 6-11pm,493839,236
+wait,Lyft,2025-10,all,All,5718910,206
+wait,Lyft,2025-10,area,Airports,232625,215
+wait,Lyft,2025-10,area,Bronx,658689,220
+wait,Lyft,2025-10,area,Brooklyn,1568063,206
+wait,Lyft,2025-10,area,Manhattan,2179207,199
+wait,Lyft,2025-10,area,Queens (no airports),1006519,208
+wait,Lyft,2025-10,area,Staten Island,73567,256
+wait,Lyft,2025-10,area,Unknown / outside NYC,240,354
+wait,Lyft,2025-10,time_band,Weekday 5-6am,226654,255
+wait,Lyft,2025-10,time_band,Weekday 7-9am,657594,227
+wait,Lyft,2025-10,time_band,Weekend 6-11pm,540062,219
+wait,Lyft,2025-11,all,All,5796202,198
+wait,Lyft,2025-11,area,Airports,188883,200
+wait,Lyft,2025-11,area,Bronx,681719,214
+wait,Lyft,2025-11,area,Brooklyn,1642002,199
+wait,Lyft,2025-11,area,Manhattan,2173094,189
+wait,Lyft,2025-11,area,Queens (no airports),1031333,200
+wait,Lyft,2025-11,area,Staten Island,78923,253
+wait,Lyft,2025-11,area,Unknown / outside NYC,248,328
+wait,Lyft,2025-11,time_band,Weekday 5-6am,204525,218
+wait,Lyft,2025-11,time_band,Weekday 7-9am,576065,208
+wait,Lyft,2025-11,time_band,Weekend 6-11pm,664620,200
+wait,Lyft,2025-12,all,All,6023773,221
+wait,Lyft,2025-12,area,Airports,185543,224
+wait,Lyft,2025-12,area,Bronx,739807,237
+wait,Lyft,2025-12,area,Brooklyn,1721688,217
+wait,Lyft,2025-12,area,Manhattan,2152528,218
+wait,Lyft,2025-12,area,Queens (no airports),1134461,218
+wait,Lyft,2025-12,area,Staten Island,89473,277
+wait,Lyft,2025-12,area,Unknown / outside NYC,273,367
+wait,Lyft,2025-12,time_band,Weekday 5-6am,223841,255
+wait,Lyft,2025-12,time_band,Weekday 7-9am,645618,229
+wait,Lyft,2025-12,time_band,Weekend 6-11pm,549186,225
+wait,Lyft,2026-01,all,All,5590844,206
+wait,Lyft,2026-01,area,Airports,171889,241
+wait,Lyft,2026-01,area,Bronx,680219,233
+wait,Lyft,2026-01,area,Brooklyn,1628382,210
+wait,Lyft,2026-01,area,Manhattan,2005663,185
+wait,Lyft,2026-01,area,Queens (no airports),1017626,216
+wait,Lyft,2026-01,area,Staten Island,86754,273
+wait,Lyft,2026-01,area,Unknown / outside NYC,311,374
+wait,Lyft,2026-01,time_band,Weekday 5-6am,204069,261
+wait,Lyft,2026-01,time_band,Weekday 7-9am,611467,241
+wait,Lyft,2026-01,time_band,Weekend 6-11pm,544663,209
+wait,Lyft,2026-02,all,All,5609266,233
+wait,Lyft,2026-02,area,Airports,160137,240
+wait,Lyft,2026-02,area,Bronx,712250,257
+wait,Lyft,2026-02,area,Brooklyn,1689461,233
+wait,Lyft,2026-02,area,Manhattan,1917350,219
+wait,Lyft,2026-02,area,Queens (no airports),1040787,236
+wait,Lyft,2026-02,area,Staten Island,88962,295
+wait,Lyft,2026-02,area,Unknown / outside NYC,319,401
+wait,Lyft,2026-02,time_band,Weekday 5-6am,204151,283
+wait,Lyft,2026-02,time_band,Weekday 7-9am,612542,259
+wait,Lyft,2026-02,time_band,Weekend 6-11pm,588378,258
+wait,Lyft,2026-03,all,All,5992833,216
+wait,Lyft,2026-03,area,Airports,202547,252
+wait,Lyft,2026-03,area,Bronx,794792,243
+wait,Lyft,2026-03,area,Brooklyn,1719349,213
+wait,Lyft,2026-03,area,Manhattan,2077859,205
+wait,Lyft,2026-03,area,Queens (no airports),1100077,217
+wait,Lyft,2026-03,area,Staten Island,97897,256
+wait,Lyft,2026-03,area,Unknown / outside NYC,312,374
+wait,Lyft,2026-03,time_band,Weekday 5-6am,220713,265
+wait,Lyft,2026-03,time_band,Weekday 7-9am,720464,244
+wait,Lyft,2026-03,time_band,Weekend 6-11pm,597621,246
+wait,Lyft,2026-04,all,All,5508637,194
+wait,Lyft,2026-04,area,Airports,163051,218
+wait,Lyft,2026-04,area,Bronx,772336,212
+wait,Lyft,2026-04,area,Brooklyn,1537454,192
+wait,Lyft,2026-04,area,Manhattan,1924064,183
+wait,Lyft,2026-04,area,Queens (no airports),1024545,197
+wait,Lyft,2026-04,area,Staten Island,86940,239
+wait,Lyft,2026-04,area,Unknown / outside NYC,247,358
+wait,Lyft,2026-04,time_band,Weekday 5-6am,208878,222
+wait,Lyft,2026-04,time_band,Weekday 7-9am,633493,207
+wait,Lyft,2026-04,time_band,Weekend 6-11pm,538849,218
+wait,Lyft,2026-05,all,All,6648092,210
+wait,Lyft,2026-05,area,Airports,258500,255
+wait,Lyft,2026-05,area,Bronx,921881,227
+wait,Lyft,2026-05,area,Brooklyn,1871171,207
+wait,Lyft,2026-05,area,Manhattan,2212109,200
+wait,Lyft,2026-05,area,Queens (no airports),1275920,209
+wait,Lyft,2026-05,area,Staten Island,108150,252
+wait,Lyft,2026-05,area,Unknown / outside NYC,361,357
+wait,Lyft,2026-05,time_band,Weekday 5-6am,236877,230
+wait,Lyft,2026-05,time_band,Weekday 7-9am,672701,222
+wait,Lyft,2026-05,time_band,Weekend 6-11pm,750558,217
+wait,Lyft,2026-06,all,All,5412079,217
+wait,Lyft,2026-06,area,Airports,211116,266
+wait,Lyft,2026-06,area,Bronx,712453,232
+wait,Lyft,2026-06,area,Brooklyn,1541515,214
+wait,Lyft,2026-06,area,Manhattan,1776024,209
+wait,Lyft,2026-06,area,Queens (no airports),1079236,214
+wait,Lyft,2026-06,area,Staten Island,91432,257
+wait,Lyft,2026-06,area,Unknown / outside NYC,303,387
+wait,Lyft,2026-06,time_band,Weekday 5-6am,205919,223
+wait,Lyft,2026-06,time_band,Weekday 7-9am,579490,222
+wait,Lyft,2026-06,time_band,Weekend 6-11pm,489881,240
+wait,Lyft,2026-07,all,All,5602807,201
+wait,Lyft,2026-07,area,Airports,209847,233
+wait,Lyft,2026-07,area,Bronx,787803,223
+wait,Lyft,2026-07,area,Brooklyn,1580292,200
+wait,Lyft,2026-07,area,Manhattan,1807487,186
+wait,Lyft,2026-07,area,Queens (no airports),1121528,204
+wait,Lyft,2026-07,area,Staten Island,95480,256
+wait,Lyft,2026-07,area,Unknown / outside NYC,370,401
+wait,Lyft,2026-07,time_band,Weekday 5-6am,213420,218
+wait,Lyft,2026-07,time_band,Weekday 7-9am,637376,212
+wait,Lyft,2026-07,time_band,Weekend 6-11pm,468410,230
+wait,Lyft,2026-08,all,All,5598458,197
+wait,Lyft,2026-08,area,Airports,215419,253
+wait,Lyft,2026-08,area,Bronx,827545,217
+wait,Lyft,2026-08,area,Brooklyn,1598961,199
+wait,Lyft,2026-08,area,Manhattan,1726744,176
+wait,Lyft,2026-08,area,Queens (no airports),1135774,203
+wait,Lyft,2026-08,area,Staten Island,93670,258
+wait,Lyft,2026-08,area,Unknown / outside NYC,345,365
+wait,Lyft,2026-08,time_band,Weekday 5-6am,195286,226
+wait,Lyft,2026-08,time_band,Weekday 7-9am,573782,195
+wait,Lyft,2026-08,time_band,Weekend 6-11pm,619277,221
+wait,Lyft,2026-09,all,All,5474373,214
+wait,Lyft,2026-09,area,Airports,222917,276
+wait,Lyft,2026-09,area,Bronx,777101,221
+wait,Lyft,2026-09,area,Brooklyn,1580835,208
+wait,Lyft,2026-09,area,Manhattan,1711820,212
+wait,Lyft,2026-09,area,Queens (no airports),1086590,211
+wait,Lyft,2026-09,area,Staten Island,94871,257
+wait,Lyft,2026-09,area,Unknown / outside NYC,239,385
+wait,Lyft,2026-09,time_band,Weekday 5-6am,217708,249
+wait,Lyft,2026-09,time_band,Weekday 7-9am,624958,224
+wait,Lyft,2026-09,time_band,Weekend 6-11pm,504537,235
+wait,Uber,2021-09,all,All,10344823,243
+wait,Uber,2021-09,area,Airports,279559,294
+wait,Uber,2021-09,area,Bronx,1356220,229
+wait,Uber,2021-09,area,Brooklyn,2627350,245
+wait,Uber,2021-09,area,Manhattan,4192175,255
+wait,Uber,2021-09,area,Queens (no airports),1744869,217
+wait,Uber,2021-09,area,Staten Island,144167,297
+wait,Uber,2021-09,area,Unknown / outside NYC,483,337
+wait,Uber,2021-09,time_band,Weekday 5-6am,325265,280
+wait,Uber,2021-09,time_band,Weekday 7-9am,1072518,247
+wait,Uber,2021-09,time_band,Weekend 6-11pm,1004955,287
+wait,Uber,2022-09,all,All,12684506,227
+wait,Uber,2022-09,area,Airports,529183,325
+wait,Uber,2022-09,area,Bronx,1404980,203
+wait,Uber,2022-09,area,Brooklyn,3072558,223
+wait,Uber,2022-09,area,Manhattan,5548401,245
+wait,Uber,2022-09,area,Queens (no airports),1970167,192
+wait,Uber,2022-09,area,Staten Island,158746,262
+wait,Uber,2022-09,area,Unknown / outside NYC,471,311
+wait,Uber,2022-09,time_band,Weekday 5-6am,416332,253
+wait,Uber,2022-09,time_band,Weekday 7-9am,1308500,232
+wait,Uber,2022-09,time_band,Weekend 6-11pm,1239070,258
+wait,Uber,2023-09,all,All,14182676,204
+wait,Uber,2023-09,area,Airports,561430,275
+wait,Uber,2023-09,area,Bronx,1672255,203
+wait,Uber,2023-09,area,Brooklyn,3555094,210
+wait,Uber,2023-09,area,Manhattan,5892627,201
+wait,Uber,2023-09,area,Queens (no airports),2318464,190
+wait,Uber,2023-09,area,Staten Island,182267,249
+wait,Uber,2023-09,area,Unknown / outside NYC,539,328
+wait,Uber,2023-09,time_band,Weekday 5-6am,452112,231
+wait,Uber,2023-09,time_band,Weekday 7-9am,1502866,220
+wait,Uber,2023-09,time_band,Weekend 6-11pm,1499612,221
+wait,Uber,2024-09,all,All,14450740,174
+wait,Uber,2024-09,area,Airports,577335,238
+wait,Uber,2024-09,area,Bronx,1825400,174
+wait,Uber,2024-09,area,Brooklyn,3755958,176
+wait,Uber,2024-09,area,Manhattan,5604770,167
+wait,Uber,2024-09,area,Queens (no airports),2478037,171
+wait,Uber,2024-09,area,Staten Island,208751,229
+wait,Uber,2024-09,area,Unknown / outside NYC,489,326
+wait,Uber,2024-09,time_band,Weekday 5-6am,496230,196
+wait,Uber,2024-09,time_band,Weekday 7-9am,1544316,175
+wait,Uber,2024-09,time_band,Weekend 6-11pm,1523328,203
+wait,Uber,2025-09,all,All,13815167,184
+wait,Uber,2025-09,area,Airports,535778,255
+wait,Uber,2025-09,area,Bronx,1737765,189
+wait,Uber,2025-09,area,Brooklyn,3550874,189
+wait,Uber,2025-09,area,Manhattan,5324531,171
+wait,Uber,2025-09,area,Queens (no airports),2443541,184
+wait,Uber,2025-09,area,Staten Island,222145,259
+wait,Uber,2025-09,area,Unknown / outside NYC,533,336
+wait,Uber,2025-09,time_band,Weekday 5-6am,503008,215
+wait,Uber,2025-09,time_band,Weekday 7-9am,1564029,197
+wait,Uber,2025-09,time_band,Weekend 6-11pm,1310472,214
+wait,Uber,2025-10,all,All,15220337,184
+wait,Uber,2025-10,area,Airports,552292,266
+wait,Uber,2025-10,area,Bronx,1981014,198
+wait,Uber,2025-10,area,Brooklyn,3973532,189
+wait,Uber,2025-10,area,Manhattan,5770239,164
+wait,Uber,2025-10,area,Queens (no airports),2697206,189
+wait,Uber,2025-10,area,Staten Island,245488,269
+wait,Uber,2025-10,area,Unknown / outside NYC,566,373
+wait,Uber,2025-10,time_band,Weekday 5-6am,545356,231
+wait,Uber,2025-10,time_band,Weekday 7-9am,1791332,198
+wait,Uber,2025-10,time_band,Weekend 6-11pm,1346980,205
+wait,Uber,2025-11,all,All,14658014,173
+wait,Uber,2025-11,area,Airports,496285,261
+wait,Uber,2025-11,area,Bronx,1947952,191
+wait,Uber,2025-11,area,Brooklyn,3918991,180
+wait,Uber,2025-11,area,Manhattan,5424287,148
+wait,Uber,2025-11,area,Queens (no airports),2633184,183
+wait,Uber,2025-11,area,Staten Island,236618,268
+wait,Uber,2025-11,area,Unknown / outside NYC,697,357
+wait,Uber,2025-11,time_band,Weekday 5-6am,476566,194
+wait,Uber,2025-11,time_band,Weekday 7-9am,1457205,177
+wait,Uber,2025-11,time_band,Weekend 6-11pm,1624233,178
+wait,Uber,2025-12,all,All,15661957,201
+wait,Uber,2025-12,area,Airports,513251,279
+wait,Uber,2025-12,area,Bronx,2156594,223
+wait,Uber,2025-12,area,Brooklyn,4236491,207
+wait,Uber,2025-12,area,Manhattan,5512608,174
+wait,Uber,2025-12,area,Queens (no airports),2975914,210
+wait,Uber,2025-12,area,Staten Island,266334,290
+wait,Uber,2025-12,area,Unknown / outside NYC,765,426
+wait,Uber,2025-12,time_band,Weekday 5-6am,528399,234
+wait,Uber,2025-12,time_band,Weekday 7-9am,1766330,208
+wait,Uber,2025-12,time_band,Weekend 6-11pm,1355840,211
+wait,Uber,2026-01,all,All,14974038,193
+wait,Uber,2026-01,area,Airports,512645,321
+wait,Uber,2026-01,area,Bronx,2063108,226
+wait,Uber,2026-01,area,Brooklyn,4190412,207
+wait,Uber,2026-01,area,Manhattan,5151080,147
+wait,Uber,2026-01,area,Queens (no airports),2813925,220
+wait,Uber,2026-01,area,Staten Island,242183,292
+wait,Uber,2026-01,area,Unknown / outside NYC,685,421
+wait,Uber,2026-01,time_band,Weekday 5-6am,525887,248
+wait,Uber,2026-01,time_band,Weekday 7-9am,1675409,220
+wait,Uber,2026-01,time_band,Weekend 6-11pm,1488206,201
+wait,Uber,2026-02,all,All,13863870,218
+wait,Uber,2026-02,area,Airports,442909,314
+wait,Uber,2026-02,area,Bronx,1899975,248
+wait,Uber,2026-02,area,Brooklyn,3818353,234
+wait,Uber,2026-02,area,Manhattan,4847875,178
+wait,Uber,2026-02,area,Queens (no airports),2621230,238
+wait,Uber,2026-02,area,Staten Island,232881,322
+wait,Uber,2026-02,area,Unknown / outside NYC,647,424
+wait,Uber,2026-02,time_band,Weekday 5-6am,470821,256
+wait,Uber,2026-02,time_band,Weekday 7-9am,1543952,228
+wait,Uber,2026-02,time_band,Weekend 6-11pm,1372798,263
+wait,Uber,2026-03,all,All,15643497,214
+wait,Uber,2026-03,area,Airports,518705,316
+wait,Uber,2026-03,area,Bronx,2251759,254
+wait,Uber,2026-03,area,Brooklyn,4216756,226
+wait,Uber,2026-03,area,Manhattan,5476842,172
+wait,Uber,2026-03,area,Queens (no airports),2911881,237
+wait,Uber,2026-03,area,Staten Island,266804,294
+wait,Uber,2026-03,area,Unknown / outside NYC,750,484
+wait,Uber,2026-03,time_band,Weekday 5-6am,550371,255
+wait,Uber,2026-03,time_band,Weekday 7-9am,1811783,222
+wait,Uber,2026-03,time_band,Weekend 6-11pm,1512832,253
+wait,Uber,2026-04,all,All,15105105,191
+wait,Uber,2026-04,area,Airports,553209,342
+wait,Uber,2026-04,area,Bronx,2043545,219
+wait,Uber,2026-04,area,Brooklyn,3977478,199
+wait,Uber,2026-04,area,Manhattan,5554324,157
+wait,Uber,2026-04,area,Queens (no airports),2732479,207
+wait,Uber,2026-04,area,Staten Island,243336,260
+wait,Uber,2026-04,area,Unknown / outside NYC,734,424
+wait,Uber,2026-04,time_band,Weekday 5-6am,555546,223
+wait,Uber,2026-04,time_band,Weekday 7-9am,1721558,194
+wait,Uber,2026-04,time_band,Weekend 6-11pm,1414313,223
+wait,Uber,2026-05,all,All,15054101,210
+wait,Uber,2026-05,area,Airports,544522,321
+wait,Uber,2026-05,area,Bronx,1966917,234
+wait,Uber,2026-05,area,Brooklyn,4034171,217
+wait,Uber,2026-05,area,Manhattan,5510503,184
+wait,Uber,2026-05,area,Queens (no airports),2755428,216
+wait,Uber,2026-05,area,Staten Island,241775,275
+wait,Uber,2026-05,area,Unknown / outside NYC,785,427
+wait,Uber,2026-05,time_band,Weekday 5-6am,510906,232
+wait,Uber,2026-05,time_band,Weekday 7-9am,1576912,218
+wait,Uber,2026-05,time_band,Weekend 6-11pm,1635493,224
+wait,Uber,2026-06,all,All,14958778,231
+wait,Uber,2026-06,area,Airports,551425,322
+wait,Uber,2026-06,area,Bronx,2037809,253
+wait,Uber,2026-06,area,Brooklyn,4078158,241
+wait,Uber,2026-06,area,Manhattan,5202848,207
+wait,Uber,2026-06,area,Queens (no airports),2842711,229
+wait,Uber,2026-06,area,Staten Island,244920,285
+wait,Uber,2026-06,area,Unknown / outside NYC,907,479
+wait,Uber,2026-06,time_band,Weekday 5-6am,532446,241
+wait,Uber,2026-06,time_band,Weekday 7-9am,1695052,238
+wait,Uber,2026-06,time_band,Weekend 6-11pm,1344707,275
+wait,Uber,2026-07,all,All,14932304,209
+wait,Uber,2026-07,area,Airports,560152,322
+wait,Uber,2026-07,area,Bronx,1984496,239
+wait,Uber,2026-07,area,Brooklyn,3916461,220
+wait,Uber,2026-07,area,Manhattan,5437473,177
+wait,Uber,2026-07,area,Queens (no airports),2795214,221
+wait,Uber,2026-07,area,Staten Island,237659,280
+wait,Uber,2026-07,area,Unknown / outside NYC,849,446
+wait,Uber,2026-07,time_band,Weekday 5-6am,522694,226
+wait,Uber,2026-07,time_band,Weekday 7-9am,1704556,216
+wait,Uber,2026-07,time_band,Weekend 6-11pm,1291751,251
+wait,Uber,2026-08,all,All,14519094,206
+wait,Uber,2026-08,area,Airports,558045,321
+wait,Uber,2026-08,area,Bronx,1933162,237
+wait,Uber,2026-08,area,Brooklyn,3915451,221
+wait,Uber,2026-08,area,Manhattan,5105452,166
+wait,Uber,2026-08,area,Queens (no airports),2776109,221
+wait,Uber,2026-08,area,Staten Island,230123,287
+wait,Uber,2026-08,area,Unknown / outside NYC,752,409
+wait,Uber,2026-08,time_band,Weekday 5-6am,481974,237
+wait,Uber,2026-08,time_band,Weekday 7-9am,1500747,200
+wait,Uber,2026-08,time_band,Weekend 6-11pm,1588372,237
+wait,Uber,2026-09,all,All,15112108,219
+wait,Uber,2026-09,area,Airports,574300,326
+wait,Uber,2026-09,area,Bronx,1926761,244
+wait,Uber,2026-09,area,Brooklyn,3916056,228
+wait,Uber,2026-09,area,Manhattan,5705542,195
+wait,Uber,2026-09,area,Queens (no airports),2761130,223
+wait,Uber,2026-09,area,Staten Island,227546,283
+wait,Uber,2026-09,area,Unknown / outside NYC,773,421
+wait,Uber,2026-09,time_band,Weekday 5-6am,551843,273
+wait,Uber,2026-09,time_band,Weekday 7-9am,1700273,236
+wait,Uber,2026-09,time_band,Weekend 6-11pm,1390289,245

@@ -1,0 +1,69 @@
+ok   first write: by_area size 29817x20 = 29817x20
+ok   first write: by_area values equal the table
+ok   first write: by_zone size 24916x17 = 24916x17
+ok   first write: by_zone values equal the table
+ok   first write: zones size 266x6 = 266x6
+ok   first write: zones values equal the table
+ok   first write: trend size 113x16 = 113x16
+ok   first write: trend values equal the table
+ok   first write: price_match size 2885x11 = 2885x11
+ok   first write: price_match values equal the table
+ok   first write: wait_by_price size 29228x9 = 29228x9
+ok   first write: wait_by_price values equal the table
+ok   first write: cleaning_log size 746x5 = 746x5
+ok   first write: cleaning_log values equal the table
+ok   first write: meta size 7x2 = 7x2
+ok   first write: meta values equal the table
+ok   months stay text
+ok   repeat write: by_area size 29817x20 = 29817x20
+ok   repeat write: by_area values equal the table
+ok   repeat write: by_zone size 24916x17 = 24916x17
+ok   repeat write: by_zone values equal the table
+ok   repeat write: zones size 266x6 = 266x6
+ok   repeat write: zones values equal the table
+ok   repeat write: trend size 113x16 = 113x16
+ok   repeat write: trend values equal the table
+ok   repeat write: price_match size 2885x11 = 2885x11
+ok   repeat write: price_match values equal the table
+ok   repeat write: wait_by_price size 29228x9 = 29228x9
+ok   repeat write: wait_by_price values equal the table
+ok   repeat write: cleaning_log size 746x5 = 746x5
+ok   repeat write: cleaning_log values equal the table
+ok   repeat write: meta size 7x2 = 7x2
+ok   repeat write: meta values equal the table
+ok   shorter by_area: by_area size 101x20 = 101x20
+ok   shorter by_area: by_area values equal the table
+ok   shorter by_area: by_zone size 24916x17 = 24916x17
+ok   shorter by_area: by_zone values equal the table
+ok   shorter by_area: zones size 266x6 = 266x6
+ok   shorter by_area: zones values equal the table
+ok   shorter by_area: trend size 113x16 = 113x16
+ok   shorter by_area: trend values equal the table
+ok   shorter by_area: price_match size 2885x11 = 2885x11
+ok   shorter by_area: price_match values equal the table
+ok   shorter by_area: wait_by_price size 29228x9 = 29228x9
+ok   shorter by_area: wait_by_price values equal the table
+ok   shorter by_area: cleaning_log size 746x5 = 746x5
+ok   shorter by_area: cleaning_log values equal the table
+ok   shorter by_area: meta size 7x2 = 7x2
+ok   shorter by_area: meta values equal the table
+ok   a write failing midway raised WriteError
+ok   after the failed write the working tabs are unchanged
+ok   restore: by_area size 29817x20 = 29817x20
+ok   restore: by_area values equal the table
+ok   restore: by_zone size 24916x17 = 24916x17
+ok   restore: by_zone values equal the table
+ok   restore: zones size 266x6 = 266x6
+ok   restore: zones values equal the table
+ok   restore: trend size 113x16 = 113x16
+ok   restore: trend values equal the table
+ok   restore: price_match size 2885x11 = 2885x11
+ok   restore: price_match values equal the table
+ok   restore: wait_by_price size 29228x9 = 29228x9
+ok   restore: wait_by_price values equal the table
+ok   restore: cleaning_log size 746x5 = 746x5
+ok   restore: cleaning_log values equal the table
+ok   restore: meta size 7x2 = 7x2
+ok   restore: meta values equal the table
+
+GREEN: 0 failures

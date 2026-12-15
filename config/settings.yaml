@@ -1,0 +1,107 @@
+# Every threshold, mapping and constant of the project. Code and SQL read them from here.
+
+source:
+  trip_url: "https://d37ci6vzurychx.cloudfront.net/trip-data/fhvhv_tripdata_{month}.parquet"
+  zone_lookup_url: "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"
+  zone_shapes_url: "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip"
+  first_month: "2019-02"          # first file TLC publishes for high-volume FHV
+  known_published: "2026-09"      # a month verified as published (2026-11-10); the search for newer starts here
+  description: "NYC TLC High Volume For-Hire Vehicle Trip Records, https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+  user_agent: "nyc-rideshare-analysis (+https://github.com/pavel-polozhii/nyc-rideshare-analysis)"
+
+download:
+  raw_dir: "raw"
+  timeout_s: 60
+  chunk_bytes: 8388608            # 8 MiB per read while streaming a file
+  retries: 3                      # on a block or a network error
+  retry_pause_s: 900              # 15 minutes; the host lifts a block by itself
+  pause_between_files_s: 5        # whole files one by one, never rapid partial reads
+  # How the host answers: published = 200; not published yet = 403 from S3; blocked = 403 from CloudFront.
+  not_published_server: "AmazonS3"
+  blocked_server: "CloudFront"
+
+period:
+  window_months: 12               # the last N published months
+  trend_month: 9                  # the same calendar month every year for the trend (September)
+  trend_first_year: 2019
+  year_ago_months: 12              # the sheet tables also carry the month this many months before the newest
+
+companies:                        # hvfhs_license_num -> name; any other code is dropped
+  HV0003: "Uber"
+  HV0005: "Lyft"
+
+zones:
+  airports:                       # zone_id -> name; checked against taxi_zone_lookup.csv
+    1: "Newark"
+    132: "JFK"
+    138: "LaGuardia"
+  unknown_ids: [264, 265]         # "Unknown" / "Outside of NYC": no borough, no shape
+  area_by_borough:                # borough from the lookup -> "Where" filter value
+    Manhattan: "Manhattan"
+    Brooklyn: "Brooklyn"
+    Queens: "Queens (no airports)"
+    Bronx: "Bronx"
+    Staten Island: "Staten Island"
+  area_airports: "Airports"
+  area_unknown: "Unknown / outside NYC"
+  lon_range: [-74.3, -73.6]
+  lat_range: [40.4, 41.0]
+  source_crs: "EPSG:2263"
+  target_crs: "EPSG:4326"
+
+prices:                           # same-trip price comparison and price bands (docs/prepare.md)
+  pair: [Lyft, Uber]              # first = the company whose trip mix weights the comparison
+  distance_bin_miles: 0.5         # a same trip = same pickup zone, dropoff zone, hour, day type and distance bin
+  distance_bands: [0, 2, 5, 10]   # lower edges in miles -> bands "0-2", "2-5", "5-10", "10+"
+  hour_bands: [0, 6, 10, 16, 20]  # lower edges -> bands "00-05", "06-09", "10-15", "16-19", "20-23"
+  min_trips_each: 5               # a matched cell needs this many trips of each company
+  band_cell_min_trips: 20         # a trip gets a price band only if its own-company cell has this many trips
+  low_below: 0.85                 # fare / cell median below this -> "low"
+  high_from: 1.15                 # fare / cell median at or above this -> "high"
+  shared_yes: "Y"                 # shared_request_flag value of a shared ride (excluded from prices)
+
+calendar:
+  weekend_dows: [6, 7]            # ISO day of week: 6 = Saturday, 7 = Sunday
+
+metrics:
+  wait_from:                      # first file month whose on-scene time is usable, per company
+    Uber: "2021-01"               # project decision 2026-11-10: arrival time recorded differently before 2021
+    Lyft: "2025-08"               # on-scene time is empty before (docs/data-notes.md)
+  long_wait_s: 600                # "long" wait: over 10 minutes
+  max_time_s: 7200                # waits / times to pickup over 2 hours are excluded
+  epoch_placeholder_year: 1970    # an on-scene time in 1970 is a placeholder, not a time
+  access_a_ride_yes: "Y"          # access_a_ride_flag value of an MTA Access-A-Ride trip
+
+new_month_checks:                 # a new month is written only inside these bounds
+  driver_share: [0.5, 1.2]
+  tip_share: [0.0, 0.3]
+  fare_per_mile_usd: [0.5, 20.0]
+  avg_wait_min: [0.0, 60.0]
+  max_rows:
+    by_area: 28224
+    by_zone: 25440
+
+freshness:
+  max_age_days: 75                # from the last day of the newest data month
+
+prepare:
+  monthly_dir: "data/monthly"      # monthly aggregates, in git
+  sheets_dir: "data/sheets"        # built sheet tables, not in git
+
+sheets:
+  chunk_bytes: 2000000            # Google's recommended payload per request
+  request_timeout_s: 180
+  quota_pause_s: 65               # Google allows 60 read requests per minute per user (429 above it)
+  stage_prefix: "_stage_"
+  tables: [by_area, by_zone, zones, trend, price_match, wait_by_price, cleaning_log, meta]   # tab order = this order
+  key_file: "~/.secrets/nyc-rideshare-sheets.json"               # the service-account key, outside the repo
+  targets:                        # target -> environment variable holding that Google Sheet's id
+    test: "SHEET_ID_TEST"
+    live: "SHEET_ID_LIVE"
+
+analysis:                         # README medians (docs/analysis.md); the findings quote these windows
+  out_dir: "data/analysis"
+  time_bands:                     # request hour, inclusive; a trip outside every band is in no band row
+    - {label: "Weekday 5-6am", day_type: weekday, hours: [5, 6]}     # early weekday: Uber's long waits tripled
+    - {label: "Weekday 7-9am", day_type: weekday, hours: [7, 9]}     # weekday morning rush
+    - {label: "Weekend 6-11pm", day_type: weekend, hours: [18, 23]}  # weekend evening: the other peak of long waits

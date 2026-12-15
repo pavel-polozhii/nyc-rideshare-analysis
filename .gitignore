@@ -1,0 +1,14 @@
+/raw/
+.venv/
+__pycache__/
+.pytest_cache/
+*.json.key
+secrets/
+.env
+docs/tableau-guide.md
+data/sheets/
+docs/key-guide.md
+nyc-rideshare-analysis-*.json
+*service-account*.json
+docs/findings-ru.md
+.DS_Store
