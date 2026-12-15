@@ -55,7 +55,7 @@ def build(cfg, monthly_dir, raw_dir, run_id, now):
     con = duckdb.connect()
     try:
         # INSTALL is a no-op where the extension exists; a fresh GitHub runner has none, and
-        # LOAD alone failed there on 2026-11-15 (trial weekly run 43745036681).
+        # LOAD alone fails there.
         con.execute("INSTALL spatial")
         con.execute("LOAD spatial")
         load_zone_area(con, cfg, raw_dir / lookup_name(cfg))

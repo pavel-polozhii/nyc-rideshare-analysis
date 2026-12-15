@@ -42,5 +42,4 @@ root.
 ## Links
 
 Used by the preparation step (reads `raw/`) and by the scheduled GitHub run (new month only). The HEAD
-rule "no answer is not 'published'" and the retry list follow an earlier private project of the author;
-the approach is repeated here, not imported.
+rule "no answer is not 'published'" and the retry list are written here in full, not imported.
