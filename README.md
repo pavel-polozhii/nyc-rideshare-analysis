@@ -5,12 +5,12 @@ changed over the past year? This project answers both questions using the city's
 records cover every Uber and Lyft trip reported to the city, about 250 million in the last 12 months alone.
 
 **Dashboard:** [NYC Uber vs Lyft on Tableau Public](https://public.tableau.com/app/profile/test7526/viz/NYCUbervsLyft/Service)
-(two tabs: Service and Prices). It reads a Google Sheet written by this code. The data currently runs
-through September 2026.
+(two tabs: Service and Prices). It reads a Google Sheet written by this code. A weekly run
+adds each new month after the city publishes it, so the dashboard can be ahead of the findings below.
 
 ## Findings
 
-Analysis of Oct 2025 - Sep 2026, plus September 2025 for the year-over-year comparison, run on 2026-11-15. The dashboard covers the same period. It shows averages and shares, not medians.
+Analysis of Oct 2025 - Sep 2026, plus September 2025 for the year-over-year comparison, run on 2026-11-15. The dashboard always shows the latest 12 months and compares the latest month with the same month a year earlier, so its numbers move on from these. It shows averages and shares, not medians.
 
 1. Uber's service slipped between September 2025 and September 2026; Lyft's changed far less. The share
    of requests where the car took more than 10 minutes to arrive: Uber 5.0% → 10.1%, Lyft 4.2% → 5.3%.
@@ -90,9 +90,9 @@ python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .claude/check.sh                   # tests on the small sample in tests/fixtures/
 ```
 
-This repository is a published snapshot of a separate private working repository. In that repository, a weekly GitHub Actions run is set up
-to pick up each new month (`docs/refresh.md`). It will start writing to the Google Sheet once the service-account key
-is added to the repository secrets. For now, the code that writes the sheet is run by hand.
+This repository is a published snapshot of a separate private working repository. In that repository, a weekly GitHub Actions run
+checks for a new month, tests it and writes it to the Google Sheet (`docs/refresh.md`). The first month added this way
+was October 2026.
 
 ## How this was built
 

@@ -67,7 +67,7 @@ sets `write_enabled` from the environment: true only when the key file exists (`
   `Data: add YYYY-MM (scheduled refresh)` and push; a push rejected because main moved → fetch,
   rebase, push once more.
 - Without the secret every run is a dry run: it checks and builds but writes and commits nothing.
-  The secret is added only after explicit approval.
+  To stop live writes, remove the variable `SHEET_ID_LIVE` or the secret.
 
 ## Details the code fixed
 
